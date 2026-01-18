@@ -1,0 +1,1596 @@
+<SetDTE>
+<DTE version="1.0">
+<!--  O Win32 Chrome 131 central VERSION: v20190409  -->
+<Documento ID="MiPE76308012-18523">
+<Encabezado>
+<IdDoc>
+<TipoDTE>33</TipoDTE>
+<Folio>4200</Folio>
+<FchEmis>2025-01-09</FchEmis>
+<TpoTranCompra>1</TpoTranCompra>
+<TpoTranVenta>1</TpoTranVenta>
+<FmaPago>1</FmaPago>
+</IdDoc>
+<Emisor>
+<!--  EMTP  -->
+<RUTEmisor>76308012-9</RUTEmisor>
+<RznSoc>ELABORADORA Y COMERCIALIZADORA VINTAGE SPA</RznSoc>
+<GiroEmis>ELABORAR, COMERCIALIZAR, DISTRIBUIR CERVEZA, TRANSPORTE DE CARGA</GiroEmis>
+<Telefono>0 0</Telefono>
+<CorreoEmisor>CDELAFUE31@GMAIL.COM</CorreoEmisor>
+<Acteco>472200</Acteco>
+<CdgSIISucur>78179418</CdgSIISucur>
+<DirOrigen>RAUL MASSONE 3085</DirOrigen>
+<CmnaOrigen>MAIPU</CmnaOrigen>
+<CiudadOrigen>SANTIAGO</CiudadOrigen>
+</Emisor>
+<Receptor>
+<RUTRecep>76364354-9</RUTRecep>
+<RznSocRecep>A & C SERVICIOS GASTRONOMICOS LIMITADA</RznSocRecep>
+<GiroRecep>ACTIVIDADES DE RESTAURANTES Y DE SERVICI</GiroRecep>
+<DirRecep>GRAN AVENIDA 5890</DirRecep>
+<CmnaRecep>SAN MIGUEL</CmnaRecep>
+<CiudadRecep>SANTIAGO</CiudadRecep>
+</Receptor>
+<Transporte> </Transporte>
+<Totales>
+<MntNeto>55370</MntNeto>
+<TasaIVA>19.00</TasaIVA>
+<IVA>10520</IVA>
+<ImptoReten>
+<TipoImp>26</TipoImp>
+<TasaImp>20.50</TasaImp>
+<MontoImp>4100</MontoImp>
+</ImptoReten>
+<MntTotal>69990</MntTotal>
+</Totales>
+</Encabezado>
+<Detalle>
+<NroLinDet>1</NroLinDet>
+<NmbItem>Barril 30L Scotch Ale</NmbItem>
+<DscItem>* Impuesto Adic.: Cervezas y Otras bebidas alcohólicas 20,5%</DscItem>
+<QtyItem>1.00</QtyItem>
+<PrcItem>20000.00</PrcItem>
+<CodImpAdic>26</CodImpAdic>
+<MontoItem>20000</MontoItem>
+</Detalle>
+<Detalle>
+<NroLinDet>2</NroLinDet>
+<NmbItem>Logistica</NmbItem>
+<QtyItem>1.00</QtyItem>
+<PrcItem>35370.00</PrcItem>
+<MontoItem>35370</MontoItem>
+</Detalle>
+<TED version="1.0">
+<DD>
+<RE>76308012-9</RE>
+<TD>33</TD>
+<F>4200</F>
+<FE>2025-01-09</FE>
+<RR>76364354-9</RR>
+<RSR>A </RSR>
+<MNT>69990</MNT>
+<IT1>Barril 30L Scotch Ale</IT1>
+<CAF version="1.0">
+<DA>
+<RE>76308012-9</RE>
+<RS>ELABORADORA Y COMERCIALIZADORA VINTAGE S</RS>
+<TD>33</TD>
+<RNG>
+<D>4200</D>
+<H>4200</H>
+</RNG>
+<FA>2025-01-09</FA>
+<RSAPK>
+<M>zdEdQvQudMVSuKkEvRbIf+WRkySPrfY6+8yXS/RjmbNhl2DeC/FV/28Gy/PUjHOrnt+89XBdmNzQxHWnz56uWQ==</M>
+<E>Aw==</E>
+</RSAPK>
+<IDK>300</IDK>
+</DA>
+<FRMA algoritmo="SHA1withRSA">EmNTKYKr5a47yFK1M9vB/N2546ISZLfB5o9lemEVWoE/4+75GAIC9oT1TpOPZ8Wq5wLGZByVZFOO3hnsfhE3gg==</FRMA>
+</CAF>
+<TSTED>2025-01-09T18:46:23</TSTED>
+</DD>
+<FRMT algoritmo="SHA1withRSA">ClRXXbRFCZJ+rHM4/I4ZvdjfuxgEguGmP9uY7mPp4IhAA/2f/lMKNdjDkFLhRrvZDrXguW3+yEhe1LX5qB6t3A==</FRMT>
+</TED>
+<TmstFirma>2025-01-09T18:46:23</TmstFirma>
+</Documento>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#">
+<SignedInfo>
+<CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+<SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/>
+<Reference URI="#MiPE76308012-18523">
+<Transforms>
+<Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+</Transforms>
+<DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/>
+<DigestValue>M+iKhVEm/t/lVGKo1idAkGdjQs0=</DigestValue>
+</Reference>
+</SignedInfo>
+<SignatureValue> nYPhuXVX4T1qoqZnevSj7xICaRHlB+hQInWRZuMkgRMTmQssFHNK/exBt2Dsc91Zz1nrMS2cVtcs 0WcMfi4tN3wZu28eQ7BRRQAHkSF2OeQ5tsEX7Fb1jiYYmQR7lBnXWvrlqc7YAUMafGWIdr8xhlaA qHH8e1sh9Sy33Vep67FKs+Vchh/VcKJs3J2FpnGHchSLHHEDmZrS3sAaLYAE0+/mtCRz6EzQLhHc ODXCT4l5d5K0y2gO9EWFAmbq92cN0K2/tFOzun8BBBZuVq+Eu6/DPI6kIJDQZPpg5HQ9EjlNmVsv TeQkOBa7vLpV9ecgEPwLiFlz5wwUgHyrR7jgzA== </SignatureValue>
+<KeyInfo>
+<KeyValue>
+<RSAKeyValue>
+<Modulus> rN+wlnArbQv9zcNeFXu7jqmfOT4sPpdop0Dg9OMNnXUlF3Av6L69s+6mmB1FNiRgmKg8QVIKGLmz 2r+/p9MjOsfHDGvb5SuZnyI4V+QKIzLgAuw2rNc19Kofc4W5d5ZKtEiB09OfciwQ/w57O+Wd8u+1 5SZfDh4MCQtRsm2D5skH6kghzIxuaiYZmSDpVQUNbSHYEy6VQNbZBXp5r/gSJsNeGrKq6yPNDsaY DjOKLAsA7IxHV2k9n5VX45Uxx0FZIR/TWrzTO2xgAbgHyyL7bvHasX3dniG1ZMRkPrBqI98JqhMm xVYSOy02MhYw6+CgbFmk0jpmkYXTkOubNZT9jw== </Modulus>
+<Exponent>AQAB</Exponent>
+</RSAKeyValue>
+</KeyValue>
+<X509Data>
+<X509Certificate> MIIH2DCCBcCgAwIBAgIKLTZBqgABAAUrwTANBgkqhkiG9w0BAQsFADCBvzELMAkGA1UEBhMCQ0wx HTAbBgNVBAgTFFJlZ2lvbiBNZXRyb3BvbGl0YW5hMREwDwYDVQQHEwhTYW50aWFnbzEUMBIGA1UE ChMLRS1DRVJUQ0hJTEUxIDAeBgNVBAsTF0F1dG9yaWRhZCBDZXJ0aWZpY2Fkb3JhMR4wHAYDVQQD ExVFLUNFUlRDSElMRSBDQSBGRVMgMDIxJjAkBgkqhkiG9w0BCQEWF3NjbGllbnRlQGUtY2VydGNo aWxlLmNsMB4XDTIzMDMxNTE1MzAxOVoXDTI2MDMxNDE1MzAxOVowgdQxCzAJBgNVBAYTAkNMMSIw IAYDVQQIExlNRVRST1BPTElUQU5BIERFIFNBTlRJQUdPMREwDwYDVQQHEwhTQU5USUFHTzEzMDEG A1UEChMqRUxBQk9SQURPUkEgWSBDT01FUkNJQUxJWkFET1JBIFZJTlRBR0UgU1BBMQowCAYDVQQL DAEqMSgwJgYDVQQDEx9DSFJJU1RJQU4gREUgTEEgRlVFTlRFIENBUlNURU5TMSMwIQYJKoZIhvcN AQkBFhRDREVMQUZVRTMxQEdNQUlMLkNPTTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEB AKzfsJZwK20L/c3DXhV7u46pnzk+LD6XaKdA4PTjDZ11JRdwL+i+vbPuppgdRTYkYJioPEFSChi5 s9q/v6fTIzrHxwxr2+UrmZ8iOFfkCiMy4ALsNqzXNfSqH3OFuXeWSrRIgdPTn3IsEP8OezvlnfLv teUmXw4eDAkLUbJtg+bJB+pIIcyMbmomGZkg6VUFDW0h2BMulUDW2QV6ea/4EibDXhqyqusjzQ7G mA4ziiwLAOyMR1dpPZ+VV+OVMcdBWSEf01q80ztsYAG4B8si+27x2rF93Z4htWTEZD6waiPfCaoT JsVWEjstNjIWMOvgoGxZpNI6ZpGF05DrmzWU/Y8CAwEAAaOCAr0wggK5MIIBXwYDVR0gBIIBVjCC AVIwggFOBggrBgEEAcNSBTCCAUAwPQYIKwYBBQUHAgEWMWh0dHBzOi8vd3d3LmUtY2VydGNoaWxl LmNsL3BvbGl0aWNhcy15LXByYWN0aWNhcy8wgf4GCCsGAQUFBwICMIHxHoHuAEUAbAAgAHIAZQBz AHAAbwBuAGQAZQByACAAZQBzAHQAZQAgAGYAbwByAG0AdQBsAGEAcgBpAG8AIABlAHMAIAB1AG4A IAByAGUAcQB1AGkAcwBpAHQAbwAgAGkAbgBkAGkAcwBwAGUAbgBzAGEAYgBsAGUAIABwAGEAcgBh ACAAZABhAHIAIABpAG4AaQBjAGkAbwAgAGEAbAAgAHAAcgBvAGMAZQBzAG8AIABkAGUAIABjAGUA cgB0AGkAZgBpAGMAYQBjAGkA8wBuAC4AIABQAG8AcwB0AGUAcgBpAG8AcgBtAGUAbgB0AGUALDAd BgNVHQ4EFgQUpgSwLbnoYmN2Y3OecbKA+1MTgS8wCwYDVR0PBAQDAgTwMCMGA1UdEQQcMBqgGAYI KwYBBAHBAQGgDBYKMTM0MzMwMzEtNzAfBgNVHSMEGDAWgBR01iGz9FroLXy7WQZjQ+9ptDqTBDBA BgNVHR8EOTA3MDWgM6Axhi9odHRwOi8vY3JsLmVjZXJ0Y2hpbGUuY2wvRS1DRVJUQ0hJTEVDQUZF UzAyLmNybDA9BggrBgEFBQcBAQQxMC8wLQYIKwYBBQUHMAGGIWh0dHA6Ly9vY3NwZmVzLmVjZXJ0 Y2hpbGUuY2wvb2NzcDA8BgkrBgEEAYI3FQcELzAtBiUrBgEEAYI3FQiB3dJNl9Q6homdBoeIzm+D r8xgRYbS7AiGx8p9AgFkAgEHMCMGA1UdEgQcMBqgGAYIKwYBBAHBAQKgDBYKOTY5MjgxODAtNTAN BgkqhkiG9w0BAQsFAAOCAgEAnh+O7n3FbNQYi12HDsIeD16o6FBVr09DX5O0uSj2p777aYCcV2Is nWwy8ltbx9i4/Tz80K+UuRW9aU8Wuu9/g5m7LHVn9C0fSPKK+cMFfXQiv3Ob9ESyz6bzv3AaVF17 m1ZSF29WzTOFtDsIqGm+uwh7Rbf3dw8Joqly+bYkZM4+NB2Dj9GhU7Ix4Fw3uBG7GLn6bjsy7M/V S44BF2iC1A79egKrnEZ2l3CMtInGiqS28NEwcgfHIcFnOXhEtsR+Sm4xQZcD6r2tsZ7UbZqtlxqO 81OnIxKC6N/3QowmvmrpF/e+Z2HJ80Ud0WNL9dnr7BT5A7kG2YA5CdiTbAMwCZVfmQhHG2G/CdFe 2WOouxzPOOircRtJYidns6Emr793DFGICJ1mn6eqx9psmnUTsCkw7U3qspZBUUUT0hB0YMlEsYtM LiBuW3Ic4ejakvHcuen0VJVb+HIwOqNqMEqNj1olx8Rr+SH65zmBiVluZIa4x5/yhFYz6fYPim61 s4gZ2pNk6jyB9Vr/5JdWX49YWYvT0bmSTFZSiDNEpL5HswVLKKSijlIh5Ir0XTsi2aBeBh7WnTOF IxQLZwdzySeMFGB5tCkI+3kX/cl6/zIX3A/OZki5s+WC+irNrMRBbuG+njoDGPF3bol6f+sacSp4 DPuEsGEiAbvzfdtTQ69bP+Q= </X509Certificate>
+</X509Data>
+</KeyInfo>
+</Signature>
+</DTE>
+<DTE version="1.0">
+<!--  O Win32 Chrome 131 central VERSION: v20190409  -->
+<Documento ID="MiPE76308012-25562">
+<Encabezado>
+<IdDoc>
+<TipoDTE>33</TipoDTE>
+<Folio>4199</Folio>
+<FchEmis>2025-01-08</FchEmis>
+<TpoTranCompra>1</TpoTranCompra>
+<TpoTranVenta>1</TpoTranVenta>
+<FmaPago>1</FmaPago>
+</IdDoc>
+<Emisor>
+<RUTEmisor>76308012-9</RUTEmisor>
+<RznSoc>ELABORADORA Y COMERCIALIZADORA VINTAGE SPA</RznSoc>
+<GiroEmis>ELABORAR, COMERCIALIZAR, DISTRIBUIR CERVEZA, TRANSPORTE DE CARGA</GiroEmis>
+<Telefono>0 0</Telefono>
+<CorreoEmisor>CDELAFUE31@GMAIL.COM</CorreoEmisor>
+<Acteco>492300</Acteco>
+<CdgSIISucur>78179418</CdgSIISucur>
+<DirOrigen>RAUL MASSONE 3085</DirOrigen>
+<CmnaOrigen>MAIPU</CmnaOrigen>
+<CiudadOrigen>SANTIAGO</CiudadOrigen>
+</Emisor>
+<Receptor>
+<RUTRecep>76720168-0</RUTRecep>
+<RznSocRecep>INVERSIONES KOME LIMITADA</RznSocRecep>
+<GiroRecep>ACTIVIDADES DE RESTAURANTES Y DE SERVICI</GiroRecep>
+<DirRecep>GENERAL FLORES 51</DirRecep>
+<CmnaRecep>PROVIDENCIA</CmnaRecep>
+<CiudadRecep>SANTIAGO</CiudadRecep>
+</Receptor>
+<Transporte> </Transporte>
+<Totales>
+<MntNeto>91000</MntNeto>
+<TasaIVA>19.00</TasaIVA>
+<IVA>17290</IVA>
+<ImptoReten>
+<TipoImp>26</TipoImp>
+<TasaImp>20.50</TasaImp>
+<MontoImp>6150</MontoImp>
+</ImptoReten>
+<MntTotal>114440</MntTotal>
+</Totales>
+</Encabezado>
+<Detalle>
+<NroLinDet>1</NroLinDet>
+<NmbItem>Barril 30L West Coast IPA</NmbItem>
+<DscItem>* Impuesto Adic.: Cervezas y Otras bebidas alcohólicas 20,5%</DscItem>
+<QtyItem>1.00</QtyItem>
+<PrcItem>30000.00</PrcItem>
+<CodImpAdic>26</CodImpAdic>
+<MontoItem>30000</MontoItem>
+</Detalle>
+<Detalle>
+<NroLinDet>2</NroLinDet>
+<NmbItem>Logistica</NmbItem>
+<QtyItem>1.00</QtyItem>
+<PrcItem>61000.00</PrcItem>
+<MontoItem>61000</MontoItem>
+</Detalle>
+<TED version="1.0">
+<DD>
+<RE>76308012-9</RE>
+<TD>33</TD>
+<F>4199</F>
+<FE>2025-01-08</FE>
+<RR>76720168-0</RR>
+<RSR>INVERSIONES KOME LIMITADA</RSR>
+<MNT>114440</MNT>
+<IT1>Barril 30L West Coast IPA</IT1>
+<CAF version="1.0">
+<DA>
+<RE>76308012-9</RE>
+<RS>ELABORADORA Y COMERCIALIZADORA VINTAGE S</RS>
+<TD>33</TD>
+<RNG>
+<D>4199</D>
+<H>4199</H>
+</RNG>
+<FA>2025-01-08</FA>
+<RSAPK>
+<M>31iGBYEbk5FWGUB2+xXjIaoJJ+vsj1O0a5AUewX1lkKIs0HV+YtbCpNZAtyrD1yJNy3VjfMHXp4HJc0eiW7gvQ==</M>
+<E>Aw==</E>
+</RSAPK>
+<IDK>300</IDK>
+</DA>
+<FRMA algoritmo="SHA1withRSA">AoR8Tf3qpFycY6j2AgSIEq+2tGOnolA3rnd3evHapOF0JyFgfLWAb4IUskotkHeNy2wvr3WMi7NvIrPsFjV1OQ==</FRMA>
+</CAF>
+<TSTED>2025-01-08T09:03:13</TSTED>
+</DD>
+<FRMT algoritmo="SHA1withRSA">x3w6CWvVjWN+BuYT8zkwegY7Sy+3yPJY1m4+c36cTPMML++PWH8nydV2evqsLXfOwKpPCLQEdwgpqUQA6gHfSA==</FRMT>
+</TED>
+<TmstFirma>2025-01-08T09:03:13</TmstFirma>
+</Documento>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#">
+<SignedInfo>
+<CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+<SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/>
+<Reference URI="#MiPE76308012-25562">
+<Transforms>
+<Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+</Transforms>
+<DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/>
+<DigestValue>fAkiD4ctxSGpnxA87oFoWbYMCY8=</DigestValue>
+</Reference>
+</SignedInfo>
+<SignatureValue> S2xRLkUZRo0DaZXo9lR82bsXBy5sIw/RRsHJzhqpkX6FIaMYT7iMk2u/XQi2WWmQJfOIwLJP1JO9 HS6IRI1ognYRSr+bwMHOE6G8Ja4aqM4FYTLgRpfkbEfwFC9L3Mn0iECqHaoF7gpbTFfrKeIlZb3O HgpQ/QiQxlpup0HkFW5CbGnJ7LhD7/AN7tBj5HoubzURYq5avnvjLh+IL4ycZbdweGtGd7bU5Lfo tw9dor/aLBF3d02i6M2j8dZg1o5Wq6EzQeK+/kUlkcpqJiYZ8ihhCvJbJpRYycUGm22aWeKlxbUz LbzdzMLXNg8mgws3XdDzPOekDc/nklsRvX2uUg== </SignatureValue>
+<KeyInfo>
+<KeyValue>
+<RSAKeyValue>
+<Modulus> rN+wlnArbQv9zcNeFXu7jqmfOT4sPpdop0Dg9OMNnXUlF3Av6L69s+6mmB1FNiRgmKg8QVIKGLmz 2r+/p9MjOsfHDGvb5SuZnyI4V+QKIzLgAuw2rNc19Kofc4W5d5ZKtEiB09OfciwQ/w57O+Wd8u+1 5SZfDh4MCQtRsm2D5skH6kghzIxuaiYZmSDpVQUNbSHYEy6VQNbZBXp5r/gSJsNeGrKq6yPNDsaY DjOKLAsA7IxHV2k9n5VX45Uxx0FZIR/TWrzTO2xgAbgHyyL7bvHasX3dniG1ZMRkPrBqI98JqhMm xVYSOy02MhYw6+CgbFmk0jpmkYXTkOubNZT9jw== </Modulus>
+<Exponent>AQAB</Exponent>
+</RSAKeyValue>
+</KeyValue>
+<X509Data>
+<X509Certificate> MIIH2DCCBcCgAwIBAgIKLTZBqgABAAUrwTANBgkqhkiG9w0BAQsFADCBvzELMAkGA1UEBhMCQ0wx HTAbBgNVBAgTFFJlZ2lvbiBNZXRyb3BvbGl0YW5hMREwDwYDVQQHEwhTYW50aWFnbzEUMBIGA1UE ChMLRS1DRVJUQ0hJTEUxIDAeBgNVBAsTF0F1dG9yaWRhZCBDZXJ0aWZpY2Fkb3JhMR4wHAYDVQQD ExVFLUNFUlRDSElMRSBDQSBGRVMgMDIxJjAkBgkqhkiG9w0BCQEWF3NjbGllbnRlQGUtY2VydGNo aWxlLmNsMB4XDTIzMDMxNTE1MzAxOVoXDTI2MDMxNDE1MzAxOVowgdQxCzAJBgNVBAYTAkNMMSIw IAYDVQQIExlNRVRST1BPTElUQU5BIERFIFNBTlRJQUdPMREwDwYDVQQHEwhTQU5USUFHTzEzMDEG A1UEChMqRUxBQk9SQURPUkEgWSBDT01FUkNJQUxJWkFET1JBIFZJTlRBR0UgU1BBMQowCAYDVQQL DAEqMSgwJgYDVQQDEx9DSFJJU1RJQU4gREUgTEEgRlVFTlRFIENBUlNURU5TMSMwIQYJKoZIhvcN AQkBFhRDREVMQUZVRTMxQEdNQUlMLkNPTTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEB AKzfsJZwK20L/c3DXhV7u46pnzk+LD6XaKdA4PTjDZ11JRdwL+i+vbPuppgdRTYkYJioPEFSChi5 s9q/v6fTIzrHxwxr2+UrmZ8iOFfkCiMy4ALsNqzXNfSqH3OFuXeWSrRIgdPTn3IsEP8OezvlnfLv teUmXw4eDAkLUbJtg+bJB+pIIcyMbmomGZkg6VUFDW0h2BMulUDW2QV6ea/4EibDXhqyqusjzQ7G mA4ziiwLAOyMR1dpPZ+VV+OVMcdBWSEf01q80ztsYAG4B8si+27x2rF93Z4htWTEZD6waiPfCaoT JsVWEjstNjIWMOvgoGxZpNI6ZpGF05DrmzWU/Y8CAwEAAaOCAr0wggK5MIIBXwYDVR0gBIIBVjCC AVIwggFOBggrBgEEAcNSBTCCAUAwPQYIKwYBBQUHAgEWMWh0dHBzOi8vd3d3LmUtY2VydGNoaWxl LmNsL3BvbGl0aWNhcy15LXByYWN0aWNhcy8wgf4GCCsGAQUFBwICMIHxHoHuAEUAbAAgAHIAZQBz AHAAbwBuAGQAZQByACAAZQBzAHQAZQAgAGYAbwByAG0AdQBsAGEAcgBpAG8AIABlAHMAIAB1AG4A IAByAGUAcQB1AGkAcwBpAHQAbwAgAGkAbgBkAGkAcwBwAGUAbgBzAGEAYgBsAGUAIABwAGEAcgBh ACAAZABhAHIAIABpAG4AaQBjAGkAbwAgAGEAbAAgAHAAcgBvAGMAZQBzAG8AIABkAGUAIABjAGUA cgB0AGkAZgBpAGMAYQBjAGkA8wBuAC4AIABQAG8AcwB0AGUAcgBpAG8AcgBtAGUAbgB0AGUALDAd BgNVHQ4EFgQUpgSwLbnoYmN2Y3OecbKA+1MTgS8wCwYDVR0PBAQDAgTwMCMGA1UdEQQcMBqgGAYI KwYBBAHBAQGgDBYKMTM0MzMwMzEtNzAfBgNVHSMEGDAWgBR01iGz9FroLXy7WQZjQ+9ptDqTBDBA BgNVHR8EOTA3MDWgM6Axhi9odHRwOi8vY3JsLmVjZXJ0Y2hpbGUuY2wvRS1DRVJUQ0hJTEVDQUZF UzAyLmNybDA9BggrBgEFBQcBAQQxMC8wLQYIKwYBBQUHMAGGIWh0dHA6Ly9vY3NwZmVzLmVjZXJ0 Y2hpbGUuY2wvb2NzcDA8BgkrBgEEAYI3FQcELzAtBiUrBgEEAYI3FQiB3dJNl9Q6homdBoeIzm+D r8xgRYbS7AiGx8p9AgFkAgEHMCMGA1UdEgQcMBqgGAYIKwYBBAHBAQKgDBYKOTY5MjgxODAtNTAN BgkqhkiG9w0BAQsFAAOCAgEAnh+O7n3FbNQYi12HDsIeD16o6FBVr09DX5O0uSj2p777aYCcV2Is nWwy8ltbx9i4/Tz80K+UuRW9aU8Wuu9/g5m7LHVn9C0fSPKK+cMFfXQiv3Ob9ESyz6bzv3AaVF17 m1ZSF29WzTOFtDsIqGm+uwh7Rbf3dw8Joqly+bYkZM4+NB2Dj9GhU7Ix4Fw3uBG7GLn6bjsy7M/V S44BF2iC1A79egKrnEZ2l3CMtInGiqS28NEwcgfHIcFnOXhEtsR+Sm4xQZcD6r2tsZ7UbZqtlxqO 81OnIxKC6N/3QowmvmrpF/e+Z2HJ80Ud0WNL9dnr7BT5A7kG2YA5CdiTbAMwCZVfmQhHG2G/CdFe 2WOouxzPOOircRtJYidns6Emr793DFGICJ1mn6eqx9psmnUTsCkw7U3qspZBUUUT0hB0YMlEsYtM LiBuW3Ic4ejakvHcuen0VJVb+HIwOqNqMEqNj1olx8Rr+SH65zmBiVluZIa4x5/yhFYz6fYPim61 s4gZ2pNk6jyB9Vr/5JdWX49YWYvT0bmSTFZSiDNEpL5HswVLKKSijlIh5Ir0XTsi2aBeBh7WnTOF IxQLZwdzySeMFGB5tCkI+3kX/cl6/zIX3A/OZki5s+WC+irNrMRBbuG+njoDGPF3bol6f+sacSp4 DPuEsGEiAbvzfdtTQ69bP+Q= </X509Certificate>
+</X509Data>
+</KeyInfo>
+</Signature>
+</DTE>
+<DTE version="1.0">
+<!--  O Win32 Chrome 131 central VERSION: v20190409  -->
+<Documento ID="MiPE76308012-16842">
+<Encabezado>
+<IdDoc>
+<TipoDTE>33</TipoDTE>
+<Folio>4198</Folio>
+<FchEmis>2025-01-08</FchEmis>
+<TpoTranCompra>1</TpoTranCompra>
+<TpoTranVenta>1</TpoTranVenta>
+<FmaPago>1</FmaPago>
+</IdDoc>
+<Emisor>
+<!--  EMTP  -->
+<RUTEmisor>76308012-9</RUTEmisor>
+<RznSoc>ELABORADORA Y COMERCIALIZADORA VINTAGE SPA</RznSoc>
+<GiroEmis>ELABORAR, COMERCIALIZAR, DISTRIBUIR CERVEZA, TRANSPORTE DE CARGA</GiroEmis>
+<Telefono>0 0</Telefono>
+<CorreoEmisor>CDELAFUE31@GMAIL.COM</CorreoEmisor>
+<Acteco>472200</Acteco>
+<CdgSIISucur>78179418</CdgSIISucur>
+<DirOrigen>RAUL MASSONE 3085</DirOrigen>
+<CmnaOrigen>MAIPU</CmnaOrigen>
+<CiudadOrigen>SANTIAGO</CiudadOrigen>
+</Emisor>
+<Receptor>
+<RUTRecep>76231880-6</RUTRecep>
+<RznSocRecep>RESTOBAR RUBIK LIMITADA</RznSocRecep>
+<GiroRecep>ACTIVIDADES DE RESTAURANTES Y DE SERVICI</GiroRecep>
+<DirRecep>SEMINARIO 515</DirRecep>
+<CmnaRecep>PROVIDENCIA</CmnaRecep>
+<CiudadRecep>SANTIAGO</CiudadRecep>
+</Receptor>
+<Transporte> </Transporte>
+<Totales>
+<MntNeto>91000</MntNeto>
+<TasaIVA>19.00</TasaIVA>
+<IVA>17290</IVA>
+<ImptoReten>
+<TipoImp>26</TipoImp>
+<TasaImp>20.50</TasaImp>
+<MontoImp>6150</MontoImp>
+</ImptoReten>
+<MntTotal>114440</MntTotal>
+</Totales>
+</Encabezado>
+<Detalle>
+<NroLinDet>1</NroLinDet>
+<NmbItem>Barril 30L West Coast IPA</NmbItem>
+<DscItem>* Impuesto Adic.: Cervezas y Otras bebidas alcohólicas 20,5%</DscItem>
+<QtyItem>1.00</QtyItem>
+<PrcItem>30000.00</PrcItem>
+<CodImpAdic>26</CodImpAdic>
+<MontoItem>30000</MontoItem>
+</Detalle>
+<Detalle>
+<NroLinDet>2</NroLinDet>
+<NmbItem>Logistica</NmbItem>
+<QtyItem>1.00</QtyItem>
+<PrcItem>61000.00</PrcItem>
+<MontoItem>61000</MontoItem>
+</Detalle>
+<TED version="1.0">
+<DD>
+<RE>76308012-9</RE>
+<TD>33</TD>
+<F>4198</F>
+<FE>2025-01-08</FE>
+<RR>76231880-6</RR>
+<RSR>RESTOBAR RUBIK LIMITADA</RSR>
+<MNT>114440</MNT>
+<IT1>Barril 30L West Coast IPA</IT1>
+<CAF version="1.0">
+<DA>
+<RE>76308012-9</RE>
+<RS>ELABORADORA Y COMERCIALIZADORA VINTAGE S</RS>
+<TD>33</TD>
+<RNG>
+<D>4198</D>
+<H>4198</H>
+</RNG>
+<FA>2025-01-08</FA>
+<RSAPK>
+<M>sxh1Qs+Bd/Lztz8IfJbrfJiomL9bDP4Beh2w5vICt4eLG0d9CC9PMFtAwY4BtHx3vVbNdjQm1OYsRFpcnyaggw==</M>
+<E>Aw==</E>
+</RSAPK>
+<IDK>300</IDK>
+</DA>
+<FRMA algoritmo="SHA1withRSA">S8jst5NkZO3W3Sbp0kx4+Fy5m4zRVmWUbFg8rWW+XQrboGjcM9OgJKdU1RFMZNksY8cvmp6vMFEuiJ9yXeDgVQ==</FRMA>
+</CAF>
+<TSTED>2025-01-08T09:00:10</TSTED>
+</DD>
+<FRMT algoritmo="SHA1withRSA">DISC+UzgNyg9HZhHLax/WEr7lRuFzyFNYEiw5YQn9Pzq2QhK/xmDprIuEOXyoslf3V4LKl9qQ9DCJsw2Lf2PCQ==</FRMT>
+</TED>
+<TmstFirma>2025-01-08T09:00:10</TmstFirma>
+</Documento>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#">
+<SignedInfo>
+<CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+<SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/>
+<Reference URI="#MiPE76308012-16842">
+<Transforms>
+<Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+</Transforms>
+<DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/>
+<DigestValue>kQkLfSlv0VxgkHIs09sABekqk5U=</DigestValue>
+</Reference>
+</SignedInfo>
+<SignatureValue> BNpBHIG+imalPaQ3fXJalefigtFAY8VmEonbMgWMTjpipvnTLmWnrZ7bvNQeEe8vqvy0PJWfJ4D4 2x3CwLQoAEfmZwqRAm0K4ACf4OxAHilYhKoFoPwYS4gQQBHNJx3p57Cfe64HCpTq66T723OhlSd7 s0SbKu1Yu8gmonmqO133RLWi/KiHB72SmSF7q1RSI4ppHT5zkBt3Emlh86hFbfIZOnH28TUfVZhT SIJJIycnXsZFPUHaZESNDhG41++jx7d72IP2Zgm224vSN3ZJi1p3j0L4TRW7IC+8OwShdz4Aypj1 NJtVFUKAIiROcPOf9MwVKV0uWNe21+hKpDOqkA== </SignatureValue>
+<KeyInfo>
+<KeyValue>
+<RSAKeyValue>
+<Modulus> rN+wlnArbQv9zcNeFXu7jqmfOT4sPpdop0Dg9OMNnXUlF3Av6L69s+6mmB1FNiRgmKg8QVIKGLmz 2r+/p9MjOsfHDGvb5SuZnyI4V+QKIzLgAuw2rNc19Kofc4W5d5ZKtEiB09OfciwQ/w57O+Wd8u+1 5SZfDh4MCQtRsm2D5skH6kghzIxuaiYZmSDpVQUNbSHYEy6VQNbZBXp5r/gSJsNeGrKq6yPNDsaY DjOKLAsA7IxHV2k9n5VX45Uxx0FZIR/TWrzTO2xgAbgHyyL7bvHasX3dniG1ZMRkPrBqI98JqhMm xVYSOy02MhYw6+CgbFmk0jpmkYXTkOubNZT9jw== </Modulus>
+<Exponent>AQAB</Exponent>
+</RSAKeyValue>
+</KeyValue>
+<X509Data>
+<X509Certificate> MIIH2DCCBcCgAwIBAgIKLTZBqgABAAUrwTANBgkqhkiG9w0BAQsFADCBvzELMAkGA1UEBhMCQ0wx HTAbBgNVBAgTFFJlZ2lvbiBNZXRyb3BvbGl0YW5hMREwDwYDVQQHEwhTYW50aWFnbzEUMBIGA1UE ChMLRS1DRVJUQ0hJTEUxIDAeBgNVBAsTF0F1dG9yaWRhZCBDZXJ0aWZpY2Fkb3JhMR4wHAYDVQQD ExVFLUNFUlRDSElMRSBDQSBGRVMgMDIxJjAkBgkqhkiG9w0BCQEWF3NjbGllbnRlQGUtY2VydGNo aWxlLmNsMB4XDTIzMDMxNTE1MzAxOVoXDTI2MDMxNDE1MzAxOVowgdQxCzAJBgNVBAYTAkNMMSIw IAYDVQQIExlNRVRST1BPTElUQU5BIERFIFNBTlRJQUdPMREwDwYDVQQHEwhTQU5USUFHTzEzMDEG A1UEChMqRUxBQk9SQURPUkEgWSBDT01FUkNJQUxJWkFET1JBIFZJTlRBR0UgU1BBMQowCAYDVQQL DAEqMSgwJgYDVQQDEx9DSFJJU1RJQU4gREUgTEEgRlVFTlRFIENBUlNURU5TMSMwIQYJKoZIhvcN AQkBFhRDREVMQUZVRTMxQEdNQUlMLkNPTTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEB AKzfsJZwK20L/c3DXhV7u46pnzk+LD6XaKdA4PTjDZ11JRdwL+i+vbPuppgdRTYkYJioPEFSChi5 s9q/v6fTIzrHxwxr2+UrmZ8iOFfkCiMy4ALsNqzXNfSqH3OFuXeWSrRIgdPTn3IsEP8OezvlnfLv teUmXw4eDAkLUbJtg+bJB+pIIcyMbmomGZkg6VUFDW0h2BMulUDW2QV6ea/4EibDXhqyqusjzQ7G mA4ziiwLAOyMR1dpPZ+VV+OVMcdBWSEf01q80ztsYAG4B8si+27x2rF93Z4htWTEZD6waiPfCaoT JsVWEjstNjIWMOvgoGxZpNI6ZpGF05DrmzWU/Y8CAwEAAaOCAr0wggK5MIIBXwYDVR0gBIIBVjCC AVIwggFOBggrBgEEAcNSBTCCAUAwPQYIKwYBBQUHAgEWMWh0dHBzOi8vd3d3LmUtY2VydGNoaWxl LmNsL3BvbGl0aWNhcy15LXByYWN0aWNhcy8wgf4GCCsGAQUFBwICMIHxHoHuAEUAbAAgAHIAZQBz AHAAbwBuAGQAZQByACAAZQBzAHQAZQAgAGYAbwByAG0AdQBsAGEAcgBpAG8AIABlAHMAIAB1AG4A IAByAGUAcQB1AGkAcwBpAHQAbwAgAGkAbgBkAGkAcwBwAGUAbgBzAGEAYgBsAGUAIABwAGEAcgBh ACAAZABhAHIAIABpAG4AaQBjAGkAbwAgAGEAbAAgAHAAcgBvAGMAZQBzAG8AIABkAGUAIABjAGUA cgB0AGkAZgBpAGMAYQBjAGkA8wBuAC4AIABQAG8AcwB0AGUAcgBpAG8AcgBtAGUAbgB0AGUALDAd BgNVHQ4EFgQUpgSwLbnoYmN2Y3OecbKA+1MTgS8wCwYDVR0PBAQDAgTwMCMGA1UdEQQcMBqgGAYI KwYBBAHBAQGgDBYKMTM0MzMwMzEtNzAfBgNVHSMEGDAWgBR01iGz9FroLXy7WQZjQ+9ptDqTBDBA BgNVHR8EOTA3MDWgM6Axhi9odHRwOi8vY3JsLmVjZXJ0Y2hpbGUuY2wvRS1DRVJUQ0hJTEVDQUZF UzAyLmNybDA9BggrBgEFBQcBAQQxMC8wLQYIKwYBBQUHMAGGIWh0dHA6Ly9vY3NwZmVzLmVjZXJ0 Y2hpbGUuY2wvb2NzcDA8BgkrBgEEAYI3FQcELzAtBiUrBgEEAYI3FQiB3dJNl9Q6homdBoeIzm+D r8xgRYbS7AiGx8p9AgFkAgEHMCMGA1UdEgQcMBqgGAYIKwYBBAHBAQKgDBYKOTY5MjgxODAtNTAN BgkqhkiG9w0BAQsFAAOCAgEAnh+O7n3FbNQYi12HDsIeD16o6FBVr09DX5O0uSj2p777aYCcV2Is nWwy8ltbx9i4/Tz80K+UuRW9aU8Wuu9/g5m7LHVn9C0fSPKK+cMFfXQiv3Ob9ESyz6bzv3AaVF17 m1ZSF29WzTOFtDsIqGm+uwh7Rbf3dw8Joqly+bYkZM4+NB2Dj9GhU7Ix4Fw3uBG7GLn6bjsy7M/V S44BF2iC1A79egKrnEZ2l3CMtInGiqS28NEwcgfHIcFnOXhEtsR+Sm4xQZcD6r2tsZ7UbZqtlxqO 81OnIxKC6N/3QowmvmrpF/e+Z2HJ80Ud0WNL9dnr7BT5A7kG2YA5CdiTbAMwCZVfmQhHG2G/CdFe 2WOouxzPOOircRtJYidns6Emr793DFGICJ1mn6eqx9psmnUTsCkw7U3qspZBUUUT0hB0YMlEsYtM LiBuW3Ic4ejakvHcuen0VJVb+HIwOqNqMEqNj1olx8Rr+SH65zmBiVluZIa4x5/yhFYz6fYPim61 s4gZ2pNk6jyB9Vr/5JdWX49YWYvT0bmSTFZSiDNEpL5HswVLKKSijlIh5Ir0XTsi2aBeBh7WnTOF IxQLZwdzySeMFGB5tCkI+3kX/cl6/zIX3A/OZki5s+WC+irNrMRBbuG+njoDGPF3bol6f+sacSp4 DPuEsGEiAbvzfdtTQ69bP+Q= </X509Certificate>
+</X509Data>
+</KeyInfo>
+</Signature>
+</DTE>
+<DTE version="1.0">
+<!--  O Win32 Chrome 131 central VERSION: v20190409  -->
+<Documento ID="MiPE76308012-22220">
+<Encabezado>
+<IdDoc>
+<TipoDTE>33</TipoDTE>
+<Folio>4197</Folio>
+<FchEmis>2025-01-08</FchEmis>
+<TpoTranCompra>1</TpoTranCompra>
+<TpoTranVenta>1</TpoTranVenta>
+<FmaPago>1</FmaPago>
+</IdDoc>
+<Emisor>
+<!--  EMTP  -->
+<RUTEmisor>76308012-9</RUTEmisor>
+<RznSoc>ELABORADORA Y COMERCIALIZADORA VINTAGE SPA</RznSoc>
+<GiroEmis>ELABORAR, COMERCIALIZAR, DISTRIBUIR CERVEZA, TRANSPORTE DE CARGA</GiroEmis>
+<Telefono>0 0</Telefono>
+<CorreoEmisor>CDELAFUE31@GMAIL.COM</CorreoEmisor>
+<Acteco>110300</Acteco>
+<CdgSIISucur>78179418</CdgSIISucur>
+<DirOrigen>RAUL MASSONE 3085</DirOrigen>
+<CmnaOrigen>MAIPU</CmnaOrigen>
+<CiudadOrigen>SANTIAGO</CiudadOrigen>
+</Emisor>
+<Receptor>
+<RUTRecep>77594422-6</RUTRecep>
+<RznSocRecep>SOCIEDAD GASTRONOMICA BARVEDA LIMITADA</RznSocRecep>
+<GiroRecep>ACTIVIDADES DE RESTAURANTES Y DE SERVICI</GiroRecep>
+<DirRecep>BRASIL 552</DirRecep>
+<CmnaRecep>SANTIAGO</CmnaRecep>
+<CiudadRecep>SANTIAGO</CiudadRecep>
+</Receptor>
+<Transporte> </Transporte>
+<Totales>
+<MntNeto>146370</MntNeto>
+<TasaIVA>19.00</TasaIVA>
+<IVA>27810</IVA>
+<ImptoReten>
+<TipoImp>26</TipoImp>
+<TasaImp>20.50</TasaImp>
+<MontoImp>10250</MontoImp>
+</ImptoReten>
+<MntTotal>184430</MntTotal>
+</Totales>
+</Encabezado>
+<Detalle>
+<NroLinDet>1</NroLinDet>
+<NmbItem>Barril 30L Scotch Ale</NmbItem>
+<DscItem>* Impuesto Adic.: Cervezas y Otras bebidas alcohólicas 20,5%</DscItem>
+<QtyItem>1.00</QtyItem>
+<PrcItem>20000.00</PrcItem>
+<CodImpAdic>26</CodImpAdic>
+<MontoItem>20000</MontoItem>
+</Detalle>
+<Detalle>
+<NroLinDet>2</NroLinDet>
+<NmbItem>Barril 30L West Coast IPA</NmbItem>
+<DscItem>* Impuesto Adic.: Cervezas y Otras bebidas alcohólicas 20,5%</DscItem>
+<QtyItem>1.00</QtyItem>
+<PrcItem>30000.00</PrcItem>
+<CodImpAdic>26</CodImpAdic>
+<MontoItem>30000</MontoItem>
+</Detalle>
+<Detalle>
+<NroLinDet>3</NroLinDet>
+<NmbItem>Logistica</NmbItem>
+<QtyItem>1.00</QtyItem>
+<PrcItem>96370.00</PrcItem>
+<MontoItem>96370</MontoItem>
+</Detalle>
+<TED version="1.0">
+<DD>
+<RE>76308012-9</RE>
+<TD>33</TD>
+<F>4197</F>
+<FE>2025-01-08</FE>
+<RR>77594422-6</RR>
+<RSR>SOCIEDAD GASTRONOMICA BARVEDA LIMITADA</RSR>
+<MNT>184430</MNT>
+<IT1>Barril 30L Scotch Ale</IT1>
+<CAF version="1.0">
+<DA>
+<RE>76308012-9</RE>
+<RS>ELABORADORA Y COMERCIALIZADORA VINTAGE S</RS>
+<TD>33</TD>
+<RNG>
+<D>4197</D>
+<H>4197</H>
+</RNG>
+<FA>2025-01-08</FA>
+<RSAPK>
+<M>3v7iJK3+uUS/WpaRD55vxmIUFf4hX+ddWL5iX3KHvl8vDbVuoTsrh0AbW6wJzI/f5LBNBAXghi7vdrsCt5QuMw==</M>
+<E>Aw==</E>
+</RSAPK>
+<IDK>300</IDK>
+</DA>
+<FRMA algoritmo="SHA1withRSA">YW0EFzhWK7QuIEYFGiLou8+iZ5HTxvyWENX8v9pN42hxS0oC8w8VP4Ebmmjw3Uz29tYQGh9/6oNgKSybVSYSkw==</FRMA>
+</CAF>
+<TSTED>2025-01-08T08:58:43</TSTED>
+</DD>
+<FRMT algoritmo="SHA1withRSA">fFVHe6PS4FuynShrMNnOIgth2RPRW7sXp0dg8RAp7ioTRY67wZ9EUbJaeb+MuhIIhWA1c7EK6E+CuI43l7U3cw==</FRMT>
+</TED>
+<TmstFirma>2025-01-08T08:58:43</TmstFirma>
+</Documento>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#">
+<SignedInfo>
+<CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+<SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/>
+<Reference URI="#MiPE76308012-22220">
+<Transforms>
+<Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+</Transforms>
+<DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/>
+<DigestValue>KrGlVkHIKcn1ddMU1RzJrv3uF9s=</DigestValue>
+</Reference>
+</SignedInfo>
+<SignatureValue> DgbB3pnHxBFBSWUkaRpNKMJMrac/7rDPxMclPjgszyspja8+dKoDDa9gkmvQJQBDr+NBqJggjNUw CrTqf3LHxxvB6q0WfpvY+CSOsp5NWg+0CFGMDqsqlMvNEAuzEQuULoAGOyc0gRVbvP0VWKaLg4KV 1WvOuu4FaetkeTjWc9ykwBlwNqhC69bL+TV86Ii512S1nHo/odDxqYnoMy5D89wYqnxW4xPp0DCJ EKpg/IrgO4wihhc9RLt37Le4d+gnmOmawWuE6yg1pXU/eQGY6g0xaFH5wUmW+fAUZxPgli8PHUy4 yDw/SHjAniHBlSI3PkKkvwheY298hON6nNrQug== </SignatureValue>
+<KeyInfo>
+<KeyValue>
+<RSAKeyValue>
+<Modulus> rN+wlnArbQv9zcNeFXu7jqmfOT4sPpdop0Dg9OMNnXUlF3Av6L69s+6mmB1FNiRgmKg8QVIKGLmz 2r+/p9MjOsfHDGvb5SuZnyI4V+QKIzLgAuw2rNc19Kofc4W5d5ZKtEiB09OfciwQ/w57O+Wd8u+1 5SZfDh4MCQtRsm2D5skH6kghzIxuaiYZmSDpVQUNbSHYEy6VQNbZBXp5r/gSJsNeGrKq6yPNDsaY DjOKLAsA7IxHV2k9n5VX45Uxx0FZIR/TWrzTO2xgAbgHyyL7bvHasX3dniG1ZMRkPrBqI98JqhMm xVYSOy02MhYw6+CgbFmk0jpmkYXTkOubNZT9jw== </Modulus>
+<Exponent>AQAB</Exponent>
+</RSAKeyValue>
+</KeyValue>
+<X509Data>
+<X509Certificate> MIIH2DCCBcCgAwIBAgIKLTZBqgABAAUrwTANBgkqhkiG9w0BAQsFADCBvzELMAkGA1UEBhMCQ0wx HTAbBgNVBAgTFFJlZ2lvbiBNZXRyb3BvbGl0YW5hMREwDwYDVQQHEwhTYW50aWFnbzEUMBIGA1UE ChMLRS1DRVJUQ0hJTEUxIDAeBgNVBAsTF0F1dG9yaWRhZCBDZXJ0aWZpY2Fkb3JhMR4wHAYDVQQD ExVFLUNFUlRDSElMRSBDQSBGRVMgMDIxJjAkBgkqhkiG9w0BCQEWF3NjbGllbnRlQGUtY2VydGNo aWxlLmNsMB4XDTIzMDMxNTE1MzAxOVoXDTI2MDMxNDE1MzAxOVowgdQxCzAJBgNVBAYTAkNMMSIw IAYDVQQIExlNRVRST1BPTElUQU5BIERFIFNBTlRJQUdPMREwDwYDVQQHEwhTQU5USUFHTzEzMDEG A1UEChMqRUxBQk9SQURPUkEgWSBDT01FUkNJQUxJWkFET1JBIFZJTlRBR0UgU1BBMQowCAYDVQQL DAEqMSgwJgYDVQQDEx9DSFJJU1RJQU4gREUgTEEgRlVFTlRFIENBUlNURU5TMSMwIQYJKoZIhvcN AQkBFhRDREVMQUZVRTMxQEdNQUlMLkNPTTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEB AKzfsJZwK20L/c3DXhV7u46pnzk+LD6XaKdA4PTjDZ11JRdwL+i+vbPuppgdRTYkYJioPEFSChi5 s9q/v6fTIzrHxwxr2+UrmZ8iOFfkCiMy4ALsNqzXNfSqH3OFuXeWSrRIgdPTn3IsEP8OezvlnfLv teUmXw4eDAkLUbJtg+bJB+pIIcyMbmomGZkg6VUFDW0h2BMulUDW2QV6ea/4EibDXhqyqusjzQ7G mA4ziiwLAOyMR1dpPZ+VV+OVMcdBWSEf01q80ztsYAG4B8si+27x2rF93Z4htWTEZD6waiPfCaoT JsVWEjstNjIWMOvgoGxZpNI6ZpGF05DrmzWU/Y8CAwEAAaOCAr0wggK5MIIBXwYDVR0gBIIBVjCC AVIwggFOBggrBgEEAcNSBTCCAUAwPQYIKwYBBQUHAgEWMWh0dHBzOi8vd3d3LmUtY2VydGNoaWxl LmNsL3BvbGl0aWNhcy15LXByYWN0aWNhcy8wgf4GCCsGAQUFBwICMIHxHoHuAEUAbAAgAHIAZQBz AHAAbwBuAGQAZQByACAAZQBzAHQAZQAgAGYAbwByAG0AdQBsAGEAcgBpAG8AIABlAHMAIAB1AG4A IAByAGUAcQB1AGkAcwBpAHQAbwAgAGkAbgBkAGkAcwBwAGUAbgBzAGEAYgBsAGUAIABwAGEAcgBh ACAAZABhAHIAIABpAG4AaQBjAGkAbwAgAGEAbAAgAHAAcgBvAGMAZQBzAG8AIABkAGUAIABjAGUA cgB0AGkAZgBpAGMAYQBjAGkA8wBuAC4AIABQAG8AcwB0AGUAcgBpAG8AcgBtAGUAbgB0AGUALDAd BgNVHQ4EFgQUpgSwLbnoYmN2Y3OecbKA+1MTgS8wCwYDVR0PBAQDAgTwMCMGA1UdEQQcMBqgGAYI KwYBBAHBAQGgDBYKMTM0MzMwMzEtNzAfBgNVHSMEGDAWgBR01iGz9FroLXy7WQZjQ+9ptDqTBDBA BgNVHR8EOTA3MDWgM6Axhi9odHRwOi8vY3JsLmVjZXJ0Y2hpbGUuY2wvRS1DRVJUQ0hJTEVDQUZF UzAyLmNybDA9BggrBgEFBQcBAQQxMC8wLQYIKwYBBQUHMAGGIWh0dHA6Ly9vY3NwZmVzLmVjZXJ0 Y2hpbGUuY2wvb2NzcDA8BgkrBgEEAYI3FQcELzAtBiUrBgEEAYI3FQiB3dJNl9Q6homdBoeIzm+D r8xgRYbS7AiGx8p9AgFkAgEHMCMGA1UdEgQcMBqgGAYIKwYBBAHBAQKgDBYKOTY5MjgxODAtNTAN BgkqhkiG9w0BAQsFAAOCAgEAnh+O7n3FbNQYi12HDsIeD16o6FBVr09DX5O0uSj2p777aYCcV2Is nWwy8ltbx9i4/Tz80K+UuRW9aU8Wuu9/g5m7LHVn9C0fSPKK+cMFfXQiv3Ob9ESyz6bzv3AaVF17 m1ZSF29WzTOFtDsIqGm+uwh7Rbf3dw8Joqly+bYkZM4+NB2Dj9GhU7Ix4Fw3uBG7GLn6bjsy7M/V S44BF2iC1A79egKrnEZ2l3CMtInGiqS28NEwcgfHIcFnOXhEtsR+Sm4xQZcD6r2tsZ7UbZqtlxqO 81OnIxKC6N/3QowmvmrpF/e+Z2HJ80Ud0WNL9dnr7BT5A7kG2YA5CdiTbAMwCZVfmQhHG2G/CdFe 2WOouxzPOOircRtJYidns6Emr793DFGICJ1mn6eqx9psmnUTsCkw7U3qspZBUUUT0hB0YMlEsYtM LiBuW3Ic4ejakvHcuen0VJVb+HIwOqNqMEqNj1olx8Rr+SH65zmBiVluZIa4x5/yhFYz6fYPim61 s4gZ2pNk6jyB9Vr/5JdWX49YWYvT0bmSTFZSiDNEpL5HswVLKKSijlIh5Ir0XTsi2aBeBh7WnTOF IxQLZwdzySeMFGB5tCkI+3kX/cl6/zIX3A/OZki5s+WC+irNrMRBbuG+njoDGPF3bol6f+sacSp4 DPuEsGEiAbvzfdtTQ69bP+Q= </X509Certificate>
+</X509Data>
+</KeyInfo>
+</Signature>
+</DTE>
+<DTE version="1.0">
+<!--  O Win32 Chrome 131 central VERSION: v20190409  -->
+<Documento ID="MiPE76308012-21558">
+<Encabezado>
+<IdDoc>
+<TipoDTE>33</TipoDTE>
+<Folio>4196</Folio>
+<FchEmis>2025-01-08</FchEmis>
+<TpoTranCompra>1</TpoTranCompra>
+<TpoTranVenta>1</TpoTranVenta>
+<FmaPago>1</FmaPago>
+</IdDoc>
+<Emisor>
+<!--  EMTP  -->
+<RUTEmisor>76308012-9</RUTEmisor>
+<RznSoc>ELABORADORA Y COMERCIALIZADORA VINTAGE SPA</RznSoc>
+<GiroEmis>ELABORAR, COMERCIALIZAR, DISTRIBUIR CERVEZA, TRANSPORTE DE CARGA</GiroEmis>
+<Telefono>0 0</Telefono>
+<CorreoEmisor>CDELAFUE31@GMAIL.COM</CorreoEmisor>
+<Acteco>110300</Acteco>
+<CdgSIISucur>78179418</CdgSIISucur>
+<DirOrigen>RAUL MASSONE 3085</DirOrigen>
+<CmnaOrigen>MAIPU</CmnaOrigen>
+<CiudadOrigen>SANTIAGO</CiudadOrigen>
+</Emisor>
+<Receptor>
+<RUTRecep>77220069-2</RUTRecep>
+<RznSocRecep>VDT SPA</RznSocRecep>
+<GiroRecep>ACTIVIDADES DE RESTAURANTES Y DE SERVICI</GiroRecep>
+<DirRecep>Manuel Montt 1201</DirRecep>
+<CmnaRecep>PROVIDENCIA</CmnaRecep>
+<CiudadRecep>Santiago</CiudadRecep>
+</Receptor>
+<Transporte> </Transporte>
+<Totales>
+<MntNeto>110740</MntNeto>
+<TasaIVA>19.00</TasaIVA>
+<IVA>21041</IVA>
+<ImptoReten>
+<TipoImp>26</TipoImp>
+<TasaImp>20.50</TasaImp>
+<MontoImp>8200</MontoImp>
+</ImptoReten>
+<MntTotal>139981</MntTotal>
+</Totales>
+</Encabezado>
+<Detalle>
+<NroLinDet>1</NroLinDet>
+<NmbItem>Barril 30L Scotch Ale</NmbItem>
+<DscItem>* Impuesto Adic.: Cervezas y Otras bebidas alcohólicas 20,5%</DscItem>
+<QtyItem>2.00</QtyItem>
+<PrcItem>20000.00</PrcItem>
+<CodImpAdic>26</CodImpAdic>
+<MontoItem>40000</MontoItem>
+</Detalle>
+<Detalle>
+<NroLinDet>2</NroLinDet>
+<NmbItem>Logistica</NmbItem>
+<QtyItem>1.00</QtyItem>
+<PrcItem>70740.00</PrcItem>
+<MontoItem>70740</MontoItem>
+</Detalle>
+<TED version="1.0">
+<DD>
+<RE>76308012-9</RE>
+<TD>33</TD>
+<F>4196</F>
+<FE>2025-01-08</FE>
+<RR>77220069-2</RR>
+<RSR>VDT SPA</RSR>
+<MNT>139981</MNT>
+<IT1>Barril 30L Scotch Ale</IT1>
+<CAF version="1.0">
+<DA>
+<RE>76308012-9</RE>
+<RS>ELABORADORA Y COMERCIALIZADORA VINTAGE S</RS>
+<TD>33</TD>
+<RNG>
+<D>4196</D>
+<H>4196</H>
+</RNG>
+<FA>2025-01-08</FA>
+<RSAPK>
+<M>tG7yA26lq5YTHa1uSfDvFHYkHC/nStqWDyq4zUrYamVGcblOTaXTtA/BOpJATe5v577ajRyvL+twRlD26XVujw==</M>
+<E>Aw==</E>
+</RSAPK>
+<IDK>300</IDK>
+</DA>
+<FRMA algoritmo="SHA1withRSA">mupxLehAH0UMALOrQ9PphypYpcxr2aP71o9gj6WniMxIbMViSNAW50l+fmSP2bpe3/mVeMhbdS2mQg2CLBScuA==</FRMA>
+</CAF>
+<TSTED>2025-01-08T08:55:06</TSTED>
+</DD>
+<FRMT algoritmo="SHA1withRSA">s2Lv2Oic4eDmUztJUvR1UOLNCNbnKHhu5Fblq3AQUuv8ixSmU6T3fY0dKCnlWlCL66AcwY/x9AvSUuYaaussaA==</FRMT>
+</TED>
+<TmstFirma>2025-01-08T08:55:06</TmstFirma>
+</Documento>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#">
+<SignedInfo>
+<CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+<SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/>
+<Reference URI="#MiPE76308012-21558">
+<Transforms>
+<Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+</Transforms>
+<DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/>
+<DigestValue>6LXNdZj53UyBzEI6xroLANeZzWk=</DigestValue>
+</Reference>
+</SignedInfo>
+<SignatureValue> BEHof5PscqnkgJGai6uAsUwiESjvvmFSp5HdJVG1TNHYEXnELldxc6mxlafE5G+c+fCmjzPIAr8m 8dKzmUx5AFe/Fl0MzOcJ8qAPhZHYptDqFPfI0B9bEO5Slaqhd9eh3rEgiyVJ1dQzdEcwFkn91qIt 2hUAH5m1gK479p25+odfvb/8jzx7bl1dtzDHhgt+Gv8q8dP38xkE1n0T1YP16D5Fdl/JnvxG4ma4 YyMiIuCYoDshRIzo/tV6ruXMLC8e74HMdjBjNWxPqAyur8qY4MkjxHzOca877ZPW1tJfEJw3nNJ8 YfMgSXqBuMC+9ZJf/L5TQN9sn8a7q+NFE4YKug== </SignatureValue>
+<KeyInfo>
+<KeyValue>
+<RSAKeyValue>
+<Modulus> rN+wlnArbQv9zcNeFXu7jqmfOT4sPpdop0Dg9OMNnXUlF3Av6L69s+6mmB1FNiRgmKg8QVIKGLmz 2r+/p9MjOsfHDGvb5SuZnyI4V+QKIzLgAuw2rNc19Kofc4W5d5ZKtEiB09OfciwQ/w57O+Wd8u+1 5SZfDh4MCQtRsm2D5skH6kghzIxuaiYZmSDpVQUNbSHYEy6VQNbZBXp5r/gSJsNeGrKq6yPNDsaY DjOKLAsA7IxHV2k9n5VX45Uxx0FZIR/TWrzTO2xgAbgHyyL7bvHasX3dniG1ZMRkPrBqI98JqhMm xVYSOy02MhYw6+CgbFmk0jpmkYXTkOubNZT9jw== </Modulus>
+<Exponent>AQAB</Exponent>
+</RSAKeyValue>
+</KeyValue>
+<X509Data>
+<X509Certificate> MIIH2DCCBcCgAwIBAgIKLTZBqgABAAUrwTANBgkqhkiG9w0BAQsFADCBvzELMAkGA1UEBhMCQ0wx HTAbBgNVBAgTFFJlZ2lvbiBNZXRyb3BvbGl0YW5hMREwDwYDVQQHEwhTYW50aWFnbzEUMBIGA1UE ChMLRS1DRVJUQ0hJTEUxIDAeBgNVBAsTF0F1dG9yaWRhZCBDZXJ0aWZpY2Fkb3JhMR4wHAYDVQQD ExVFLUNFUlRDSElMRSBDQSBGRVMgMDIxJjAkBgkqhkiG9w0BCQEWF3NjbGllbnRlQGUtY2VydGNo aWxlLmNsMB4XDTIzMDMxNTE1MzAxOVoXDTI2MDMxNDE1MzAxOVowgdQxCzAJBgNVBAYTAkNMMSIw IAYDVQQIExlNRVRST1BPTElUQU5BIERFIFNBTlRJQUdPMREwDwYDVQQHEwhTQU5USUFHTzEzMDEG A1UEChMqRUxBQk9SQURPUkEgWSBDT01FUkNJQUxJWkFET1JBIFZJTlRBR0UgU1BBMQowCAYDVQQL DAEqMSgwJgYDVQQDEx9DSFJJU1RJQU4gREUgTEEgRlVFTlRFIENBUlNURU5TMSMwIQYJKoZIhvcN AQkBFhRDREVMQUZVRTMxQEdNQUlMLkNPTTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEB AKzfsJZwK20L/c3DXhV7u46pnzk+LD6XaKdA4PTjDZ11JRdwL+i+vbPuppgdRTYkYJioPEFSChi5 s9q/v6fTIzrHxwxr2+UrmZ8iOFfkCiMy4ALsNqzXNfSqH3OFuXeWSrRIgdPTn3IsEP8OezvlnfLv teUmXw4eDAkLUbJtg+bJB+pIIcyMbmomGZkg6VUFDW0h2BMulUDW2QV6ea/4EibDXhqyqusjzQ7G mA4ziiwLAOyMR1dpPZ+VV+OVMcdBWSEf01q80ztsYAG4B8si+27x2rF93Z4htWTEZD6waiPfCaoT JsVWEjstNjIWMOvgoGxZpNI6ZpGF05DrmzWU/Y8CAwEAAaOCAr0wggK5MIIBXwYDVR0gBIIBVjCC AVIwggFOBggrBgEEAcNSBTCCAUAwPQYIKwYBBQUHAgEWMWh0dHBzOi8vd3d3LmUtY2VydGNoaWxl LmNsL3BvbGl0aWNhcy15LXByYWN0aWNhcy8wgf4GCCsGAQUFBwICMIHxHoHuAEUAbAAgAHIAZQBz AHAAbwBuAGQAZQByACAAZQBzAHQAZQAgAGYAbwByAG0AdQBsAGEAcgBpAG8AIABlAHMAIAB1AG4A IAByAGUAcQB1AGkAcwBpAHQAbwAgAGkAbgBkAGkAcwBwAGUAbgBzAGEAYgBsAGUAIABwAGEAcgBh ACAAZABhAHIAIABpAG4AaQBjAGkAbwAgAGEAbAAgAHAAcgBvAGMAZQBzAG8AIABkAGUAIABjAGUA cgB0AGkAZgBpAGMAYQBjAGkA8wBuAC4AIABQAG8AcwB0AGUAcgBpAG8AcgBtAGUAbgB0AGUALDAd BgNVHQ4EFgQUpgSwLbnoYmN2Y3OecbKA+1MTgS8wCwYDVR0PBAQDAgTwMCMGA1UdEQQcMBqgGAYI KwYBBAHBAQGgDBYKMTM0MzMwMzEtNzAfBgNVHSMEGDAWgBR01iGz9FroLXy7WQZjQ+9ptDqTBDBA BgNVHR8EOTA3MDWgM6Axhi9odHRwOi8vY3JsLmVjZXJ0Y2hpbGUuY2wvRS1DRVJUQ0hJTEVDQUZF UzAyLmNybDA9BggrBgEFBQcBAQQxMC8wLQYIKwYBBQUHMAGGIWh0dHA6Ly9vY3NwZmVzLmVjZXJ0 Y2hpbGUuY2wvb2NzcDA8BgkrBgEEAYI3FQcELzAtBiUrBgEEAYI3FQiB3dJNl9Q6homdBoeIzm+D r8xgRYbS7AiGx8p9AgFkAgEHMCMGA1UdEgQcMBqgGAYIKwYBBAHBAQKgDBYKOTY5MjgxODAtNTAN BgkqhkiG9w0BAQsFAAOCAgEAnh+O7n3FbNQYi12HDsIeD16o6FBVr09DX5O0uSj2p777aYCcV2Is nWwy8ltbx9i4/Tz80K+UuRW9aU8Wuu9/g5m7LHVn9C0fSPKK+cMFfXQiv3Ob9ESyz6bzv3AaVF17 m1ZSF29WzTOFtDsIqGm+uwh7Rbf3dw8Joqly+bYkZM4+NB2Dj9GhU7Ix4Fw3uBG7GLn6bjsy7M/V S44BF2iC1A79egKrnEZ2l3CMtInGiqS28NEwcgfHIcFnOXhEtsR+Sm4xQZcD6r2tsZ7UbZqtlxqO 81OnIxKC6N/3QowmvmrpF/e+Z2HJ80Ud0WNL9dnr7BT5A7kG2YA5CdiTbAMwCZVfmQhHG2G/CdFe 2WOouxzPOOircRtJYidns6Emr793DFGICJ1mn6eqx9psmnUTsCkw7U3qspZBUUUT0hB0YMlEsYtM LiBuW3Ic4ejakvHcuen0VJVb+HIwOqNqMEqNj1olx8Rr+SH65zmBiVluZIa4x5/yhFYz6fYPim61 s4gZ2pNk6jyB9Vr/5JdWX49YWYvT0bmSTFZSiDNEpL5HswVLKKSijlIh5Ir0XTsi2aBeBh7WnTOF IxQLZwdzySeMFGB5tCkI+3kX/cl6/zIX3A/OZki5s+WC+irNrMRBbuG+njoDGPF3bol6f+sacSp4 DPuEsGEiAbvzfdtTQ69bP+Q= </X509Certificate>
+</X509Data>
+</KeyInfo>
+</Signature>
+</DTE>
+<DTE version="1.0">
+<!--  O Win32 Chrome 131 central VERSION: v20190409  -->
+<Documento ID="MiPE76308012-13554">
+<Encabezado>
+<IdDoc>
+<TipoDTE>33</TipoDTE>
+<Folio>4195</Folio>
+<FchEmis>2025-01-08</FchEmis>
+<TpoTranCompra>1</TpoTranCompra>
+<TpoTranVenta>1</TpoTranVenta>
+<FmaPago>1</FmaPago>
+</IdDoc>
+<Emisor>
+<!--  EMTP  -->
+<RUTEmisor>76308012-9</RUTEmisor>
+<RznSoc>ELABORADORA Y COMERCIALIZADORA VINTAGE SPA</RznSoc>
+<GiroEmis>ELABORAR, COMERCIALIZAR, DISTRIBUIR CERVEZA, TRANSPORTE DE CARGA</GiroEmis>
+<Telefono>0 0</Telefono>
+<CorreoEmisor>CDELAFUE31@GMAIL.COM</CorreoEmisor>
+<Acteco>472200</Acteco>
+<CdgSIISucur>78179418</CdgSIISucur>
+<DirOrigen>RAUL MASSONE 3085</DirOrigen>
+<CmnaOrigen>MAIPU</CmnaOrigen>
+<CiudadOrigen>SANTIAGO</CiudadOrigen>
+</Emisor>
+<Receptor>
+<RUTRecep>77166721-K</RUTRecep>
+<RznSocRecep>NEUROGASTRONOMICA AMADEUS SPA</RznSocRecep>
+<GiroRecep>ACTIVIDADES DE RESTAURANTES Y DE SERVICI</GiroRecep>
+<DirRecep>GENERAL BUSTAMANTE 50</DirRecep>
+<CmnaRecep>PROVIDENCIA</CmnaRecep>
+<CiudadRecep>Santiago</CiudadRecep>
+</Receptor>
+<Transporte> </Transporte>
+<Totales>
+<MntNeto>55370</MntNeto>
+<TasaIVA>19.00</TasaIVA>
+<IVA>10520</IVA>
+<ImptoReten>
+<TipoImp>26</TipoImp>
+<TasaImp>20.50</TasaImp>
+<MontoImp>4100</MontoImp>
+</ImptoReten>
+<MntTotal>69990</MntTotal>
+</Totales>
+</Encabezado>
+<Detalle>
+<NroLinDet>1</NroLinDet>
+<NmbItem>Barril 30L Scotch Ale</NmbItem>
+<DscItem>* Impuesto Adic.: Cervezas y Otras bebidas alcohólicas 20,5%</DscItem>
+<QtyItem>1.00</QtyItem>
+<PrcItem>20000.00</PrcItem>
+<CodImpAdic>26</CodImpAdic>
+<MontoItem>20000</MontoItem>
+</Detalle>
+<Detalle>
+<NroLinDet>2</NroLinDet>
+<NmbItem>Logistica</NmbItem>
+<QtyItem>1.00</QtyItem>
+<PrcItem>35370.00</PrcItem>
+<MontoItem>35370</MontoItem>
+</Detalle>
+<TED version="1.0">
+<DD>
+<RE>76308012-9</RE>
+<TD>33</TD>
+<F>4195</F>
+<FE>2025-01-08</FE>
+<RR>77166721-K</RR>
+<RSR>NEUROGASTRONOMICA AMADEUS SPA</RSR>
+<MNT>69990</MNT>
+<IT1>Barril 30L Scotch Ale</IT1>
+<CAF version="1.0">
+<DA>
+<RE>76308012-9</RE>
+<RS>ELABORADORA Y COMERCIALIZADORA VINTAGE S</RS>
+<TD>33</TD>
+<RNG>
+<D>4195</D>
+<H>4195</H>
+</RNG>
+<FA>2025-01-08</FA>
+<RSAPK>
+<M>2E+dj4Az1FVA5+afRxiv1P/QKCiLMO+LwdpLpnly+7zleyVXwmAJt0zbqFU43gAKdp3CHuFuQ/NARSKuZ0heuQ==</M>
+<E>Aw==</E>
+</RSAPK>
+<IDK>300</IDK>
+</DA>
+<FRMA algoritmo="SHA1withRSA">EFWxje1xU4EYmNTT6a4L27dWuebgwYgrrOlB86IDAXghYoqSJeqhqPZy5abDBz9VIVGhlSZsip0g6iqeg5mxNA==</FRMA>
+</CAF>
+<TSTED>2025-01-08T08:53:51</TSTED>
+</DD>
+<FRMT algoritmo="SHA1withRSA">AwW7rK8yNRE1779pFt3zTD1FKkjAsF7UYckEq3Hag2IHTW+CmMVEILUJ0q9JjsRrn+wlWRK6bBba/9Kmwfoziw==</FRMT>
+</TED>
+<TmstFirma>2025-01-08T08:53:51</TmstFirma>
+</Documento>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#">
+<SignedInfo>
+<CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+<SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/>
+<Reference URI="#MiPE76308012-13554">
+<Transforms>
+<Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+</Transforms>
+<DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/>
+<DigestValue>uLZsLgcP6weZv++gVlj6L2+WJDk=</DigestValue>
+</Reference>
+</SignedInfo>
+<SignatureValue> OgEyGk+soDS8RxdgSrYFPk4BbYrwG50eDkD6t4lpow6hEFUguNZCvdhW5goLktMs8PQTmmpPGJTa k44KFFFAhzUh0kKBx4wZwEV/NjM0A3iQtE3JhqOV6ZN9zVDbnXy7B1Q7a10NkP8zBNWZg4xhqT9l 88WlUJXkPL8iNDw19uL7oYFH6QEmuoPYPhiCXju+P2WgEJYxiVUZKK2tWj4gXarphL9bYQe1Vw92 1tZmVOdkJji7BZyglBHwI5oI9nQ+d+toqYbvL/4IHKw4zD2UTo19Bc0ra1mtUMvz7ynETFG5+7ib kYyTZrmIwDxBFpqoObzVTwtrKVpyeq1LFwBCFA== </SignatureValue>
+<KeyInfo>
+<KeyValue>
+<RSAKeyValue>
+<Modulus> rN+wlnArbQv9zcNeFXu7jqmfOT4sPpdop0Dg9OMNnXUlF3Av6L69s+6mmB1FNiRgmKg8QVIKGLmz 2r+/p9MjOsfHDGvb5SuZnyI4V+QKIzLgAuw2rNc19Kofc4W5d5ZKtEiB09OfciwQ/w57O+Wd8u+1 5SZfDh4MCQtRsm2D5skH6kghzIxuaiYZmSDpVQUNbSHYEy6VQNbZBXp5r/gSJsNeGrKq6yPNDsaY DjOKLAsA7IxHV2k9n5VX45Uxx0FZIR/TWrzTO2xgAbgHyyL7bvHasX3dniG1ZMRkPrBqI98JqhMm xVYSOy02MhYw6+CgbFmk0jpmkYXTkOubNZT9jw== </Modulus>
+<Exponent>AQAB</Exponent>
+</RSAKeyValue>
+</KeyValue>
+<X509Data>
+<X509Certificate> MIIH2DCCBcCgAwIBAgIKLTZBqgABAAUrwTANBgkqhkiG9w0BAQsFADCBvzELMAkGA1UEBhMCQ0wx HTAbBgNVBAgTFFJlZ2lvbiBNZXRyb3BvbGl0YW5hMREwDwYDVQQHEwhTYW50aWFnbzEUMBIGA1UE ChMLRS1DRVJUQ0hJTEUxIDAeBgNVBAsTF0F1dG9yaWRhZCBDZXJ0aWZpY2Fkb3JhMR4wHAYDVQQD ExVFLUNFUlRDSElMRSBDQSBGRVMgMDIxJjAkBgkqhkiG9w0BCQEWF3NjbGllbnRlQGUtY2VydGNo aWxlLmNsMB4XDTIzMDMxNTE1MzAxOVoXDTI2MDMxNDE1MzAxOVowgdQxCzAJBgNVBAYTAkNMMSIw IAYDVQQIExlNRVRST1BPTElUQU5BIERFIFNBTlRJQUdPMREwDwYDVQQHEwhTQU5USUFHTzEzMDEG A1UEChMqRUxBQk9SQURPUkEgWSBDT01FUkNJQUxJWkFET1JBIFZJTlRBR0UgU1BBMQowCAYDVQQL DAEqMSgwJgYDVQQDEx9DSFJJU1RJQU4gREUgTEEgRlVFTlRFIENBUlNURU5TMSMwIQYJKoZIhvcN AQkBFhRDREVMQUZVRTMxQEdNQUlMLkNPTTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEB AKzfsJZwK20L/c3DXhV7u46pnzk+LD6XaKdA4PTjDZ11JRdwL+i+vbPuppgdRTYkYJioPEFSChi5 s9q/v6fTIzrHxwxr2+UrmZ8iOFfkCiMy4ALsNqzXNfSqH3OFuXeWSrRIgdPTn3IsEP8OezvlnfLv teUmXw4eDAkLUbJtg+bJB+pIIcyMbmomGZkg6VUFDW0h2BMulUDW2QV6ea/4EibDXhqyqusjzQ7G mA4ziiwLAOyMR1dpPZ+VV+OVMcdBWSEf01q80ztsYAG4B8si+27x2rF93Z4htWTEZD6waiPfCaoT JsVWEjstNjIWMOvgoGxZpNI6ZpGF05DrmzWU/Y8CAwEAAaOCAr0wggK5MIIBXwYDVR0gBIIBVjCC AVIwggFOBggrBgEEAcNSBTCCAUAwPQYIKwYBBQUHAgEWMWh0dHBzOi8vd3d3LmUtY2VydGNoaWxl LmNsL3BvbGl0aWNhcy15LXByYWN0aWNhcy8wgf4GCCsGAQUFBwICMIHxHoHuAEUAbAAgAHIAZQBz AHAAbwBuAGQAZQByACAAZQBzAHQAZQAgAGYAbwByAG0AdQBsAGEAcgBpAG8AIABlAHMAIAB1AG4A IAByAGUAcQB1AGkAcwBpAHQAbwAgAGkAbgBkAGkAcwBwAGUAbgBzAGEAYgBsAGUAIABwAGEAcgBh ACAAZABhAHIAIABpAG4AaQBjAGkAbwAgAGEAbAAgAHAAcgBvAGMAZQBzAG8AIABkAGUAIABjAGUA cgB0AGkAZgBpAGMAYQBjAGkA8wBuAC4AIABQAG8AcwB0AGUAcgBpAG8AcgBtAGUAbgB0AGUALDAd BgNVHQ4EFgQUpgSwLbnoYmN2Y3OecbKA+1MTgS8wCwYDVR0PBAQDAgTwMCMGA1UdEQQcMBqgGAYI KwYBBAHBAQGgDBYKMTM0MzMwMzEtNzAfBgNVHSMEGDAWgBR01iGz9FroLXy7WQZjQ+9ptDqTBDBA BgNVHR8EOTA3MDWgM6Axhi9odHRwOi8vY3JsLmVjZXJ0Y2hpbGUuY2wvRS1DRVJUQ0hJTEVDQUZF UzAyLmNybDA9BggrBgEFBQcBAQQxMC8wLQYIKwYBBQUHMAGGIWh0dHA6Ly9vY3NwZmVzLmVjZXJ0 Y2hpbGUuY2wvb2NzcDA8BgkrBgEEAYI3FQcELzAtBiUrBgEEAYI3FQiB3dJNl9Q6homdBoeIzm+D r8xgRYbS7AiGx8p9AgFkAgEHMCMGA1UdEgQcMBqgGAYIKwYBBAHBAQKgDBYKOTY5MjgxODAtNTAN BgkqhkiG9w0BAQsFAAOCAgEAnh+O7n3FbNQYi12HDsIeD16o6FBVr09DX5O0uSj2p777aYCcV2Is nWwy8ltbx9i4/Tz80K+UuRW9aU8Wuu9/g5m7LHVn9C0fSPKK+cMFfXQiv3Ob9ESyz6bzv3AaVF17 m1ZSF29WzTOFtDsIqGm+uwh7Rbf3dw8Joqly+bYkZM4+NB2Dj9GhU7Ix4Fw3uBG7GLn6bjsy7M/V S44BF2iC1A79egKrnEZ2l3CMtInGiqS28NEwcgfHIcFnOXhEtsR+Sm4xQZcD6r2tsZ7UbZqtlxqO 81OnIxKC6N/3QowmvmrpF/e+Z2HJ80Ud0WNL9dnr7BT5A7kG2YA5CdiTbAMwCZVfmQhHG2G/CdFe 2WOouxzPOOircRtJYidns6Emr793DFGICJ1mn6eqx9psmnUTsCkw7U3qspZBUUUT0hB0YMlEsYtM LiBuW3Ic4ejakvHcuen0VJVb+HIwOqNqMEqNj1olx8Rr+SH65zmBiVluZIa4x5/yhFYz6fYPim61 s4gZ2pNk6jyB9Vr/5JdWX49YWYvT0bmSTFZSiDNEpL5HswVLKKSijlIh5Ir0XTsi2aBeBh7WnTOF IxQLZwdzySeMFGB5tCkI+3kX/cl6/zIX3A/OZki5s+WC+irNrMRBbuG+njoDGPF3bol6f+sacSp4 DPuEsGEiAbvzfdtTQ69bP+Q= </X509Certificate>
+</X509Data>
+</KeyInfo>
+</Signature>
+</DTE>
+<DTE version="1.0">
+<!--  O Win32 Chrome 131 central VERSION: v20190409  -->
+<Documento ID="MiPE76308012-16013">
+<Encabezado>
+<IdDoc>
+<TipoDTE>33</TipoDTE>
+<Folio>4194</Folio>
+<FchEmis>2025-01-08</FchEmis>
+<TpoTranCompra>1</TpoTranCompra>
+<TpoTranVenta>1</TpoTranVenta>
+<FmaPago>1</FmaPago>
+</IdDoc>
+<Emisor>
+<!--  EMTP  -->
+<RUTEmisor>76308012-9</RUTEmisor>
+<RznSoc>ELABORADORA Y COMERCIALIZADORA VINTAGE SPA</RznSoc>
+<GiroEmis>ELABORAR, COMERCIALIZAR, DISTRIBUIR CERVEZA, TRANSPORTE DE CARGA</GiroEmis>
+<Telefono>0 0</Telefono>
+<CorreoEmisor>CDELAFUE31@GMAIL.COM</CorreoEmisor>
+<Acteco>110300</Acteco>
+<CdgSIISucur>78179418</CdgSIISucur>
+<DirOrigen>RAUL MASSONE 3085</DirOrigen>
+<CmnaOrigen>MAIPU</CmnaOrigen>
+<CiudadOrigen>SANTIAGO</CiudadOrigen>
+</Emisor>
+<Receptor>
+<RUTRecep>77126823-4</RUTRecep>
+<RznSocRecep>RESTAURANTE MARINA SPA</RznSocRecep>
+<GiroRecep>ACTIVIDADES DE RESTAURANTES Y DE SERVICI</GiroRecep>
+<DirRecep>TEGUALDA 1375</DirRecep>
+<CmnaRecep>PROVIDENCIA</CmnaRecep>
+<CiudadRecep>Santiago</CiudadRecep>
+</Receptor>
+<Transporte> </Transporte>
+<Totales>
+<MntNeto>110740</MntNeto>
+<TasaIVA>19.00</TasaIVA>
+<IVA>21041</IVA>
+<ImptoReten>
+<TipoImp>26</TipoImp>
+<TasaImp>20.50</TasaImp>
+<MontoImp>8200</MontoImp>
+</ImptoReten>
+<MntTotal>139981</MntTotal>
+</Totales>
+</Encabezado>
+<Detalle>
+<NroLinDet>1</NroLinDet>
+<NmbItem>Barril 30L Scotch Ale</NmbItem>
+<DscItem>* Impuesto Adic.: Cervezas y Otras bebidas alcohólicas 20,5%</DscItem>
+<QtyItem>2.00</QtyItem>
+<PrcItem>20000.00</PrcItem>
+<CodImpAdic>26</CodImpAdic>
+<MontoItem>40000</MontoItem>
+</Detalle>
+<Detalle>
+<NroLinDet>2</NroLinDet>
+<NmbItem>Logistica</NmbItem>
+<QtyItem>1.00</QtyItem>
+<PrcItem>70740.00</PrcItem>
+<MontoItem>70740</MontoItem>
+</Detalle>
+<TED version="1.0">
+<DD>
+<RE>76308012-9</RE>
+<TD>33</TD>
+<F>4194</F>
+<FE>2025-01-08</FE>
+<RR>77126823-4</RR>
+<RSR>RESTAURANTE MARINA SPA</RSR>
+<MNT>139981</MNT>
+<IT1>Barril 30L Scotch Ale</IT1>
+<CAF version="1.0">
+<DA>
+<RE>76308012-9</RE>
+<RS>ELABORADORA Y COMERCIALIZADORA VINTAGE S</RS>
+<TD>33</TD>
+<RNG>
+<D>4194</D>
+<H>4194</H>
+</RNG>
+<FA>2025-01-08</FA>
+<RSAPK>
+<M>wkBJgmb2APWNeLT1k0arjOSQnA70acLZROMyWTNOi+Mu5ziE67MlFW/g4cYSxTcvutMkdqSUVK0cjTRzb1qOlw==</M>
+<E>Aw==</E>
+</RSAPK>
+<IDK>300</IDK>
+</DA>
+<FRMA algoritmo="SHA1withRSA">GDxFMDIu4J2DmzC4WM+7RhyHm718VJfdiy3UAhF2IxYYg4OW/rmYFdmMPWDsWLCwDMdSohb34OYkBUQQ7bl2Qg==</FRMA>
+</CAF>
+<TSTED>2025-01-08T08:52:45</TSTED>
+</DD>
+<FRMT algoritmo="SHA1withRSA">SLkAXyjkxKaISxGj6EwNnMby/Pl/FJJPd5m+/UgRPSxG0DpH+hQvZMqdavTIS3iiPHY/V6RiPL/JgkIkGc9snQ==</FRMT>
+</TED>
+<TmstFirma>2025-01-08T08:52:45</TmstFirma>
+</Documento>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#">
+<SignedInfo>
+<CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+<SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/>
+<Reference URI="#MiPE76308012-16013">
+<Transforms>
+<Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+</Transforms>
+<DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/>
+<DigestValue>FsJaqNbw24GmbZ90GIaLwVHQVsI=</DigestValue>
+</Reference>
+</SignedInfo>
+<SignatureValue> GcJwFHXvAAucwOYSli3h4zgE2nXvyRVgdtth2nH2wqbcY/Q0VfAQuoSk/neT+vSZ9Vbu+nsMoJ2P r1//H8aaAyf2vM9/ykV5KrBnnJH4WnV6tHIdH6V6errx+3WWcQUCTWn5zs3qvodz5LAU/NOa5ITS qllDOQPeLfz8RT1/aCzyPsLX6QlcEV1xGD0KBGIm6XCpKG3xcj06d9P53rVamvpAGNK4X4iRvMcC g4+iaCsUbz9oj1L32kEzwvjXxGQfxUfSl/ypzRhnyNFomli86S5QkYrwkj3UH6ceyT4wMqJvnIhp e22ijCqs9gERPahA91jHhlPdCTFiYMe5tCGsig== </SignatureValue>
+<KeyInfo>
+<KeyValue>
+<RSAKeyValue>
+<Modulus> rN+wlnArbQv9zcNeFXu7jqmfOT4sPpdop0Dg9OMNnXUlF3Av6L69s+6mmB1FNiRgmKg8QVIKGLmz 2r+/p9MjOsfHDGvb5SuZnyI4V+QKIzLgAuw2rNc19Kofc4W5d5ZKtEiB09OfciwQ/w57O+Wd8u+1 5SZfDh4MCQtRsm2D5skH6kghzIxuaiYZmSDpVQUNbSHYEy6VQNbZBXp5r/gSJsNeGrKq6yPNDsaY DjOKLAsA7IxHV2k9n5VX45Uxx0FZIR/TWrzTO2xgAbgHyyL7bvHasX3dniG1ZMRkPrBqI98JqhMm xVYSOy02MhYw6+CgbFmk0jpmkYXTkOubNZT9jw== </Modulus>
+<Exponent>AQAB</Exponent>
+</RSAKeyValue>
+</KeyValue>
+<X509Data>
+<X509Certificate> MIIH2DCCBcCgAwIBAgIKLTZBqgABAAUrwTANBgkqhkiG9w0BAQsFADCBvzELMAkGA1UEBhMCQ0wx HTAbBgNVBAgTFFJlZ2lvbiBNZXRyb3BvbGl0YW5hMREwDwYDVQQHEwhTYW50aWFnbzEUMBIGA1UE ChMLRS1DRVJUQ0hJTEUxIDAeBgNVBAsTF0F1dG9yaWRhZCBDZXJ0aWZpY2Fkb3JhMR4wHAYDVQQD ExVFLUNFUlRDSElMRSBDQSBGRVMgMDIxJjAkBgkqhkiG9w0BCQEWF3NjbGllbnRlQGUtY2VydGNo aWxlLmNsMB4XDTIzMDMxNTE1MzAxOVoXDTI2MDMxNDE1MzAxOVowgdQxCzAJBgNVBAYTAkNMMSIw IAYDVQQIExlNRVRST1BPTElUQU5BIERFIFNBTlRJQUdPMREwDwYDVQQHEwhTQU5USUFHTzEzMDEG A1UEChMqRUxBQk9SQURPUkEgWSBDT01FUkNJQUxJWkFET1JBIFZJTlRBR0UgU1BBMQowCAYDVQQL DAEqMSgwJgYDVQQDEx9DSFJJU1RJQU4gREUgTEEgRlVFTlRFIENBUlNURU5TMSMwIQYJKoZIhvcN AQkBFhRDREVMQUZVRTMxQEdNQUlMLkNPTTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEB AKzfsJZwK20L/c3DXhV7u46pnzk+LD6XaKdA4PTjDZ11JRdwL+i+vbPuppgdRTYkYJioPEFSChi5 s9q/v6fTIzrHxwxr2+UrmZ8iOFfkCiMy4ALsNqzXNfSqH3OFuXeWSrRIgdPTn3IsEP8OezvlnfLv teUmXw4eDAkLUbJtg+bJB+pIIcyMbmomGZkg6VUFDW0h2BMulUDW2QV6ea/4EibDXhqyqusjzQ7G mA4ziiwLAOyMR1dpPZ+VV+OVMcdBWSEf01q80ztsYAG4B8si+27x2rF93Z4htWTEZD6waiPfCaoT JsVWEjstNjIWMOvgoGxZpNI6ZpGF05DrmzWU/Y8CAwEAAaOCAr0wggK5MIIBXwYDVR0gBIIBVjCC AVIwggFOBggrBgEEAcNSBTCCAUAwPQYIKwYBBQUHAgEWMWh0dHBzOi8vd3d3LmUtY2VydGNoaWxl LmNsL3BvbGl0aWNhcy15LXByYWN0aWNhcy8wgf4GCCsGAQUFBwICMIHxHoHuAEUAbAAgAHIAZQBz AHAAbwBuAGQAZQByACAAZQBzAHQAZQAgAGYAbwByAG0AdQBsAGEAcgBpAG8AIABlAHMAIAB1AG4A IAByAGUAcQB1AGkAcwBpAHQAbwAgAGkAbgBkAGkAcwBwAGUAbgBzAGEAYgBsAGUAIABwAGEAcgBh ACAAZABhAHIAIABpAG4AaQBjAGkAbwAgAGEAbAAgAHAAcgBvAGMAZQBzAG8AIABkAGUAIABjAGUA cgB0AGkAZgBpAGMAYQBjAGkA8wBuAC4AIABQAG8AcwB0AGUAcgBpAG8AcgBtAGUAbgB0AGUALDAd BgNVHQ4EFgQUpgSwLbnoYmN2Y3OecbKA+1MTgS8wCwYDVR0PBAQDAgTwMCMGA1UdEQQcMBqgGAYI KwYBBAHBAQGgDBYKMTM0MzMwMzEtNzAfBgNVHSMEGDAWgBR01iGz9FroLXy7WQZjQ+9ptDqTBDBA BgNVHR8EOTA3MDWgM6Axhi9odHRwOi8vY3JsLmVjZXJ0Y2hpbGUuY2wvRS1DRVJUQ0hJTEVDQUZF UzAyLmNybDA9BggrBgEFBQcBAQQxMC8wLQYIKwYBBQUHMAGGIWh0dHA6Ly9vY3NwZmVzLmVjZXJ0 Y2hpbGUuY2wvb2NzcDA8BgkrBgEEAYI3FQcELzAtBiUrBgEEAYI3FQiB3dJNl9Q6homdBoeIzm+D r8xgRYbS7AiGx8p9AgFkAgEHMCMGA1UdEgQcMBqgGAYIKwYBBAHBAQKgDBYKOTY5MjgxODAtNTAN BgkqhkiG9w0BAQsFAAOCAgEAnh+O7n3FbNQYi12HDsIeD16o6FBVr09DX5O0uSj2p777aYCcV2Is nWwy8ltbx9i4/Tz80K+UuRW9aU8Wuu9/g5m7LHVn9C0fSPKK+cMFfXQiv3Ob9ESyz6bzv3AaVF17 m1ZSF29WzTOFtDsIqGm+uwh7Rbf3dw8Joqly+bYkZM4+NB2Dj9GhU7Ix4Fw3uBG7GLn6bjsy7M/V S44BF2iC1A79egKrnEZ2l3CMtInGiqS28NEwcgfHIcFnOXhEtsR+Sm4xQZcD6r2tsZ7UbZqtlxqO 81OnIxKC6N/3QowmvmrpF/e+Z2HJ80Ud0WNL9dnr7BT5A7kG2YA5CdiTbAMwCZVfmQhHG2G/CdFe 2WOouxzPOOircRtJYidns6Emr793DFGICJ1mn6eqx9psmnUTsCkw7U3qspZBUUUT0hB0YMlEsYtM LiBuW3Ic4ejakvHcuen0VJVb+HIwOqNqMEqNj1olx8Rr+SH65zmBiVluZIa4x5/yhFYz6fYPim61 s4gZ2pNk6jyB9Vr/5JdWX49YWYvT0bmSTFZSiDNEpL5HswVLKKSijlIh5Ir0XTsi2aBeBh7WnTOF IxQLZwdzySeMFGB5tCkI+3kX/cl6/zIX3A/OZki5s+WC+irNrMRBbuG+njoDGPF3bol6f+sacSp4 DPuEsGEiAbvzfdtTQ69bP+Q= </X509Certificate>
+</X509Data>
+</KeyInfo>
+</Signature>
+</DTE>
+<DTE version="1.0">
+<!--  O Win32 Chrome 131 central VERSION: v20190409  -->
+<Documento ID="MiPE76308012-16936">
+<Encabezado>
+<IdDoc>
+<TipoDTE>33</TipoDTE>
+<Folio>4193</Folio>
+<FchEmis>2025-01-08</FchEmis>
+<TpoTranCompra>1</TpoTranCompra>
+<TpoTranVenta>1</TpoTranVenta>
+<FmaPago>1</FmaPago>
+</IdDoc>
+<Emisor>
+<!--  EMTP  -->
+<RUTEmisor>76308012-9</RUTEmisor>
+<RznSoc>ELABORADORA Y COMERCIALIZADORA VINTAGE SPA</RznSoc>
+<GiroEmis>ELABORAR, COMERCIALIZAR, DISTRIBUIR CERVEZA, TRANSPORTE DE CARGA</GiroEmis>
+<Telefono>0 0</Telefono>
+<CorreoEmisor>CDELAFUE31@GMAIL.COM</CorreoEmisor>
+<Acteco>110300</Acteco>
+<CdgSIISucur>78179418</CdgSIISucur>
+<DirOrigen>RAUL MASSONE 3085</DirOrigen>
+<CmnaOrigen>MAIPU</CmnaOrigen>
+<CiudadOrigen>SANTIAGO</CiudadOrigen>
+</Emisor>
+<Receptor>
+<RUTRecep>77352780-6</RUTRecep>
+<RznSocRecep>SOC COMERCIAL EBANO LIMITADA</RznSocRecep>
+<GiroRecep>SUMINISTRO DE COMIDAS POR ENCARGO</GiroRecep>
+<DirRecep>JORGE WASHINGTON 176</DirRecep>
+<CmnaRecep>NUNOA</CmnaRecep>
+<CiudadRecep>STGO</CiudadRecep>
+</Receptor>
+<Transporte> </Transporte>
+<Totales>
+<MntNeto>110740</MntNeto>
+<TasaIVA>19.00</TasaIVA>
+<IVA>21041</IVA>
+<ImptoReten>
+<TipoImp>26</TipoImp>
+<TasaImp>20.50</TasaImp>
+<MontoImp>8200</MontoImp>
+</ImptoReten>
+<MntTotal>139981</MntTotal>
+</Totales>
+</Encabezado>
+<Detalle>
+<NroLinDet>1</NroLinDet>
+<NmbItem>Barril 30L Scotch Ale</NmbItem>
+<DscItem>* Impuesto Adic.: Cervezas y Otras bebidas alcohólicas 20,5%</DscItem>
+<QtyItem>2.00</QtyItem>
+<PrcItem>20000.00</PrcItem>
+<CodImpAdic>26</CodImpAdic>
+<MontoItem>40000</MontoItem>
+</Detalle>
+<Detalle>
+<NroLinDet>2</NroLinDet>
+<NmbItem>Logistic</NmbItem>
+<QtyItem>1.00</QtyItem>
+<PrcItem>70740.00</PrcItem>
+<MontoItem>70740</MontoItem>
+</Detalle>
+<TED version="1.0">
+<DD>
+<RE>76308012-9</RE>
+<TD>33</TD>
+<F>4193</F>
+<FE>2025-01-08</FE>
+<RR>77352780-6</RR>
+<RSR>SOC COMERCIAL EBANO LIMITADA</RSR>
+<MNT>139981</MNT>
+<IT1>Barril 30L Scotch Ale</IT1>
+<CAF version="1.0">
+<DA>
+<RE>76308012-9</RE>
+<RS>ELABORADORA Y COMERCIALIZADORA VINTAGE S</RS>
+<TD>33</TD>
+<RNG>
+<D>4193</D>
+<H>4193</H>
+</RNG>
+<FA>2025-01-08</FA>
+<RSAPK>
+<M>w78bfNjhvLMscyKnS40paGKp/gHE/+j4O/E+e592jFXk8gFKEo0uHwgAVk5u77eh6+Ywo+Rk2DJYnp85HuNMBw==</M>
+<E>Aw==</E>
+</RSAPK>
+<IDK>300</IDK>
+</DA>
+<FRMA algoritmo="SHA1withRSA">kjfGY/W9cS5iSVLn+ekq/fY9EPxOr11vAfN3qcQOD2MSF5Xrs+C+JYtqg2BsLZf5/WAUElHM9YxD2IdEaiqjdQ==</FRMA>
+</CAF>
+<TSTED>2025-01-08T08:51:39</TSTED>
+</DD>
+<FRMT algoritmo="SHA1withRSA">EqrbkRKUR4RJttSSQJMahjVxH60Nii5ycdIEiLtNxAdNaq0Wg1DqDI3eVtT6zLsOxA6CZJjJLWSgf3MigZOvvw==</FRMT>
+</TED>
+<TmstFirma>2025-01-08T08:51:39</TmstFirma>
+</Documento>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#">
+<SignedInfo>
+<CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+<SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/>
+<Reference URI="#MiPE76308012-16936">
+<Transforms>
+<Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+</Transforms>
+<DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/>
+<DigestValue>wYZnhzIgfJyqZdksdxk30CLJ7co=</DigestValue>
+</Reference>
+</SignedInfo>
+<SignatureValue> AbsEMG5HRrIqoMLj5LpFAZLYf03nFfwZnScY3uU1fFFnNSUd7fJ7+5o6DykWXa9iVFwXDwNjd2fB ydtqqSwBqUr/GPFAJGV9kBWHhBaSFLKGY8GlTzs7mrqmfwdq/IprROEftV0V8iG/3nSDnAscNsas rGI9cjivZydWs70OiGpzYBmuUTkHHS2g/c3auDmkMRH2C0XNnfO+YWIcqy3Fi/Fj6JU4VzQJlWlM J0mvFptmig5EDzIvRsc0mTbKPLAWJ0ar0xQgmk+dg7VagtBOy6HDy2aSm3kdIdb0zWGLjHSMNG3q WD1TJ7EzGwzAlP6yroVGg08BHRGqpStry8OVqw== </SignatureValue>
+<KeyInfo>
+<KeyValue>
+<RSAKeyValue>
+<Modulus> rN+wlnArbQv9zcNeFXu7jqmfOT4sPpdop0Dg9OMNnXUlF3Av6L69s+6mmB1FNiRgmKg8QVIKGLmz 2r+/p9MjOsfHDGvb5SuZnyI4V+QKIzLgAuw2rNc19Kofc4W5d5ZKtEiB09OfciwQ/w57O+Wd8u+1 5SZfDh4MCQtRsm2D5skH6kghzIxuaiYZmSDpVQUNbSHYEy6VQNbZBXp5r/gSJsNeGrKq6yPNDsaY DjOKLAsA7IxHV2k9n5VX45Uxx0FZIR/TWrzTO2xgAbgHyyL7bvHasX3dniG1ZMRkPrBqI98JqhMm xVYSOy02MhYw6+CgbFmk0jpmkYXTkOubNZT9jw== </Modulus>
+<Exponent>AQAB</Exponent>
+</RSAKeyValue>
+</KeyValue>
+<X509Data>
+<X509Certificate> MIIH2DCCBcCgAwIBAgIKLTZBqgABAAUrwTANBgkqhkiG9w0BAQsFADCBvzELMAkGA1UEBhMCQ0wx HTAbBgNVBAgTFFJlZ2lvbiBNZXRyb3BvbGl0YW5hMREwDwYDVQQHEwhTYW50aWFnbzEUMBIGA1UE ChMLRS1DRVJUQ0hJTEUxIDAeBgNVBAsTF0F1dG9yaWRhZCBDZXJ0aWZpY2Fkb3JhMR4wHAYDVQQD ExVFLUNFUlRDSElMRSBDQSBGRVMgMDIxJjAkBgkqhkiG9w0BCQEWF3NjbGllbnRlQGUtY2VydGNo aWxlLmNsMB4XDTIzMDMxNTE1MzAxOVoXDTI2MDMxNDE1MzAxOVowgdQxCzAJBgNVBAYTAkNMMSIw IAYDVQQIExlNRVRST1BPTElUQU5BIERFIFNBTlRJQUdPMREwDwYDVQQHEwhTQU5USUFHTzEzMDEG A1UEChMqRUxBQk9SQURPUkEgWSBDT01FUkNJQUxJWkFET1JBIFZJTlRBR0UgU1BBMQowCAYDVQQL DAEqMSgwJgYDVQQDEx9DSFJJU1RJQU4gREUgTEEgRlVFTlRFIENBUlNURU5TMSMwIQYJKoZIhvcN AQkBFhRDREVMQUZVRTMxQEdNQUlMLkNPTTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEB AKzfsJZwK20L/c3DXhV7u46pnzk+LD6XaKdA4PTjDZ11JRdwL+i+vbPuppgdRTYkYJioPEFSChi5 s9q/v6fTIzrHxwxr2+UrmZ8iOFfkCiMy4ALsNqzXNfSqH3OFuXeWSrRIgdPTn3IsEP8OezvlnfLv teUmXw4eDAkLUbJtg+bJB+pIIcyMbmomGZkg6VUFDW0h2BMulUDW2QV6ea/4EibDXhqyqusjzQ7G mA4ziiwLAOyMR1dpPZ+VV+OVMcdBWSEf01q80ztsYAG4B8si+27x2rF93Z4htWTEZD6waiPfCaoT JsVWEjstNjIWMOvgoGxZpNI6ZpGF05DrmzWU/Y8CAwEAAaOCAr0wggK5MIIBXwYDVR0gBIIBVjCC AVIwggFOBggrBgEEAcNSBTCCAUAwPQYIKwYBBQUHAgEWMWh0dHBzOi8vd3d3LmUtY2VydGNoaWxl LmNsL3BvbGl0aWNhcy15LXByYWN0aWNhcy8wgf4GCCsGAQUFBwICMIHxHoHuAEUAbAAgAHIAZQBz AHAAbwBuAGQAZQByACAAZQBzAHQAZQAgAGYAbwByAG0AdQBsAGEAcgBpAG8AIABlAHMAIAB1AG4A IAByAGUAcQB1AGkAcwBpAHQAbwAgAGkAbgBkAGkAcwBwAGUAbgBzAGEAYgBsAGUAIABwAGEAcgBh ACAAZABhAHIAIABpAG4AaQBjAGkAbwAgAGEAbAAgAHAAcgBvAGMAZQBzAG8AIABkAGUAIABjAGUA cgB0AGkAZgBpAGMAYQBjAGkA8wBuAC4AIABQAG8AcwB0AGUAcgBpAG8AcgBtAGUAbgB0AGUALDAd BgNVHQ4EFgQUpgSwLbnoYmN2Y3OecbKA+1MTgS8wCwYDVR0PBAQDAgTwMCMGA1UdEQQcMBqgGAYI KwYBBAHBAQGgDBYKMTM0MzMwMzEtNzAfBgNVHSMEGDAWgBR01iGz9FroLXy7WQZjQ+9ptDqTBDBA BgNVHR8EOTA3MDWgM6Axhi9odHRwOi8vY3JsLmVjZXJ0Y2hpbGUuY2wvRS1DRVJUQ0hJTEVDQUZF UzAyLmNybDA9BggrBgEFBQcBAQQxMC8wLQYIKwYBBQUHMAGGIWh0dHA6Ly9vY3NwZmVzLmVjZXJ0 Y2hpbGUuY2wvb2NzcDA8BgkrBgEEAYI3FQcELzAtBiUrBgEEAYI3FQiB3dJNl9Q6homdBoeIzm+D r8xgRYbS7AiGx8p9AgFkAgEHMCMGA1UdEgQcMBqgGAYIKwYBBAHBAQKgDBYKOTY5MjgxODAtNTAN BgkqhkiG9w0BAQsFAAOCAgEAnh+O7n3FbNQYi12HDsIeD16o6FBVr09DX5O0uSj2p777aYCcV2Is nWwy8ltbx9i4/Tz80K+UuRW9aU8Wuu9/g5m7LHVn9C0fSPKK+cMFfXQiv3Ob9ESyz6bzv3AaVF17 m1ZSF29WzTOFtDsIqGm+uwh7Rbf3dw8Joqly+bYkZM4+NB2Dj9GhU7Ix4Fw3uBG7GLn6bjsy7M/V S44BF2iC1A79egKrnEZ2l3CMtInGiqS28NEwcgfHIcFnOXhEtsR+Sm4xQZcD6r2tsZ7UbZqtlxqO 81OnIxKC6N/3QowmvmrpF/e+Z2HJ80Ud0WNL9dnr7BT5A7kG2YA5CdiTbAMwCZVfmQhHG2G/CdFe 2WOouxzPOOircRtJYidns6Emr793DFGICJ1mn6eqx9psmnUTsCkw7U3qspZBUUUT0hB0YMlEsYtM LiBuW3Ic4ejakvHcuen0VJVb+HIwOqNqMEqNj1olx8Rr+SH65zmBiVluZIa4x5/yhFYz6fYPim61 s4gZ2pNk6jyB9Vr/5JdWX49YWYvT0bmSTFZSiDNEpL5HswVLKKSijlIh5Ir0XTsi2aBeBh7WnTOF IxQLZwdzySeMFGB5tCkI+3kX/cl6/zIX3A/OZki5s+WC+irNrMRBbuG+njoDGPF3bol6f+sacSp4 DPuEsGEiAbvzfdtTQ69bP+Q= </X509Certificate>
+</X509Data>
+</KeyInfo>
+</Signature>
+</DTE>
+<DTE version="1.0">
+<!--  O Win32 Chrome 131 central VERSION: v20190409  -->
+<Documento ID="MiPE76308012-18601">
+<Encabezado>
+<IdDoc>
+<TipoDTE>33</TipoDTE>
+<Folio>4192</Folio>
+<FchEmis>2025-01-08</FchEmis>
+<TpoTranCompra>1</TpoTranCompra>
+<TpoTranVenta>1</TpoTranVenta>
+<FmaPago>1</FmaPago>
+</IdDoc>
+<Emisor>
+<!--  EMTP  -->
+<RUTEmisor>76308012-9</RUTEmisor>
+<RznSoc>ELABORADORA Y COMERCIALIZADORA VINTAGE SPA</RznSoc>
+<GiroEmis>ELABORAR, COMERCIALIZAR, DISTRIBUIR CERVEZA, TRANSPORTE DE CARGA</GiroEmis>
+<Telefono>0 0</Telefono>
+<CorreoEmisor>CDELAFUE31@GMAIL.COM</CorreoEmisor>
+<Acteco>472200</Acteco>
+<CdgSIISucur>78179418</CdgSIISucur>
+<DirOrigen>RAUL MASSONE 3085</DirOrigen>
+<CmnaOrigen>MAIPU</CmnaOrigen>
+<CiudadOrigen>SANTIAGO</CiudadOrigen>
+</Emisor>
+<Receptor>
+<RUTRecep>76949132-5</RUTRecep>
+<RznSocRecep>LEIVA, MC CARTHY Y SALAS SPA</RznSocRecep>
+<GiroRecep>ACTIVIDADES DE RESTAURANTES Y DE SERVICI</GiroRecep>
+<DirRecep>AVENIDA ITALIA 1175</DirRecep>
+<CmnaRecep>PROVIDENCIA</CmnaRecep>
+<CiudadRecep>PROVIDENCIA</CiudadRecep>
+</Receptor>
+<Transporte> </Transporte>
+<Totales>
+<MntNeto>110740</MntNeto>
+<TasaIVA>19.00</TasaIVA>
+<IVA>21041</IVA>
+<ImptoReten>
+<TipoImp>26</TipoImp>
+<TasaImp>20.50</TasaImp>
+<MontoImp>8200</MontoImp>
+</ImptoReten>
+<MntTotal>139981</MntTotal>
+</Totales>
+</Encabezado>
+<Detalle>
+<NroLinDet>1</NroLinDet>
+<NmbItem>Barril 30L Scotch Ale</NmbItem>
+<DscItem>* Impuesto Adic.: Cervezas y Otras bebidas alcohólicas 20,5%</DscItem>
+<QtyItem>2.00</QtyItem>
+<PrcItem>20000.00</PrcItem>
+<CodImpAdic>26</CodImpAdic>
+<MontoItem>40000</MontoItem>
+</Detalle>
+<Detalle>
+<NroLinDet>2</NroLinDet>
+<NmbItem>Logistica</NmbItem>
+<QtyItem>1.00</QtyItem>
+<PrcItem>70740.00</PrcItem>
+<MontoItem>70740</MontoItem>
+</Detalle>
+<TED version="1.0">
+<DD>
+<RE>76308012-9</RE>
+<TD>33</TD>
+<F>4192</F>
+<FE>2025-01-08</FE>
+<RR>76949132-5</RR>
+<RSR>LEIVA, MC CARTHY Y SALAS SPA</RSR>
+<MNT>139981</MNT>
+<IT1>Barril 30L Scotch Ale</IT1>
+<CAF version="1.0">
+<DA>
+<RE>76308012-9</RE>
+<RS>ELABORADORA Y COMERCIALIZADORA VINTAGE S</RS>
+<TD>33</TD>
+<RNG>
+<D>4192</D>
+<H>4192</H>
+</RNG>
+<FA>2025-01-08</FA>
+<RSAPK>
+<M>x25ExRablDfhRLMGw6chhqNY+FRdcj2I8OzaqG8QFYGWiGykvWMeljpKU8Sgp6dRO5jqacOquX4MjMyUeqilmQ==</M>
+<E>Aw==</E>
+</RSAPK>
+<IDK>300</IDK>
+</DA>
+<FRMA algoritmo="SHA1withRSA">VHSW7DBhUc+X2ihFKtXa8HaAmIlA6fpC6DSdjS9zZ6DVr4CBv1pCh4OXIJ3PkyPxjwdcJgr/EYEAR8KQsxpDcg==</FRMA>
+</CAF>
+<TSTED>2025-01-08T08:50:36</TSTED>
+</DD>
+<FRMT algoritmo="SHA1withRSA">QKBB0UAe4anYvIFnsFr0toXijsXSjADktWVFiBTcxZKiurY9cT4VXvsLE3tDuLVSFInYaLXGi7/PCiUvPYsZiA==</FRMT>
+</TED>
+<TmstFirma>2025-01-08T08:50:36</TmstFirma>
+</Documento>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#">
+<SignedInfo>
+<CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+<SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/>
+<Reference URI="#MiPE76308012-18601">
+<Transforms>
+<Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+</Transforms>
+<DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/>
+<DigestValue>ERKYcmqpOhWSbH2dirvCHeoS2+U=</DigestValue>
+</Reference>
+</SignedInfo>
+<SignatureValue> b1y+W+rka7/P/0OUJM4Y3/L6JNBkTgp0uLYTZIbY3+WvT/C0Kce17v7o9TkwshyPF5lYzMvQBhQr uaJhJPqsxMApBgFxYdUHh4Nto/Y+uvy06hMNG1vhVYdnAIbsKibkd653QsOxpRZeXODBeLpr5XkX hryFSdnz1v+Ur0N0YgCf9xTUOTEiN2TwvWJ5VoaVTTNNZXjDcAOdTZEo5DuAjOBjCTEGozz1gGYg +MZMfGTvV+0yMO3OrFp5c2Hnb63PUWaDSNw2BjwPhyScBJ6+IAYQ3ooW8V5hzTEO9OFyGXyX11PP FgJ9MBZIZVc8fYSc3WdQr8GYOcHaEfYcdpJ1Jw== </SignatureValue>
+<KeyInfo>
+<KeyValue>
+<RSAKeyValue>
+<Modulus> rN+wlnArbQv9zcNeFXu7jqmfOT4sPpdop0Dg9OMNnXUlF3Av6L69s+6mmB1FNiRgmKg8QVIKGLmz 2r+/p9MjOsfHDGvb5SuZnyI4V+QKIzLgAuw2rNc19Kofc4W5d5ZKtEiB09OfciwQ/w57O+Wd8u+1 5SZfDh4MCQtRsm2D5skH6kghzIxuaiYZmSDpVQUNbSHYEy6VQNbZBXp5r/gSJsNeGrKq6yPNDsaY DjOKLAsA7IxHV2k9n5VX45Uxx0FZIR/TWrzTO2xgAbgHyyL7bvHasX3dniG1ZMRkPrBqI98JqhMm xVYSOy02MhYw6+CgbFmk0jpmkYXTkOubNZT9jw== </Modulus>
+<Exponent>AQAB</Exponent>
+</RSAKeyValue>
+</KeyValue>
+<X509Data>
+<X509Certificate> MIIH2DCCBcCgAwIBAgIKLTZBqgABAAUrwTANBgkqhkiG9w0BAQsFADCBvzELMAkGA1UEBhMCQ0wx HTAbBgNVBAgTFFJlZ2lvbiBNZXRyb3BvbGl0YW5hMREwDwYDVQQHEwhTYW50aWFnbzEUMBIGA1UE ChMLRS1DRVJUQ0hJTEUxIDAeBgNVBAsTF0F1dG9yaWRhZCBDZXJ0aWZpY2Fkb3JhMR4wHAYDVQQD ExVFLUNFUlRDSElMRSBDQSBGRVMgMDIxJjAkBgkqhkiG9w0BCQEWF3NjbGllbnRlQGUtY2VydGNo aWxlLmNsMB4XDTIzMDMxNTE1MzAxOVoXDTI2MDMxNDE1MzAxOVowgdQxCzAJBgNVBAYTAkNMMSIw IAYDVQQIExlNRVRST1BPTElUQU5BIERFIFNBTlRJQUdPMREwDwYDVQQHEwhTQU5USUFHTzEzMDEG A1UEChMqRUxBQk9SQURPUkEgWSBDT01FUkNJQUxJWkFET1JBIFZJTlRBR0UgU1BBMQowCAYDVQQL DAEqMSgwJgYDVQQDEx9DSFJJU1RJQU4gREUgTEEgRlVFTlRFIENBUlNURU5TMSMwIQYJKoZIhvcN AQkBFhRDREVMQUZVRTMxQEdNQUlMLkNPTTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEB AKzfsJZwK20L/c3DXhV7u46pnzk+LD6XaKdA4PTjDZ11JRdwL+i+vbPuppgdRTYkYJioPEFSChi5 s9q/v6fTIzrHxwxr2+UrmZ8iOFfkCiMy4ALsNqzXNfSqH3OFuXeWSrRIgdPTn3IsEP8OezvlnfLv teUmXw4eDAkLUbJtg+bJB+pIIcyMbmomGZkg6VUFDW0h2BMulUDW2QV6ea/4EibDXhqyqusjzQ7G mA4ziiwLAOyMR1dpPZ+VV+OVMcdBWSEf01q80ztsYAG4B8si+27x2rF93Z4htWTEZD6waiPfCaoT JsVWEjstNjIWMOvgoGxZpNI6ZpGF05DrmzWU/Y8CAwEAAaOCAr0wggK5MIIBXwYDVR0gBIIBVjCC AVIwggFOBggrBgEEAcNSBTCCAUAwPQYIKwYBBQUHAgEWMWh0dHBzOi8vd3d3LmUtY2VydGNoaWxl LmNsL3BvbGl0aWNhcy15LXByYWN0aWNhcy8wgf4GCCsGAQUFBwICMIHxHoHuAEUAbAAgAHIAZQBz AHAAbwBuAGQAZQByACAAZQBzAHQAZQAgAGYAbwByAG0AdQBsAGEAcgBpAG8AIABlAHMAIAB1AG4A IAByAGUAcQB1AGkAcwBpAHQAbwAgAGkAbgBkAGkAcwBwAGUAbgBzAGEAYgBsAGUAIABwAGEAcgBh ACAAZABhAHIAIABpAG4AaQBjAGkAbwAgAGEAbAAgAHAAcgBvAGMAZQBzAG8AIABkAGUAIABjAGUA cgB0AGkAZgBpAGMAYQBjAGkA8wBuAC4AIABQAG8AcwB0AGUAcgBpAG8AcgBtAGUAbgB0AGUALDAd BgNVHQ4EFgQUpgSwLbnoYmN2Y3OecbKA+1MTgS8wCwYDVR0PBAQDAgTwMCMGA1UdEQQcMBqgGAYI KwYBBAHBAQGgDBYKMTM0MzMwMzEtNzAfBgNVHSMEGDAWgBR01iGz9FroLXy7WQZjQ+9ptDqTBDBA BgNVHR8EOTA3MDWgM6Axhi9odHRwOi8vY3JsLmVjZXJ0Y2hpbGUuY2wvRS1DRVJUQ0hJTEVDQUZF UzAyLmNybDA9BggrBgEFBQcBAQQxMC8wLQYIKwYBBQUHMAGGIWh0dHA6Ly9vY3NwZmVzLmVjZXJ0 Y2hpbGUuY2wvb2NzcDA8BgkrBgEEAYI3FQcELzAtBiUrBgEEAYI3FQiB3dJNl9Q6homdBoeIzm+D r8xgRYbS7AiGx8p9AgFkAgEHMCMGA1UdEgQcMBqgGAYIKwYBBAHBAQKgDBYKOTY5MjgxODAtNTAN BgkqhkiG9w0BAQsFAAOCAgEAnh+O7n3FbNQYi12HDsIeD16o6FBVr09DX5O0uSj2p777aYCcV2Is nWwy8ltbx9i4/Tz80K+UuRW9aU8Wuu9/g5m7LHVn9C0fSPKK+cMFfXQiv3Ob9ESyz6bzv3AaVF17 m1ZSF29WzTOFtDsIqGm+uwh7Rbf3dw8Joqly+bYkZM4+NB2Dj9GhU7Ix4Fw3uBG7GLn6bjsy7M/V S44BF2iC1A79egKrnEZ2l3CMtInGiqS28NEwcgfHIcFnOXhEtsR+Sm4xQZcD6r2tsZ7UbZqtlxqO 81OnIxKC6N/3QowmvmrpF/e+Z2HJ80Ud0WNL9dnr7BT5A7kG2YA5CdiTbAMwCZVfmQhHG2G/CdFe 2WOouxzPOOircRtJYidns6Emr793DFGICJ1mn6eqx9psmnUTsCkw7U3qspZBUUUT0hB0YMlEsYtM LiBuW3Ic4ejakvHcuen0VJVb+HIwOqNqMEqNj1olx8Rr+SH65zmBiVluZIa4x5/yhFYz6fYPim61 s4gZ2pNk6jyB9Vr/5JdWX49YWYvT0bmSTFZSiDNEpL5HswVLKKSijlIh5Ir0XTsi2aBeBh7WnTOF IxQLZwdzySeMFGB5tCkI+3kX/cl6/zIX3A/OZki5s+WC+irNrMRBbuG+njoDGPF3bol6f+sacSp4 DPuEsGEiAbvzfdtTQ69bP+Q= </X509Certificate>
+</X509Data>
+</KeyInfo>
+</Signature>
+</DTE>
+<DTE version="1.0">
+<!--  O Win32 Chrome 131 central VERSION: v20190409  -->
+<Documento ID="MiPE76308012-7932">
+<Encabezado>
+<IdDoc>
+<TipoDTE>33</TipoDTE>
+<Folio>4191</Folio>
+<FchEmis>2025-01-08</FchEmis>
+<TpoTranCompra>1</TpoTranCompra>
+<TpoTranVenta>1</TpoTranVenta>
+<FmaPago>1</FmaPago>
+</IdDoc>
+<Emisor>
+<!--  EMTP  -->
+<RUTEmisor>76308012-9</RUTEmisor>
+<RznSoc>ELABORADORA Y COMERCIALIZADORA VINTAGE SPA</RznSoc>
+<GiroEmis>ELABORAR, COMERCIALIZAR, DISTRIBUIR CERVEZA, TRANSPORTE DE CARGA</GiroEmis>
+<Telefono>0 0</Telefono>
+<CorreoEmisor>CDELAFUE31@GMAIL.COM</CorreoEmisor>
+<Acteco>110300</Acteco>
+<CdgSIISucur>78179418</CdgSIISucur>
+<DirOrigen>RAUL MASSONE 3085</DirOrigen>
+<CmnaOrigen>MAIPU</CmnaOrigen>
+<CiudadOrigen>SANTIAGO</CiudadOrigen>
+</Emisor>
+<Receptor>
+<RUTRecep>77290617-K</RUTRecep>
+<RznSocRecep>ESPACIOS GASTRONOMICOS BJS LIMITADA</RznSocRecep>
+<GiroRecep>ACTIVIDADES DE RESTAURANTES Y DE SERVICI</GiroRecep>
+<DirRecep>GENERAL SALVO 38</DirRecep>
+<CmnaRecep>PROVIDENCIA</CmnaRecep>
+<CiudadRecep>Santiago</CiudadRecep>
+</Receptor>
+<Transporte> </Transporte>
+<Totales>
+<MntNeto>110740</MntNeto>
+<TasaIVA>19.00</TasaIVA>
+<IVA>21041</IVA>
+<ImptoReten>
+<TipoImp>26</TipoImp>
+<TasaImp>20.50</TasaImp>
+<MontoImp>8200</MontoImp>
+</ImptoReten>
+<MntTotal>139981</MntTotal>
+</Totales>
+</Encabezado>
+<Detalle>
+<NroLinDet>1</NroLinDet>
+<NmbItem>Barril 30L Scotch Ale</NmbItem>
+<DscItem>* Impuesto Adic.: Cervezas y Otras bebidas alcohólicas 20,5%</DscItem>
+<QtyItem>2.00</QtyItem>
+<PrcItem>20000.00</PrcItem>
+<CodImpAdic>26</CodImpAdic>
+<MontoItem>40000</MontoItem>
+</Detalle>
+<Detalle>
+<NroLinDet>2</NroLinDet>
+<NmbItem>Logistica</NmbItem>
+<QtyItem>1.00</QtyItem>
+<PrcItem>70740.00</PrcItem>
+<MontoItem>70740</MontoItem>
+</Detalle>
+<TED version="1.0">
+<DD>
+<RE>76308012-9</RE>
+<TD>33</TD>
+<F>4191</F>
+<FE>2025-01-08</FE>
+<RR>77290617-K</RR>
+<RSR>ESPACIOS GASTRONOMICOS BJS LIMITADA</RSR>
+<MNT>139981</MNT>
+<IT1>Barril 30L Scotch Ale</IT1>
+<CAF version="1.0">
+<DA>
+<RE>76308012-9</RE>
+<RS>ELABORADORA Y COMERCIALIZADORA VINTAGE S</RS>
+<TD>33</TD>
+<RNG>
+<D>4191</D>
+<H>4191</H>
+</RNG>
+<FA>2025-01-08</FA>
+<RSAPK>
+<M>w1G1S4xHIi8qsMOQgFNUo4bu4+9etEXLIs89mu4jVsZqRdBDz9j01cHc6H02S99ikNMgwplf6i8qOh+jwC8UsQ==</M>
+<E>Aw==</E>
+</RSAPK>
+<IDK>300</IDK>
+</DA>
+<FRMA algoritmo="SHA1withRSA">XkN7iKInZGDtKbRkuq26jfNqEMYFgdNEpOgvNgdLJROdD/uR3I0YJRpI/Wq9NTHj/lYGM6WFFSWzAOlz9P8EAw==</FRMA>
+</CAF>
+<TSTED>2025-01-08T08:49:28</TSTED>
+</DD>
+<FRMT algoritmo="SHA1withRSA">US+tymREba4xH3XmYZKFbEPPIE70oK55vNHpcMThSvzn8pZnfncK4K8SKOcZWUEdxPaYJYqMXsG/uD8YVu6EUQ==</FRMT>
+</TED>
+<TmstFirma>2025-01-08T08:49:28</TmstFirma>
+</Documento>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#">
+<SignedInfo>
+<CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+<SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/>
+<Reference URI="#MiPE76308012-7932">
+<Transforms>
+<Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+</Transforms>
+<DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/>
+<DigestValue>gM4xX+6gM9GjqfdopwVO17L5HzE=</DigestValue>
+</Reference>
+</SignedInfo>
+<SignatureValue> nH9n6+PZg0DZr3njLZ/raWNMxdmKQq0mxNa2I/Msp0g6LlLjhaTzgiXgVlynKJoEw6hvsfGJ7iq8 TkSitlVlU7mGsBRoS07WN2Q5XQXLi41X4BewYLjFFmR7TVTo3j4kvoRDN+vHmtQWiRnpP9OdW4x5 +TOYYbx52YkeVg+hxAqulTyp3y5ORVZjHcYP9vnELqFs3LuxCU7pIcY8TItFLui2PmWZxZrnRF/K xLp8My0svgqsPb1oqVXVkM2kaN8FCUhm7bqP4F5PbeHfkxehqWPH+LNtQvljJfl7P5jNWiInIqI/ PWISxm8BNYrTAvnBF55h+IuTBj69wIew+7NfUA== </SignatureValue>
+<KeyInfo>
+<KeyValue>
+<RSAKeyValue>
+<Modulus> rN+wlnArbQv9zcNeFXu7jqmfOT4sPpdop0Dg9OMNnXUlF3Av6L69s+6mmB1FNiRgmKg8QVIKGLmz 2r+/p9MjOsfHDGvb5SuZnyI4V+QKIzLgAuw2rNc19Kofc4W5d5ZKtEiB09OfciwQ/w57O+Wd8u+1 5SZfDh4MCQtRsm2D5skH6kghzIxuaiYZmSDpVQUNbSHYEy6VQNbZBXp5r/gSJsNeGrKq6yPNDsaY DjOKLAsA7IxHV2k9n5VX45Uxx0FZIR/TWrzTO2xgAbgHyyL7bvHasX3dniG1ZMRkPrBqI98JqhMm xVYSOy02MhYw6+CgbFmk0jpmkYXTkOubNZT9jw== </Modulus>
+<Exponent>AQAB</Exponent>
+</RSAKeyValue>
+</KeyValue>
+<X509Data>
+<X509Certificate> MIIH2DCCBcCgAwIBAgIKLTZBqgABAAUrwTANBgkqhkiG9w0BAQsFADCBvzELMAkGA1UEBhMCQ0wx HTAbBgNVBAgTFFJlZ2lvbiBNZXRyb3BvbGl0YW5hMREwDwYDVQQHEwhTYW50aWFnbzEUMBIGA1UE ChMLRS1DRVJUQ0hJTEUxIDAeBgNVBAsTF0F1dG9yaWRhZCBDZXJ0aWZpY2Fkb3JhMR4wHAYDVQQD ExVFLUNFUlRDSElMRSBDQSBGRVMgMDIxJjAkBgkqhkiG9w0BCQEWF3NjbGllbnRlQGUtY2VydGNo aWxlLmNsMB4XDTIzMDMxNTE1MzAxOVoXDTI2MDMxNDE1MzAxOVowgdQxCzAJBgNVBAYTAkNMMSIw IAYDVQQIExlNRVRST1BPTElUQU5BIERFIFNBTlRJQUdPMREwDwYDVQQHEwhTQU5USUFHTzEzMDEG A1UEChMqRUxBQk9SQURPUkEgWSBDT01FUkNJQUxJWkFET1JBIFZJTlRBR0UgU1BBMQowCAYDVQQL DAEqMSgwJgYDVQQDEx9DSFJJU1RJQU4gREUgTEEgRlVFTlRFIENBUlNURU5TMSMwIQYJKoZIhvcN AQkBFhRDREVMQUZVRTMxQEdNQUlMLkNPTTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEB AKzfsJZwK20L/c3DXhV7u46pnzk+LD6XaKdA4PTjDZ11JRdwL+i+vbPuppgdRTYkYJioPEFSChi5 s9q/v6fTIzrHxwxr2+UrmZ8iOFfkCiMy4ALsNqzXNfSqH3OFuXeWSrRIgdPTn3IsEP8OezvlnfLv teUmXw4eDAkLUbJtg+bJB+pIIcyMbmomGZkg6VUFDW0h2BMulUDW2QV6ea/4EibDXhqyqusjzQ7G mA4ziiwLAOyMR1dpPZ+VV+OVMcdBWSEf01q80ztsYAG4B8si+27x2rF93Z4htWTEZD6waiPfCaoT JsVWEjstNjIWMOvgoGxZpNI6ZpGF05DrmzWU/Y8CAwEAAaOCAr0wggK5MIIBXwYDVR0gBIIBVjCC AVIwggFOBggrBgEEAcNSBTCCAUAwPQYIKwYBBQUHAgEWMWh0dHBzOi8vd3d3LmUtY2VydGNoaWxl LmNsL3BvbGl0aWNhcy15LXByYWN0aWNhcy8wgf4GCCsGAQUFBwICMIHxHoHuAEUAbAAgAHIAZQBz AHAAbwBuAGQAZQByACAAZQBzAHQAZQAgAGYAbwByAG0AdQBsAGEAcgBpAG8AIABlAHMAIAB1AG4A IAByAGUAcQB1AGkAcwBpAHQAbwAgAGkAbgBkAGkAcwBwAGUAbgBzAGEAYgBsAGUAIABwAGEAcgBh ACAAZABhAHIAIABpAG4AaQBjAGkAbwAgAGEAbAAgAHAAcgBvAGMAZQBzAG8AIABkAGUAIABjAGUA cgB0AGkAZgBpAGMAYQBjAGkA8wBuAC4AIABQAG8AcwB0AGUAcgBpAG8AcgBtAGUAbgB0AGUALDAd BgNVHQ4EFgQUpgSwLbnoYmN2Y3OecbKA+1MTgS8wCwYDVR0PBAQDAgTwMCMGA1UdEQQcMBqgGAYI KwYBBAHBAQGgDBYKMTM0MzMwMzEtNzAfBgNVHSMEGDAWgBR01iGz9FroLXy7WQZjQ+9ptDqTBDBA BgNVHR8EOTA3MDWgM6Axhi9odHRwOi8vY3JsLmVjZXJ0Y2hpbGUuY2wvRS1DRVJUQ0hJTEVDQUZF UzAyLmNybDA9BggrBgEFBQcBAQQxMC8wLQYIKwYBBQUHMAGGIWh0dHA6Ly9vY3NwZmVzLmVjZXJ0 Y2hpbGUuY2wvb2NzcDA8BgkrBgEEAYI3FQcELzAtBiUrBgEEAYI3FQiB3dJNl9Q6homdBoeIzm+D r8xgRYbS7AiGx8p9AgFkAgEHMCMGA1UdEgQcMBqgGAYIKwYBBAHBAQKgDBYKOTY5MjgxODAtNTAN BgkqhkiG9w0BAQsFAAOCAgEAnh+O7n3FbNQYi12HDsIeD16o6FBVr09DX5O0uSj2p777aYCcV2Is nWwy8ltbx9i4/Tz80K+UuRW9aU8Wuu9/g5m7LHVn9C0fSPKK+cMFfXQiv3Ob9ESyz6bzv3AaVF17 m1ZSF29WzTOFtDsIqGm+uwh7Rbf3dw8Joqly+bYkZM4+NB2Dj9GhU7Ix4Fw3uBG7GLn6bjsy7M/V S44BF2iC1A79egKrnEZ2l3CMtInGiqS28NEwcgfHIcFnOXhEtsR+Sm4xQZcD6r2tsZ7UbZqtlxqO 81OnIxKC6N/3QowmvmrpF/e+Z2HJ80Ud0WNL9dnr7BT5A7kG2YA5CdiTbAMwCZVfmQhHG2G/CdFe 2WOouxzPOOircRtJYidns6Emr793DFGICJ1mn6eqx9psmnUTsCkw7U3qspZBUUUT0hB0YMlEsYtM LiBuW3Ic4ejakvHcuen0VJVb+HIwOqNqMEqNj1olx8Rr+SH65zmBiVluZIa4x5/yhFYz6fYPim61 s4gZ2pNk6jyB9Vr/5JdWX49YWYvT0bmSTFZSiDNEpL5HswVLKKSijlIh5Ir0XTsi2aBeBh7WnTOF IxQLZwdzySeMFGB5tCkI+3kX/cl6/zIX3A/OZki5s+WC+irNrMRBbuG+njoDGPF3bol6f+sacSp4 DPuEsGEiAbvzfdtTQ69bP+Q= </X509Certificate>
+</X509Data>
+</KeyInfo>
+</Signature>
+</DTE>
+<DTE version="1.0">
+<!--  O Win32 Chrome 131 central VERSION: v20190409  -->
+<Documento ID="MiPE76308012-3178">
+<Encabezado>
+<IdDoc>
+<TipoDTE>33</TipoDTE>
+<Folio>4190</Folio>
+<FchEmis>2025-01-07</FchEmis>
+<TpoTranCompra>1</TpoTranCompra>
+<TpoTranVenta>1</TpoTranVenta>
+<FmaPago>1</FmaPago>
+</IdDoc>
+<Emisor>
+<!--  EMTP  -->
+<RUTEmisor>76308012-9</RUTEmisor>
+<RznSoc>ELABORADORA Y COMERCIALIZADORA VINTAGE SPA</RznSoc>
+<GiroEmis>ELABORAR, COMERCIALIZAR, DISTRIBUIR CERVEZA, TRANSPORTE DE CARGA</GiroEmis>
+<Telefono>0 0</Telefono>
+<CorreoEmisor>CDELAFUE31@GMAIL.COM</CorreoEmisor>
+<Acteco>492300</Acteco>
+<CdgSIISucur>78179418</CdgSIISucur>
+<DirOrigen>RAUL MASSONE 3085</DirOrigen>
+<CmnaOrigen>MAIPU</CmnaOrigen>
+<CiudadOrigen>SANTIAGO</CiudadOrigen>
+</Emisor>
+<Receptor>
+<RUTRecep>76420926-5</RUTRecep>
+<RznSocRecep>COMERCIAL MONKEY SPA</RznSocRecep>
+<GiroRecep>ACTIVIDADES DE RESTAURANTES Y DE SERVICI</GiroRecep>
+<DirRecep>AMUNATEGUI 74 L.1</DirRecep>
+<CmnaRecep>SANTIAGO</CmnaRecep>
+<CiudadRecep>Santiago</CiudadRecep>
+</Receptor>
+<Transporte> </Transporte>
+<Totales>
+<MntNeto>91000</MntNeto>
+<TasaIVA>19.00</TasaIVA>
+<IVA>17290</IVA>
+<ImptoReten>
+<TipoImp>26</TipoImp>
+<TasaImp>20.50</TasaImp>
+<MontoImp>6150</MontoImp>
+</ImptoReten>
+<MntTotal>114440</MntTotal>
+</Totales>
+</Encabezado>
+<Detalle>
+<NroLinDet>1</NroLinDet>
+<NmbItem>Barril 30L West Coast IPA</NmbItem>
+<DscItem>* Impuesto Adic.: Cervezas y Otras bebidas alcohólicas 20,5%</DscItem>
+<QtyItem>1.00</QtyItem>
+<PrcItem>30000.00</PrcItem>
+<CodImpAdic>26</CodImpAdic>
+<MontoItem>30000</MontoItem>
+</Detalle>
+<Detalle>
+<NroLinDet>2</NroLinDet>
+<NmbItem>Logistica</NmbItem>
+<QtyItem>1.00</QtyItem>
+<PrcItem>61000.00</PrcItem>
+<MontoItem>61000</MontoItem>
+</Detalle>
+<TED version="1.0">
+<DD>
+<RE>76308012-9</RE>
+<TD>33</TD>
+<F>4190</F>
+<FE>2025-01-07</FE>
+<RR>76420926-5</RR>
+<RSR>COMERCIAL MONKEY SPA</RSR>
+<MNT>114440</MNT>
+<IT1>Barril 30L West Coast IPA</IT1>
+<CAF version="1.0">
+<DA>
+<RE>76308012-9</RE>
+<RS>ELABORADORA Y COMERCIALIZADORA VINTAGE S</RS>
+<TD>33</TD>
+<RNG>
+<D>4190</D>
+<H>4190</H>
+</RNG>
+<FA>2025-01-07</FA>
+<RSAPK>
+<M>wrQ7dufW8KHrDSEzrArJiSHeWpEKRM7mJAillxUh13g2BpNJljR6aC0Bd6wpTEmEaB11Xs2Kgl+zJa3zRhmKWw==</M>
+<E>Aw==</E>
+</RSAPK>
+<IDK>300</IDK>
+</DA>
+<FRMA algoritmo="SHA1withRSA">lsspBpV0wvKXxpg9P/vvT0m4pRMk9I+rE3ZztUWWloPvLTQBNcq1DWDc47KjehzOIGYsdL9ud7xsEdxw2gNhKQ==</FRMA>
+</CAF>
+<TSTED>2025-01-07T19:19:59</TSTED>
+</DD>
+<FRMT algoritmo="SHA1withRSA">oxXx7zzDO8IahgS8WnzKw41OLxn6ER8aFwqbzlI98B6UgO7MntVwAV20C8evWpemc5IQFQaZi0GxBTqQcL/9qA==</FRMT>
+</TED>
+<TmstFirma>2025-01-07T19:19:59</TmstFirma>
+</Documento>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#">
+<SignedInfo>
+<CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+<SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/>
+<Reference URI="#MiPE76308012-3178">
+<Transforms>
+<Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+</Transforms>
+<DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/>
+<DigestValue>gNmkwY77bPiupGahOrDo/7aBjfE=</DigestValue>
+</Reference>
+</SignedInfo>
+<SignatureValue> cXjWxo1SYZuWYBYvrAJX0BCiOFCx8LXHuKzESMOr07bts9WsXUIR7HPm/puMRyXCojexk+oFnqOP UobmkqOSnlu4obOaeTs9keFpPS1BhvBzdJm1oQsEpp8PUTZviaBo8WWUM+d0XpA6tV93YDa61251 NRYXU9fPpSCRBUBukIdepWESn0vp/FItLD58HJ0qirVa7NMgmj/by3/BXO1o0SQrk9dh/K1Awn+k 2aIsMQaKbZY9L4N6mBKyfUNKrkrELfxgLm4OFyP3MxzMoOmHz0bz8rt/YRs7mBrFePqwX1EcqUKK Wtaw+MgTWhagHfjDOorc990mC/RubHyBoJX9mA== </SignatureValue>
+<KeyInfo>
+<KeyValue>
+<RSAKeyValue>
+<Modulus> rN+wlnArbQv9zcNeFXu7jqmfOT4sPpdop0Dg9OMNnXUlF3Av6L69s+6mmB1FNiRgmKg8QVIKGLmz 2r+/p9MjOsfHDGvb5SuZnyI4V+QKIzLgAuw2rNc19Kofc4W5d5ZKtEiB09OfciwQ/w57O+Wd8u+1 5SZfDh4MCQtRsm2D5skH6kghzIxuaiYZmSDpVQUNbSHYEy6VQNbZBXp5r/gSJsNeGrKq6yPNDsaY DjOKLAsA7IxHV2k9n5VX45Uxx0FZIR/TWrzTO2xgAbgHyyL7bvHasX3dniG1ZMRkPrBqI98JqhMm xVYSOy02MhYw6+CgbFmk0jpmkYXTkOubNZT9jw== </Modulus>
+<Exponent>AQAB</Exponent>
+</RSAKeyValue>
+</KeyValue>
+<X509Data>
+<X509Certificate> MIIH2DCCBcCgAwIBAgIKLTZBqgABAAUrwTANBgkqhkiG9w0BAQsFADCBvzELMAkGA1UEBhMCQ0wx HTAbBgNVBAgTFFJlZ2lvbiBNZXRyb3BvbGl0YW5hMREwDwYDVQQHEwhTYW50aWFnbzEUMBIGA1UE ChMLRS1DRVJUQ0hJTEUxIDAeBgNVBAsTF0F1dG9yaWRhZCBDZXJ0aWZpY2Fkb3JhMR4wHAYDVQQD ExVFLUNFUlRDSElMRSBDQSBGRVMgMDIxJjAkBgkqhkiG9w0BCQEWF3NjbGllbnRlQGUtY2VydGNo aWxlLmNsMB4XDTIzMDMxNTE1MzAxOVoXDTI2MDMxNDE1MzAxOVowgdQxCzAJBgNVBAYTAkNMMSIw IAYDVQQIExlNRVRST1BPTElUQU5BIERFIFNBTlRJQUdPMREwDwYDVQQHEwhTQU5USUFHTzEzMDEG A1UEChMqRUxBQk9SQURPUkEgWSBDT01FUkNJQUxJWkFET1JBIFZJTlRBR0UgU1BBMQowCAYDVQQL DAEqMSgwJgYDVQQDEx9DSFJJU1RJQU4gREUgTEEgRlVFTlRFIENBUlNURU5TMSMwIQYJKoZIhvcN AQkBFhRDREVMQUZVRTMxQEdNQUlMLkNPTTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEB AKzfsJZwK20L/c3DXhV7u46pnzk+LD6XaKdA4PTjDZ11JRdwL+i+vbPuppgdRTYkYJioPEFSChi5 s9q/v6fTIzrHxwxr2+UrmZ8iOFfkCiMy4ALsNqzXNfSqH3OFuXeWSrRIgdPTn3IsEP8OezvlnfLv teUmXw4eDAkLUbJtg+bJB+pIIcyMbmomGZkg6VUFDW0h2BMulUDW2QV6ea/4EibDXhqyqusjzQ7G mA4ziiwLAOyMR1dpPZ+VV+OVMcdBWSEf01q80ztsYAG4B8si+27x2rF93Z4htWTEZD6waiPfCaoT JsVWEjstNjIWMOvgoGxZpNI6ZpGF05DrmzWU/Y8CAwEAAaOCAr0wggK5MIIBXwYDVR0gBIIBVjCC AVIwggFOBggrBgEEAcNSBTCCAUAwPQYIKwYBBQUHAgEWMWh0dHBzOi8vd3d3LmUtY2VydGNoaWxl LmNsL3BvbGl0aWNhcy15LXByYWN0aWNhcy8wgf4GCCsGAQUFBwICMIHxHoHuAEUAbAAgAHIAZQBz AHAAbwBuAGQAZQByACAAZQBzAHQAZQAgAGYAbwByAG0AdQBsAGEAcgBpAG8AIABlAHMAIAB1AG4A IAByAGUAcQB1AGkAcwBpAHQAbwAgAGkAbgBkAGkAcwBwAGUAbgBzAGEAYgBsAGUAIABwAGEAcgBh ACAAZABhAHIAIABpAG4AaQBjAGkAbwAgAGEAbAAgAHAAcgBvAGMAZQBzAG8AIABkAGUAIABjAGUA cgB0AGkAZgBpAGMAYQBjAGkA8wBuAC4AIABQAG8AcwB0AGUAcgBpAG8AcgBtAGUAbgB0AGUALDAd BgNVHQ4EFgQUpgSwLbnoYmN2Y3OecbKA+1MTgS8wCwYDVR0PBAQDAgTwMCMGA1UdEQQcMBqgGAYI KwYBBAHBAQGgDBYKMTM0MzMwMzEtNzAfBgNVHSMEGDAWgBR01iGz9FroLXy7WQZjQ+9ptDqTBDBA BgNVHR8EOTA3MDWgM6Axhi9odHRwOi8vY3JsLmVjZXJ0Y2hpbGUuY2wvRS1DRVJUQ0hJTEVDQUZF UzAyLmNybDA9BggrBgEFBQcBAQQxMC8wLQYIKwYBBQUHMAGGIWh0dHA6Ly9vY3NwZmVzLmVjZXJ0 Y2hpbGUuY2wvb2NzcDA8BgkrBgEEAYI3FQcELzAtBiUrBgEEAYI3FQiB3dJNl9Q6homdBoeIzm+D r8xgRYbS7AiGx8p9AgFkAgEHMCMGA1UdEgQcMBqgGAYIKwYBBAHBAQKgDBYKOTY5MjgxODAtNTAN BgkqhkiG9w0BAQsFAAOCAgEAnh+O7n3FbNQYi12HDsIeD16o6FBVr09DX5O0uSj2p777aYCcV2Is nWwy8ltbx9i4/Tz80K+UuRW9aU8Wuu9/g5m7LHVn9C0fSPKK+cMFfXQiv3Ob9ESyz6bzv3AaVF17 m1ZSF29WzTOFtDsIqGm+uwh7Rbf3dw8Joqly+bYkZM4+NB2Dj9GhU7Ix4Fw3uBG7GLn6bjsy7M/V S44BF2iC1A79egKrnEZ2l3CMtInGiqS28NEwcgfHIcFnOXhEtsR+Sm4xQZcD6r2tsZ7UbZqtlxqO 81OnIxKC6N/3QowmvmrpF/e+Z2HJ80Ud0WNL9dnr7BT5A7kG2YA5CdiTbAMwCZVfmQhHG2G/CdFe 2WOouxzPOOircRtJYidns6Emr793DFGICJ1mn6eqx9psmnUTsCkw7U3qspZBUUUT0hB0YMlEsYtM LiBuW3Ic4ejakvHcuen0VJVb+HIwOqNqMEqNj1olx8Rr+SH65zmBiVluZIa4x5/yhFYz6fYPim61 s4gZ2pNk6jyB9Vr/5JdWX49YWYvT0bmSTFZSiDNEpL5HswVLKKSijlIh5Ir0XTsi2aBeBh7WnTOF IxQLZwdzySeMFGB5tCkI+3kX/cl6/zIX3A/OZki5s+WC+irNrMRBbuG+njoDGPF3bol6f+sacSp4 DPuEsGEiAbvzfdtTQ69bP+Q= </X509Certificate>
+</X509Data>
+</KeyInfo>
+</Signature>
+</DTE>
+<DTE version="1.0">
+<!--  O Win32 Chrome 131 central VERSION: v20190409  -->
+<Documento ID="MiPE76308012-27734">
+<Encabezado>
+<IdDoc>
+<TipoDTE>33</TipoDTE>
+<Folio>4189</Folio>
+<FchEmis>2025-01-03</FchEmis>
+<TpoTranCompra>1</TpoTranCompra>
+<TpoTranVenta>1</TpoTranVenta>
+<FmaPago>1</FmaPago>
+</IdDoc>
+<Emisor>
+<!--  EMTP  -->
+<RUTEmisor>76308012-9</RUTEmisor>
+<RznSoc>ELABORADORA Y COMERCIALIZADORA VINTAGE SPA</RznSoc>
+<GiroEmis>ELABORAR, COMERCIALIZAR, DISTRIBUIR CERVEZA, TRANSPORTE DE CARGA</GiroEmis>
+<Telefono>0 0</Telefono>
+<CorreoEmisor>CDELAFUE31@GMAIL.COM</CorreoEmisor>
+<Acteco>110300</Acteco>
+<CdgSIISucur>78179418</CdgSIISucur>
+<DirOrigen>RAUL MASSONE 3085</DirOrigen>
+<CmnaOrigen>MAIPU</CmnaOrigen>
+<CiudadOrigen>SANTIAGO</CiudadOrigen>
+</Emisor>
+<Receptor>
+<RUTRecep>77126823-4</RUTRecep>
+<RznSocRecep>RESTAURANTE MARINA SPA</RznSocRecep>
+<GiroRecep>ACTIVIDADES DE RESTAURANTES Y DE SERVICI</GiroRecep>
+<DirRecep>TEGUALDA 1375</DirRecep>
+<CmnaRecep>PROVIDENCIA</CmnaRecep>
+<CiudadRecep>Santiago</CiudadRecep>
+</Receptor>
+<Transporte> </Transporte>
+<Totales>
+<MntNeto>110740</MntNeto>
+<TasaIVA>19.00</TasaIVA>
+<IVA>21041</IVA>
+<ImptoReten>
+<TipoImp>26</TipoImp>
+<TasaImp>20.50</TasaImp>
+<MontoImp>8200</MontoImp>
+</ImptoReten>
+<MntTotal>139981</MntTotal>
+</Totales>
+</Encabezado>
+<Detalle>
+<NroLinDet>1</NroLinDet>
+<NmbItem>Barril 30L Cream Ale</NmbItem>
+<DscItem>* Impuesto Adic.: Cervezas y Otras bebidas alcohólicas 20,5%</DscItem>
+<QtyItem>2.00</QtyItem>
+<PrcItem>20000.00</PrcItem>
+<CodImpAdic>26</CodImpAdic>
+<MontoItem>40000</MontoItem>
+</Detalle>
+<Detalle>
+<NroLinDet>2</NroLinDet>
+<NmbItem>Logistica</NmbItem>
+<QtyItem>1.00</QtyItem>
+<PrcItem>70740.00</PrcItem>
+<MontoItem>70740</MontoItem>
+</Detalle>
+<TED version="1.0">
+<DD>
+<RE>76308012-9</RE>
+<TD>33</TD>
+<F>4189</F>
+<FE>2025-01-03</FE>
+<RR>77126823-4</RR>
+<RSR>RESTAURANTE MARINA SPA</RSR>
+<MNT>139981</MNT>
+<IT1>Barril 30L Cream Ale</IT1>
+<CAF version="1.0">
+<DA>
+<RE>76308012-9</RE>
+<RS>ELABORADORA Y COMERCIALIZADORA VINTAGE S</RS>
+<TD>33</TD>
+<RNG>
+<D>4189</D>
+<H>4189</H>
+</RNG>
+<FA>2025-01-03</FA>
+<RSAPK>
+<M>qXHzFt0Zih7At7WNESK6pbV88f85IBlZalhrmw1LCrCxivURFR4J/7uR0A1JqJuDraHs6TjawF6dKWOfodTRFQ==</M>
+<E>Aw==</E>
+</RSAPK>
+<IDK>300</IDK>
+</DA>
+<FRMA algoritmo="SHA1withRSA">mYvEoO2nrICAxSuxPjG8eex/en6o0ip3jRCuL+zsrjtppK5kIZk8amGxy7MJQPRihLM4wr0H2/89RBUzlQbMoA==</FRMA>
+</CAF>
+<TSTED>2025-01-03T08:50:23</TSTED>
+</DD>
+<FRMT algoritmo="SHA1withRSA">kULiQTATI3COMtvrSzkg1nJnOx1qLMiWo9f29vjM+WC8/XlhgVl1zU1grjBDYsKavobs12OPFt4zvwql5pg8EQ==</FRMT>
+</TED>
+<TmstFirma>2025-01-03T08:50:23</TmstFirma>
+</Documento>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#">
+<SignedInfo>
+<CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+<SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/>
+<Reference URI="#MiPE76308012-27734">
+<Transforms>
+<Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+</Transforms>
+<DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/>
+<DigestValue>x+2Egjp3JZmvjUDmwS8EkR86/bo=</DigestValue>
+</Reference>
+</SignedInfo>
+<SignatureValue> PnTVyMUSFAAR40KLx7Drae2UqDiNyuhDCEmSK7IQmQ6RfRuhYr4ARQ8Jnks2Iz/2UycJtuH/dCb9 is37uScWzTK6qNtwUzxtSm1+7o5XjzKXYKXw4hgbB65ooZk+Aen+/0EURCpH7LqR+HfU+mk7styf SmhmUssZc6fOZcn8AIMsi9MWIH37RLiD0dbdK2jdbHHBIwuVGIt1ft876CpNZzQkLNSXqNLtp5nc urJV5wH6mKXwnEy2kxQ8TfwXCaa5Lj0s5vsyUWx+/GMKkY1WRzK9CSi0EBnXXV3fpYNzYv6NGMCX MI0Qdbqki7AZDAsVDIyYIzSLzVVtOT6b9gDQyg== </SignatureValue>
+<KeyInfo>
+<KeyValue>
+<RSAKeyValue>
+<Modulus> rN+wlnArbQv9zcNeFXu7jqmfOT4sPpdop0Dg9OMNnXUlF3Av6L69s+6mmB1FNiRgmKg8QVIKGLmz 2r+/p9MjOsfHDGvb5SuZnyI4V+QKIzLgAuw2rNc19Kofc4W5d5ZKtEiB09OfciwQ/w57O+Wd8u+1 5SZfDh4MCQtRsm2D5skH6kghzIxuaiYZmSDpVQUNbSHYEy6VQNbZBXp5r/gSJsNeGrKq6yPNDsaY DjOKLAsA7IxHV2k9n5VX45Uxx0FZIR/TWrzTO2xgAbgHyyL7bvHasX3dniG1ZMRkPrBqI98JqhMm xVYSOy02MhYw6+CgbFmk0jpmkYXTkOubNZT9jw== </Modulus>
+<Exponent>AQAB</Exponent>
+</RSAKeyValue>
+</KeyValue>
+<X509Data>
+<X509Certificate> MIIH2DCCBcCgAwIBAgIKLTZBqgABAAUrwTANBgkqhkiG9w0BAQsFADCBvzELMAkGA1UEBhMCQ0wx HTAbBgNVBAgTFFJlZ2lvbiBNZXRyb3BvbGl0YW5hMREwDwYDVQQHEwhTYW50aWFnbzEUMBIGA1UE ChMLRS1DRVJUQ0hJTEUxIDAeBgNVBAsTF0F1dG9yaWRhZCBDZXJ0aWZpY2Fkb3JhMR4wHAYDVQQD ExVFLUNFUlRDSElMRSBDQSBGRVMgMDIxJjAkBgkqhkiG9w0BCQEWF3NjbGllbnRlQGUtY2VydGNo aWxlLmNsMB4XDTIzMDMxNTE1MzAxOVoXDTI2MDMxNDE1MzAxOVowgdQxCzAJBgNVBAYTAkNMMSIw IAYDVQQIExlNRVRST1BPTElUQU5BIERFIFNBTlRJQUdPMREwDwYDVQQHEwhTQU5USUFHTzEzMDEG A1UEChMqRUxBQk9SQURPUkEgWSBDT01FUkNJQUxJWkFET1JBIFZJTlRBR0UgU1BBMQowCAYDVQQL DAEqMSgwJgYDVQQDEx9DSFJJU1RJQU4gREUgTEEgRlVFTlRFIENBUlNURU5TMSMwIQYJKoZIhvcN AQkBFhRDREVMQUZVRTMxQEdNQUlMLkNPTTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEB AKzfsJZwK20L/c3DXhV7u46pnzk+LD6XaKdA4PTjDZ11JRdwL+i+vbPuppgdRTYkYJioPEFSChi5 s9q/v6fTIzrHxwxr2+UrmZ8iOFfkCiMy4ALsNqzXNfSqH3OFuXeWSrRIgdPTn3IsEP8OezvlnfLv teUmXw4eDAkLUbJtg+bJB+pIIcyMbmomGZkg6VUFDW0h2BMulUDW2QV6ea/4EibDXhqyqusjzQ7G mA4ziiwLAOyMR1dpPZ+VV+OVMcdBWSEf01q80ztsYAG4B8si+27x2rF93Z4htWTEZD6waiPfCaoT JsVWEjstNjIWMOvgoGxZpNI6ZpGF05DrmzWU/Y8CAwEAAaOCAr0wggK5MIIBXwYDVR0gBIIBVjCC AVIwggFOBggrBgEEAcNSBTCCAUAwPQYIKwYBBQUHAgEWMWh0dHBzOi8vd3d3LmUtY2VydGNoaWxl LmNsL3BvbGl0aWNhcy15LXByYWN0aWNhcy8wgf4GCCsGAQUFBwICMIHxHoHuAEUAbAAgAHIAZQBz AHAAbwBuAGQAZQByACAAZQBzAHQAZQAgAGYAbwByAG0AdQBsAGEAcgBpAG8AIABlAHMAIAB1AG4A IAByAGUAcQB1AGkAcwBpAHQAbwAgAGkAbgBkAGkAcwBwAGUAbgBzAGEAYgBsAGUAIABwAGEAcgBh ACAAZABhAHIAIABpAG4AaQBjAGkAbwAgAGEAbAAgAHAAcgBvAGMAZQBzAG8AIABkAGUAIABjAGUA cgB0AGkAZgBpAGMAYQBjAGkA8wBuAC4AIABQAG8AcwB0AGUAcgBpAG8AcgBtAGUAbgB0AGUALDAd BgNVHQ4EFgQUpgSwLbnoYmN2Y3OecbKA+1MTgS8wCwYDVR0PBAQDAgTwMCMGA1UdEQQcMBqgGAYI KwYBBAHBAQGgDBYKMTM0MzMwMzEtNzAfBgNVHSMEGDAWgBR01iGz9FroLXy7WQZjQ+9ptDqTBDBA BgNVHR8EOTA3MDWgM6Axhi9odHRwOi8vY3JsLmVjZXJ0Y2hpbGUuY2wvRS1DRVJUQ0hJTEVDQUZF UzAyLmNybDA9BggrBgEFBQcBAQQxMC8wLQYIKwYBBQUHMAGGIWh0dHA6Ly9vY3NwZmVzLmVjZXJ0 Y2hpbGUuY2wvb2NzcDA8BgkrBgEEAYI3FQcELzAtBiUrBgEEAYI3FQiB3dJNl9Q6homdBoeIzm+D r8xgRYbS7AiGx8p9AgFkAgEHMCMGA1UdEgQcMBqgGAYIKwYBBAHBAQKgDBYKOTY5MjgxODAtNTAN BgkqhkiG9w0BAQsFAAOCAgEAnh+O7n3FbNQYi12HDsIeD16o6FBVr09DX5O0uSj2p777aYCcV2Is nWwy8ltbx9i4/Tz80K+UuRW9aU8Wuu9/g5m7LHVn9C0fSPKK+cMFfXQiv3Ob9ESyz6bzv3AaVF17 m1ZSF29WzTOFtDsIqGm+uwh7Rbf3dw8Joqly+bYkZM4+NB2Dj9GhU7Ix4Fw3uBG7GLn6bjsy7M/V S44BF2iC1A79egKrnEZ2l3CMtInGiqS28NEwcgfHIcFnOXhEtsR+Sm4xQZcD6r2tsZ7UbZqtlxqO 81OnIxKC6N/3QowmvmrpF/e+Z2HJ80Ud0WNL9dnr7BT5A7kG2YA5CdiTbAMwCZVfmQhHG2G/CdFe 2WOouxzPOOircRtJYidns6Emr793DFGICJ1mn6eqx9psmnUTsCkw7U3qspZBUUUT0hB0YMlEsYtM LiBuW3Ic4ejakvHcuen0VJVb+HIwOqNqMEqNj1olx8Rr+SH65zmBiVluZIa4x5/yhFYz6fYPim61 s4gZ2pNk6jyB9Vr/5JdWX49YWYvT0bmSTFZSiDNEpL5HswVLKKSijlIh5Ir0XTsi2aBeBh7WnTOF IxQLZwdzySeMFGB5tCkI+3kX/cl6/zIX3A/OZki5s+WC+irNrMRBbuG+njoDGPF3bol6f+sacSp4 DPuEsGEiAbvzfdtTQ69bP+Q= </X509Certificate>
+</X509Data>
+</KeyInfo>
+</Signature>
+</DTE>
+<DTE version="1.0">
+<!--  O Win32 Chrome 131 central VERSION: v20190409  -->
+<Documento ID="MiPE76308012-27973">
+<Encabezado>
+<IdDoc>
+<TipoDTE>33</TipoDTE>
+<Folio>4188</Folio>
+<FchEmis>2025-01-02</FchEmis>
+<TpoTranCompra>1</TpoTranCompra>
+<TpoTranVenta>1</TpoTranVenta>
+<FmaPago>1</FmaPago>
+</IdDoc>
+<Emisor>
+<!--  EMTP  -->
+<RUTEmisor>76308012-9</RUTEmisor>
+<RznSoc>ELABORADORA Y COMERCIALIZADORA VINTAGE SPA</RznSoc>
+<GiroEmis>ELABORAR, COMERCIALIZAR, DISTRIBUIR CERVEZA, TRANSPORTE DE CARGA</GiroEmis>
+<Telefono>0 0</Telefono>
+<CorreoEmisor>CDELAFUE31@GMAIL.COM</CorreoEmisor>
+<Acteco>472200</Acteco>
+<CdgSIISucur>78179418</CdgSIISucur>
+<DirOrigen>RAUL MASSONE 3085</DirOrigen>
+<CmnaOrigen>MAIPU</CmnaOrigen>
+<CiudadOrigen>SANTIAGO</CiudadOrigen>
+</Emisor>
+<Receptor>
+<RUTRecep>77042203-5</RUTRecep>
+<RznSocRecep>BAR CERVECERÍA ORIGINAL SPA</RznSocRecep>
+<GiroRecep>ACTIVIDADES DE RESTAURANTES Y DE SERVICI</GiroRecep>
+<DirRecep>CENTRAL GONZALO PÉREZ LLO 500</DirRecep>
+<CmnaRecep>MAIPU</CmnaRecep>
+<CiudadRecep>MAIPU</CiudadRecep>
+</Receptor>
+<Transporte> </Transporte>
+<Totales>
+<MntNeto>95000</MntNeto>
+<TasaIVA>19.00</TasaIVA>
+<IVA>18050</IVA>
+<ImptoReten>
+<TipoImp>26</TipoImp>
+<TasaImp>20.50</TasaImp>
+<MontoImp>6150</MontoImp>
+</ImptoReten>
+<MntTotal>119200</MntTotal>
+</Totales>
+</Encabezado>
+<Detalle>
+<NroLinDet>1</NroLinDet>
+<NmbItem>Barril 30L W.C IPA</NmbItem>
+<DscItem>* Impuesto Adic.: Cervezas y Otras bebidas alcohólicas 20,5%</DscItem>
+<QtyItem>1.00</QtyItem>
+<PrcItem>30000.00</PrcItem>
+<CodImpAdic>26</CodImpAdic>
+<MontoItem>30000</MontoItem>
+</Detalle>
+<Detalle>
+<NroLinDet>2</NroLinDet>
+<NmbItem>Logistica</NmbItem>
+<QtyItem>1.00</QtyItem>
+<PrcItem>65000.00</PrcItem>
+<MontoItem>65000</MontoItem>
+</Detalle>
+<TED version="1.0">
+<DD>
+<RE>76308012-9</RE>
+<TD>33</TD>
+<F>4188</F>
+<FE>2025-01-02</FE>
+<RR>77042203-5</RR>
+<RSR>BAR CERVECERÍA ORIGINAL SPA</RSR>
+<MNT>119200</MNT>
+<IT1>Barril 30L W.C IPA</IT1>
+<CAF version="1.0">
+<DA>
+<RE>76308012-9</RE>
+<RS>ELABORADORA Y COMERCIALIZADORA VINTAGE S</RS>
+<TD>33</TD>
+<RNG>
+<D>4188</D>
+<H>4188</H>
+</RNG>
+<FA>2025-01-02</FA>
+<RSAPK>
+<M>7sMhbhOiZghswZGH5LHZcnyFTnZ5dVPLlYMVHdC6hcT9IHaowinZedxk6zoU3XaPG0SQ1B3qwh80y+7Stz8DnQ==</M>
+<E>Aw==</E>
+</RSAPK>
+<IDK>300</IDK>
+</DA>
+<FRMA algoritmo="SHA1withRSA">BwfBWjNqgtNlM8hd0sfDqRi0tEHb8CglLAlg+cH0THCGur5D7hmUVpUJRLJfMCXtMgTTpiPWnQLUi9jdGgPD9A==</FRMA>
+</CAF>
+<TSTED>2025-01-02T18:52:33</TSTED>
+</DD>
+<FRMT algoritmo="SHA1withRSA">jTXqJKFvgqICohJpj1hdr+yGCs7/xsvJJ8vaGknTWRhcw0PtH3xORcZbv/W7PRYEjTizj4AKsh8fjiNXp3aTpA==</FRMT>
+</TED>
+<TmstFirma>2025-01-02T18:52:33</TmstFirma>
+</Documento>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#">
+<SignedInfo>
+<CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+<SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/>
+<Reference URI="#MiPE76308012-27973">
+<Transforms>
+<Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+</Transforms>
+<DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/>
+<DigestValue>b8d10uiavGRsMQtQkGrbKrBwwKI=</DigestValue>
+</Reference>
+</SignedInfo>
+<SignatureValue> bG7cff1c5DKX80azegziyDuRLoVC/FxaH4AQmcxYqoqKP7kwiMt/B4fyopsKJt5mTYHOxoYMPa5s I5TVBB6PQyqTWi95ghXCoRlwBodkVues9pyWAAyfQwbUPO9zUu+7Wwgg0wfZ6UTWNHvUX7dlUDSo QODVcLCsmkhJW1rCbnxQBdGsID8OMk9SoHDLTOQwZjK4KCuFMOpgkbqp/zJrrVra1tbtJbXBbv+6 oYNu7zxbiwL8ANWNe+zaWDrc5wWtgmR25IrcQSzLcceguHnu32iQM0skyztTegdVhhSZMNuBz3Tr oYNg58Vgbomqm35zluW7KQAMsoQjzGPW56ILIw== </SignatureValue>
+<KeyInfo>
+<KeyValue>
+<RSAKeyValue>
+<Modulus> rN+wlnArbQv9zcNeFXu7jqmfOT4sPpdop0Dg9OMNnXUlF3Av6L69s+6mmB1FNiRgmKg8QVIKGLmz 2r+/p9MjOsfHDGvb5SuZnyI4V+QKIzLgAuw2rNc19Kofc4W5d5ZKtEiB09OfciwQ/w57O+Wd8u+1 5SZfDh4MCQtRsm2D5skH6kghzIxuaiYZmSDpVQUNbSHYEy6VQNbZBXp5r/gSJsNeGrKq6yPNDsaY DjOKLAsA7IxHV2k9n5VX45Uxx0FZIR/TWrzTO2xgAbgHyyL7bvHasX3dniG1ZMRkPrBqI98JqhMm xVYSOy02MhYw6+CgbFmk0jpmkYXTkOubNZT9jw== </Modulus>
+<Exponent>AQAB</Exponent>
+</RSAKeyValue>
+</KeyValue>
+<X509Data>
+<X509Certificate> MIIH2DCCBcCgAwIBAgIKLTZBqgABAAUrwTANBgkqhkiG9w0BAQsFADCBvzELMAkGA1UEBhMCQ0wx HTAbBgNVBAgTFFJlZ2lvbiBNZXRyb3BvbGl0YW5hMREwDwYDVQQHEwhTYW50aWFnbzEUMBIGA1UE ChMLRS1DRVJUQ0hJTEUxIDAeBgNVBAsTF0F1dG9yaWRhZCBDZXJ0aWZpY2Fkb3JhMR4wHAYDVQQD ExVFLUNFUlRDSElMRSBDQSBGRVMgMDIxJjAkBgkqhkiG9w0BCQEWF3NjbGllbnRlQGUtY2VydGNo aWxlLmNsMB4XDTIzMDMxNTE1MzAxOVoXDTI2MDMxNDE1MzAxOVowgdQxCzAJBgNVBAYTAkNMMSIw IAYDVQQIExlNRVRST1BPTElUQU5BIERFIFNBTlRJQUdPMREwDwYDVQQHEwhTQU5USUFHTzEzMDEG A1UEChMqRUxBQk9SQURPUkEgWSBDT01FUkNJQUxJWkFET1JBIFZJTlRBR0UgU1BBMQowCAYDVQQL DAEqMSgwJgYDVQQDEx9DSFJJU1RJQU4gREUgTEEgRlVFTlRFIENBUlNURU5TMSMwIQYJKoZIhvcN AQkBFhRDREVMQUZVRTMxQEdNQUlMLkNPTTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEB AKzfsJZwK20L/c3DXhV7u46pnzk+LD6XaKdA4PTjDZ11JRdwL+i+vbPuppgdRTYkYJioPEFSChi5 s9q/v6fTIzrHxwxr2+UrmZ8iOFfkCiMy4ALsNqzXNfSqH3OFuXeWSrRIgdPTn3IsEP8OezvlnfLv teUmXw4eDAkLUbJtg+bJB+pIIcyMbmomGZkg6VUFDW0h2BMulUDW2QV6ea/4EibDXhqyqusjzQ7G mA4ziiwLAOyMR1dpPZ+VV+OVMcdBWSEf01q80ztsYAG4B8si+27x2rF93Z4htWTEZD6waiPfCaoT JsVWEjstNjIWMOvgoGxZpNI6ZpGF05DrmzWU/Y8CAwEAAaOCAr0wggK5MIIBXwYDVR0gBIIBVjCC AVIwggFOBggrBgEEAcNSBTCCAUAwPQYIKwYBBQUHAgEWMWh0dHBzOi8vd3d3LmUtY2VydGNoaWxl LmNsL3BvbGl0aWNhcy15LXByYWN0aWNhcy8wgf4GCCsGAQUFBwICMIHxHoHuAEUAbAAgAHIAZQBz AHAAbwBuAGQAZQByACAAZQBzAHQAZQAgAGYAbwByAG0AdQBsAGEAcgBpAG8AIABlAHMAIAB1AG4A IAByAGUAcQB1AGkAcwBpAHQAbwAgAGkAbgBkAGkAcwBwAGUAbgBzAGEAYgBsAGUAIABwAGEAcgBh ACAAZABhAHIAIABpAG4AaQBjAGkAbwAgAGEAbAAgAHAAcgBvAGMAZQBzAG8AIABkAGUAIABjAGUA cgB0AGkAZgBpAGMAYQBjAGkA8wBuAC4AIABQAG8AcwB0AGUAcgBpAG8AcgBtAGUAbgB0AGUALDAd BgNVHQ4EFgQUpgSwLbnoYmN2Y3OecbKA+1MTgS8wCwYDVR0PBAQDAgTwMCMGA1UdEQQcMBqgGAYI KwYBBAHBAQGgDBYKMTM0MzMwMzEtNzAfBgNVHSMEGDAWgBR01iGz9FroLXy7WQZjQ+9ptDqTBDBA BgNVHR8EOTA3MDWgM6Axhi9odHRwOi8vY3JsLmVjZXJ0Y2hpbGUuY2wvRS1DRVJUQ0hJTEVDQUZF UzAyLmNybDA9BggrBgEFBQcBAQQxMC8wLQYIKwYBBQUHMAGGIWh0dHA6Ly9vY3NwZmVzLmVjZXJ0 Y2hpbGUuY2wvb2NzcDA8BgkrBgEEAYI3FQcELzAtBiUrBgEEAYI3FQiB3dJNl9Q6homdBoeIzm+D r8xgRYbS7AiGx8p9AgFkAgEHMCMGA1UdEgQcMBqgGAYIKwYBBAHBAQKgDBYKOTY5MjgxODAtNTAN BgkqhkiG9w0BAQsFAAOCAgEAnh+O7n3FbNQYi12HDsIeD16o6FBVr09DX5O0uSj2p777aYCcV2Is nWwy8ltbx9i4/Tz80K+UuRW9aU8Wuu9/g5m7LHVn9C0fSPKK+cMFfXQiv3Ob9ESyz6bzv3AaVF17 m1ZSF29WzTOFtDsIqGm+uwh7Rbf3dw8Joqly+bYkZM4+NB2Dj9GhU7Ix4Fw3uBG7GLn6bjsy7M/V S44BF2iC1A79egKrnEZ2l3CMtInGiqS28NEwcgfHIcFnOXhEtsR+Sm4xQZcD6r2tsZ7UbZqtlxqO 81OnIxKC6N/3QowmvmrpF/e+Z2HJ80Ud0WNL9dnr7BT5A7kG2YA5CdiTbAMwCZVfmQhHG2G/CdFe 2WOouxzPOOircRtJYidns6Emr793DFGICJ1mn6eqx9psmnUTsCkw7U3qspZBUUUT0hB0YMlEsYtM LiBuW3Ic4ejakvHcuen0VJVb+HIwOqNqMEqNj1olx8Rr+SH65zmBiVluZIa4x5/yhFYz6fYPim61 s4gZ2pNk6jyB9Vr/5JdWX49YWYvT0bmSTFZSiDNEpL5HswVLKKSijlIh5Ir0XTsi2aBeBh7WnTOF IxQLZwdzySeMFGB5tCkI+3kX/cl6/zIX3A/OZki5s+WC+irNrMRBbuG+njoDGPF3bol6f+sacSp4 DPuEsGEiAbvzfdtTQ69bP+Q= </X509Certificate>
+</X509Data>
+</KeyInfo>
+</Signature>
+</DTE>
+</SetDTE>

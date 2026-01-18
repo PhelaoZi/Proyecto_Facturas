@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip:*)",
+      "Bash(dir /s /b \"C:\\\\Users\\\\Usuario\\\\Desktop\\\\Proyecto_Factura_Copia\\\\docs_mcp_md\\\\*.md\")"
+    ]
+  }
+}

@@ -2,7 +2,18 @@
   "permissions": {
     "allow": [
       "Bash(pip:*)",
-      "Bash(dir /s /b \"C:\\\\Users\\\\Usuario\\\\Desktop\\\\Proyecto_Factura_Copia\\\\docs_mcp_md\\\\*.md\")"
+      "Bash(dir /s /b \"C:\\\\Users\\\\Usuario\\\\Desktop\\\\Proyecto_Factura_Copia\\\\docs_mcp_md\\\\*.md\")",
+      "Bash(python:*)",
+      "Bash(pgrep:*)",
+      "Bash(where npx:*)",
+      "Bash(dir:*)",
+      "Bash(del base_datos_ventas.xlsx)",
+      "Bash(timeout 5 tail:*)",
+      "Bash(taskkill /F /FI \"WINDOWTITLE eq python*\")",
+      "Bash(timeout:*)",
+      "Bash(cmd /c more:*)",
+      "Bash(ls:*)",
+      "Bash(findstr:*)"
     ]
   }
 }

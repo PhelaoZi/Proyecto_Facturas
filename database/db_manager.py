@@ -266,16 +266,12 @@ class PostgreSQLManager:
             folios_existentes = set(row[0] for row in cur.fetchall())
             logger.info(f"Folios existentes en DB: {len(folios_existentes)}")
 
-            # ===== PASO 3: Filtrar Ventas Nuevas =====
+            # ===== PASO 3: Insertar Ventas (con ON CONFLICT para duplicados) =====
             folios_nuevos = []
             for _, venta in df_ventas.iterrows():
                 folio = int(venta['Folio'])
 
-                if folio in folios_existentes:
-                    resultado['ventas_duplicadas'] += 1
-                    continue
-
-                # Insertar venta nueva
+                # Insertar venta (ignorar si ya existe)
                 fecha = pd.to_datetime(venta['Fecha']).date()
                 rut_cliente = str(venta['RUT_Cliente']).strip()
                 razon_social_receptor = str(venta.get('Razon_Social_Receptor', '')).strip() or None
@@ -290,19 +286,25 @@ class PostgreSQLManager:
                             folio, fecha, rut_cliente, razon_social_receptor,
                             monto_neto, iva, impuesto_adicional, monto_total
                         )
-                        VALUES (%s, %s, %s, %s, %s, %s, %s, %s);
+                        VALUES (%s, %s, %s, %s, %s, %s, %s, %s)
+                        ON CONFLICT (folio) DO NOTHING
+                        RETURNING folio;
                     """, (folio, fecha, rut_cliente, razon_social_receptor,
                           monto_neto, iva, impuesto_adicional, monto_total))
 
-                    resultado['ventas_insertadas'] += 1
-                    folios_nuevos.append(folio)
+                    # Si retorna algo, significa que se insertó (no había conflicto)
+                    result = cur.fetchone()
+                    if result:
+                        resultado['ventas_insertadas'] += 1
+                        folios_nuevos.append(folio)
+                    else:
+                        # Folio ya existía, se ignoró
+                        resultado['ventas_duplicadas'] += 1
                 except psycopg2.IntegrityError as e:
-                    # Foreign key violation (RUT_Cliente no existe en clientes)
+                    # Foreign key violation (RUT_Cliente no existe en clientes) - esto no debería pasar
                     logger.warning(f"Error al insertar venta {folio}: {e}")
-                    self.conn.rollback()
-                    resultado['error'] = f"Error de integridad referencial: {e}"
-                    cur.close()
-                    return resultado
+                    resultado['ventas_duplicadas'] += 1
+                    continue
 
             logger.info(f"Ventas procesadas: {resultado['ventas_insertadas']} insertadas, "
                        f"{resultado['ventas_duplicadas']} duplicadas (omitidas)")

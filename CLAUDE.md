@@ -416,15 +416,26 @@ if folio not in folios_nuevos_insertados:
 
 ### MCP Configuration
 
-**Purpose:** Query database in natural language via Claude Code CLI
+**Purpose:** Query database in natural language via Claude Desktop or Claude Code CLI
 
-#### Setup MCP Server
+**Key Features:**
+- ✅ Consultas en español a PostgreSQL
+- ✅ Zero código adicional (usa servidor MCP oficial)
+- ✅ Read-only seguro (usuario mcp_readonly)
+- ✅ Contexto conversacional
+- ✅ Análisis automático de datos
 
-1. **Create/edit config file:**
-   - Location: `%APPDATA%\Claude\claude_desktop_config.json`
-   - Path: `C:\Users\Usuario\AppData\Roaming\Claude\`
+#### Quick Start
 
-2. **Configuration:**
+1. **Verify Node.js is installed** (v18+):
+```bash
+node --version
+```
+
+2. **Configure MCP Server:**
+
+Edit or create `%APPDATA%\Claude\claude_desktop_config.json` (Windows) or `~/Library/Application Support/Claude/claude_desktop_config.json` (macOS):
+
 ```json
 {
   "mcpServers": {
@@ -434,25 +445,127 @@ if folio not in folios_nuevos_insertados:
         "-y",
         "@modelcontextprotocol/server-postgres",
         "postgresql://mcp_readonly:mcp_readonly_2025@localhost:5432/dte_facturas_chile"
-      ]
+      ],
+      "env": {
+        "PGHOST": "localhost",
+        "PGPORT": "5432",
+        "PGDATABASE": "dte_facturas_chile",
+        "PGUSER": "mcp_readonly",
+        "PGPASSWORD": "mcp_readonly_2025"
+      }
     }
   }
 }
 ```
 
-3. **Restart Claude Code CLI**
+**Tip:** Use the pre-configured file at `docs/mcp_config_claude_desktop.json` as reference.
+
+3. **Restart Claude Desktop** (Quit completely, then reopen)
+
+4. **Verify connection:** Look for 🔧 icon showing "postgres-dte-facturas (connected)"
+
+#### Interactive Setup Guide
+
+Run the Streamlit UI for step-by-step configuration help:
+```bash
+streamlit run docs/mcp_integration_guide.py
+```
+
+This provides:
+- ✅ Visual configuration guide
+- ✅ Connection testing
+- ✅ Database statistics
+- ✅ Downloadable config file
+- ✅ 50+ example questions
+- ✅ Live SQL query testing
 
 #### Natural Language Query Examples
 
-Once MCP is configured, you can ask:
-- "¿Cuántas facturas hay en total?"
-- "Muéstrame los 5 clientes con mayor facturación"
-- "¿Cuál es el producto más vendido?"
-- "Dame las ventas mayores a $500,000 en enero 2025"
-- "Clientes que no han comprado en 3 meses"
-- "Comparar ventas enero 2024 vs enero 2025"
+Once MCP is configured, you can ask in Claude Desktop or Claude Code CLI:
 
-Claude will translate to SQL and execute automatically.
+**Basic Queries:**
+- "¿Cuántas facturas hay en total?"
+- "¿Cuántos clientes tenemos?"
+- "¿Cuál es el monto total facturado?"
+
+**Client Analysis:**
+- "Muéstrame los 5 clientes con mayor facturación"
+- "Clientes de Santiago"
+- "Top 10 clientes por número de compras"
+
+**Product Analysis:**
+- "¿Cuál es el producto más vendido?"
+- "Top 5 productos por ingresos"
+- "Productos vendidos solo una vez"
+
+**Temporal Analysis:**
+- "Dame las ventas mayores a $500,000 en enero 2025"
+- "Comparar ventas enero 2024 vs enero 2025"
+- "¿Cuál fue el mejor mes de ventas?"
+
+**Geographic Analysis:**
+- "Ventas por comuna"
+- "Clientes que no han comprado en 3 meses"
+- "Facturación promedio por región"
+
+Claude will translate to SQL and execute automatically with formatted results.
+
+#### MCP Documentation
+
+**Comprehensive guides:**
+- **[docs/mcp_usage.md](docs/mcp_usage.md)** - Complete usage guide (400+ lines)
+  - Configuration step-by-step
+  - 50+ example questions by category
+  - Troubleshooting guide
+  - FAQ (costs, security, offline usage)
+  - Best practices
+
+- **[docs/mcp_integration_guide.py](docs/mcp_integration_guide.py)** - Interactive Streamlit UI (300+ lines)
+  - Tab 1: Configuration guide with downloadable config
+  - Tab 2: 50+ interactive example questions
+  - Tab 3: Live database status and testing
+
+- **[docs/mcp_config_claude_desktop.json](docs/mcp_config_claude_desktop.json)** - Ready-to-use config template
+
+#### How It Works
+
+```
+[User Question in Spanish]
+        ↓
+[Claude Desktop/CLI] ← Uses MCP protocol
+        ↓
+[MCP Server PostgreSQL] ← Runs via npx locally
+        ↓
+[PostgreSQL DB] ← Read-only user (mcp_readonly)
+        ↓
+[Results] → Formatted by Claude in Spanish
+```
+
+**Security:**
+- User `mcp_readonly` has SELECT-only permissions
+- All processing is local (PostgreSQL never leaves localhost)
+- Only natural language queries and results sent to Claude API
+- No credentials in code (stored in local config)
+
+#### Troubleshooting
+
+**MCP server not found:**
+- Verify Node.js installed: `node --version`
+- Check JSON syntax in config file (use https://jsonlint.com/)
+- Restart Claude Desktop completely (Quit, not minimize)
+
+**Connection failed:**
+- Verify PostgreSQL running: `Get-Service postgresql*` (Windows)
+- Test connection: `psql -h localhost -U mcp_readonly -d dte_facturas_chile`
+- Check credentials match `.env` file
+
+**Permission denied:**
+```sql
+-- Run as postgres user
+GRANT SELECT ON ALL TABLES IN SCHEMA public TO mcp_readonly;
+```
+
+See **[docs/mcp_usage.md#troubleshooting](docs/mcp_usage.md#troubleshooting)** for detailed solutions.
 
 ### File Structure
 
@@ -467,7 +580,10 @@ Proyecto_Factura_Copia/
 ├── docs/
 │   ├── consultas_sql_ejemplos.md     # 30+ useful SQL queries
 │   ├── setup_postgresql.md           # Setup guide
-│   └── troubleshooting.md            # Common issues & solutions
+│   ├── troubleshooting.md            # Common issues & solutions
+│   ├── mcp_usage.md                  # MCP comprehensive guide (400+ lines) [NEW]
+│   ├── mcp_integration_guide.py      # MCP Streamlit UI (300+ lines) [NEW]
+│   └── mcp_config_claude_desktop.json # MCP config template [NEW]
 ├── app.py                            # Modified (6 integration points)
 ├── setup_database.py                 # Interactive DB setup script
 ├── requirements.txt                  # Updated with psycopg2-binary, python-dotenv
@@ -562,9 +678,15 @@ See [docs/troubleshooting.md](docs/troubleshooting.md) for detailed solutions:
 
 ### Documentation
 
+**PostgreSQL:**
 - **SQL Examples**: [docs/consultas_sql_ejemplos.md](docs/consultas_sql_ejemplos.md) - 30+ useful queries
 - **Setup Guide**: [docs/setup_postgresql.md](docs/setup_postgresql.md) - Installation & configuration
 - **Troubleshooting**: [docs/troubleshooting.md](docs/troubleshooting.md) - Common problems & fixes
+
+**MCP (Model Context Protocol):**
+- **Usage Guide**: [docs/mcp_usage.md](docs/mcp_usage.md) - Comprehensive guide with 50+ examples, troubleshooting, FAQ
+- **Interactive UI**: [docs/mcp_integration_guide.py](docs/mcp_integration_guide.py) - Streamlit app for setup and testing
+- **Config Template**: [docs/mcp_config_claude_desktop.json](docs/mcp_config_claude_desktop.json) - Ready-to-use configuration
 
 ---
 

@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "postgres-dte-facturas": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-postgres",
+        "postgresql://mcp_readonly:mcp_readonly_2025@localhost:5432/dte_facturas_chile"
+      ],
+      "env": {
+        "PGHOST": "localhost",
+        "PGPORT": "5432",
+        "PGDATABASE": "dte_facturas_chile",
+        "PGUSER": "mcp_readonly",
+        "PGPASSWORD": "mcp_readonly_2025"
+      }
+    }
+  }
+}

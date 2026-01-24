@@ -29,6 +29,15 @@ streamlit run app.py
 ```bash
 # Run unit tests for XML parsing
 python test_parsing.py
+
+# Probar sistema multi-agente
+python scripts/test_multi_agent_system.py
+
+# Probar integración MCP
+python scripts/tests/test_mcp_detallado.py
+
+# Validar configuración completa del sistema
+python verificar_sistema.py
 ```
 
 ### Processing Invoices
@@ -40,18 +49,32 @@ python test_parsing.py
 
 ## Architecture & Data Flow
 
-### Three-Tier ETL Pattern
+### Multi-Layer Architecture
 
 ```
 [UI Layer (Streamlit)]
+  - Tab 0: Procesar Facturas (XML → DataFrames)
+  - Tab 1: Visualizar Datos (Dashboard)
+  - Tab 2: Chat Inteligente (NUEVO - Consultas en lenguaje natural)
+  - Tab 3: Análisis Multi-Agente (NUEVO - Workflows predefinidos)
+  - Tab 4: Informes Generados (NUEVO - Reportes Markdown/PDF)
+        ↓
+[Chat System Layer] (NUEVO)
+  - Chat Handler → Claude API (via Anthropic SDK)
+  - MCP Client → MCP Server (npx @modelcontextprotocol/server-postgres)
+  - AgentCoordinator → 4 Agentes especializados
+  - WorkflowEngine → Workflows predefinidos
+  - ReportGenerator → Markdown/PDF
         ↓
 [Business Logic]
-  - parse_dte_xml()      → Extracts data from SII XML
-  - save_to_excel()      → Implements deduplication + persistence
-  - sync_to_google_sheets() → Optional remote sync
+  - parse_dte_xml()              → Extracts data from SII XML
+  - save_to_excel()              → Implements deduplication + persistence
+  - save_to_postgresql_wrapper() → PostgreSQL persistence (ACTUALIZADO)
+  - sync_to_google_sheets()      → Optional remote sync
         ↓
 [Persistence Layer]
   - base_datos_ventas.xlsx (3 normalized sheets)
+  - PostgreSQL (dte_facturas_chile) - 3 tables + 4 materialized views
   - Google Sheets (optional via webhook)
 ```
 
@@ -244,17 +267,48 @@ xml_path = r"c:\Users\Usuario\Desktop\Proyecto_Facturas\facturas.xml"
 - **Memory efficiency**: Processes files sequentially, not loading all into memory at once
 - **Session state**: Uses `st.session_state` to persist results across Streamlit reruns
 
+### Chat System Specifics (NUEVO)
+- **Claude API**: Uses Sonnet 4.5 (model ID: `claude-sonnet-4-5-20250929`)
+- **MCP Protocol**: Anthropic's Model Context Protocol for tool use
+- **Costs**: ~$0.003 per 1K input tokens, ~$0.015 per 1K output tokens (Sonnet 4.5 pricing)
+- **Limits & Safety**:
+  - SQL queries limited to 1000 rows (configurable safety limit)
+  - Read-only user (`mcp_readonly`) - no INSERT/UPDATE/DELETE/DROP
+  - Timeout: 30 seconds per SQL query execution
+  - MCP server restart automático en caso de failure
+- **Offline Requirements**: Requires internet connection for Claude API calls (MCP server runs locally)
+- **Languages**: UI and prompts in Spanish, SQL queries in English, results formatted in Spanish
+- **Multi-Agent Execution**: Sequential execution (not parallel) to maintain context between agents
+
 ---
 
 ## Key Files Reference
 
 | File | Lines | Purpose |
 |------|-------|---------|
-| `app.py` | 332 | Main application (UI + business logic + persistence) |
+| `app.py` | **1046** | Main application (UI + 5 tabs + business logic + persistence) |
+| `chat/chat_handler.py` | 475 | Chat orchestration (user ↔ Claude API ↔ MCP) |
+| `chat/agents/coordinator.py` | 451 | Multi-agent coordinator and workflow execution |
+| `chat/mcp_client.py` | 309 | MCP JSON-RPC 2.0 client |
+| `chat/agents/eda_specialist.py` | 356 | Exploratory data analysis agent |
+| `chat/agents/insights_generator.py` | 347 | Insights and recommendations agent |
+| `chat/reports/report_generator.py` | 338 | Report generation (Markdown/PDF/HTML) |
+| `chat/orchestration/memory_manager.py` | 332 | Conversational memory management |
+| `chat/reports/markdown_formatter.py` | 324 | Markdown formatting utilities |
+| `chat/agents/descriptive_analytics.py` | 321 | Descriptive statistics agent |
+| `chat/orchestration/workflow_engine.py` | 307 | Predefined workflow execution engine |
+| `chat/agents/sql_specialist.py` | 290 | SQL query generation agent (SELECT-only) |
+| `chat/orchestration/response_aggregator.py` | 278 | Multi-agent result aggregation |
+| `chat/mcp_server_manager.py` | 246 | MCP server lifecycle management |
+| `chat/agents/base_agent.py` | 181 | Abstract base class for all agents |
+| `database/db_manager.py` | 433 | PostgreSQL connection and operations |
+| `setup_database.py` | 423 | Interactive database setup script |
+| `docs/mcp_integration_guide.py` | 438 | Interactive MCP setup UI (Streamlit) |
+| `scripts/test_multi_agent_system.py` | 314 | Multi-agent system validation tests |
 | `test_parsing.py` | 96 | Unit tests for XML parsing |
-| `requirements.txt` | 4 | Dependencies (streamlit, pandas, openpyxl, requests) |
-| `base_datos_ventas.xlsx` | Dynamic | Local database (created on first run) |
-| `Gemini.md` | 62 | Original project specification |
+| `requirements.txt` | 7 | Dependencies (streamlit, pandas, openpyxl, requests, psycopg2, dotenv, anthropic) |
+| `base_datos_ventas.xlsx` | Dynamic | Local Excel database (3 sheets) |
+| `CLAUDE.md` | ~1400 | This file - Complete project documentation |
 
 ---
 
@@ -278,6 +332,659 @@ xml_path = r"c:\Users\Usuario\Desktop\Proyecto_Facturas\facturas.xml"
 - **Folio uniqueness**: Lines 135-140 in `save_to_excel()`
 - **RUT updates**: Lines 145-149 in `save_to_excel()`
 - **To change PK logic**: Modify DataFrame filtering conditions
+
+### Adding a new agent to the Chat System
+1. Create agent class in `chat/agents/` inheriting from `BaseAgent`
+2. Implement `get_system_prompt()` method with specialized prompt
+3. Implement `execute(question, context)` method with agent logic
+4. Register agent in `AgentCoordinator.__init__()` method
+5. Add to workflow sequence in coordinator if needed
+
+**Example**:
+```python
+from chat.agents.base_agent import BaseAgent
+
+class NewSpecializedAgent(BaseAgent):
+    def __init__(self, api_key, model):
+        super().__init__(api_key, model, agent_name="new_specialized")
+
+    def get_system_prompt(self) -> str:
+        return "You are a specialized agent for [specific task]..."
+
+    def execute(self, question: str, context: Dict) -> Dict:
+        # Agent-specific logic
+        result = self._call_claude_api(question, context)
+        return {"result": result, "metadata": {...}}
+```
+
+### Adding a new workflow to Workflow Engine
+1. Define workflow in `WorkflowEngine.WORKFLOWS` dict with metadata
+2. Implement `execute_{workflow_name}()` method in WorkflowEngine
+3. Specify required parameters (nombre, tipo, validación)
+4. Add estimated time and output type
+5. Add to UI dropdown in `app.py` Tab 3 (líneas ~760-800)
+
+**Example**:
+```python
+# In workflow_engine.py
+WORKFLOWS = {
+    "my_new_workflow": {
+        "name": "Mi Nuevo Workflow",
+        "description": "Descripción del workflow",
+        "estimated_time": "1-2 minutos",
+        "requires_params": True,
+        "params": ["param1", "param2"],
+        "output_type": "analysis"
+    }
+}
+
+def execute_my_new_workflow(self, params: Dict) -> Dict:
+    # Workflow logic using coordinator
+    result = self.coordinator.analyze_question(
+        question=f"Analizar {params['param1']}",
+        workflow_type="exploratory"
+    )
+    return result
+```
+
+### Debugging chat system issues
+- **Check MCP server logs**: `st.session_state.mcp_server.get_logs()` in Streamlit
+- **Enable debug mode**: Set logging level to DEBUG in chat_handler.py
+- **Verify API key**: Test connection with simple prompt in Tab 2
+- **Inspect system prompt**: Print output of `build_system_prompt()` function
+- **Check SQL queries**: Expand "Detalles Técnicos" tab in Tab 3 results
+- **Monitor tokens**: Review metadata in response to avoid exceeding limits
+- **MCP connection**: Restart MCP server button in Tab 2 if connection fails
+
+---
+
+## Chat System Architecture (NEW)
+
+### Overview
+
+Sistema de chat conversacional que permite consultas en lenguaje natural sobre las facturas DTE. Integra Claude API con PostgreSQL vía Model Context Protocol (MCP) para análisis inteligente de datos.
+
+**Key Features:**
+- ✅ Consultas en español sobre base de datos PostgreSQL
+- ✅ 6 agentes especializados con coordinación inteligente
+- ✅ Workflows predefinidos (client_deep_dive, sales_analysis, product_performance, etc)
+- ✅ Generación automática de reportes (Markdown/PDF)
+- ✅ Historial conversacional con memoria contextual
+- ✅ Métricas de costo y uso de API en tiempo real
+
+### Architecture Diagram
+
+```
+[User Input] → [Chat Handler] → [Claude API (Sonnet 4.5)]
+                     ↓                      ↓
+             [System Prompt]         [Tool Calls]
+             (DB Schema context)           ↓
+                                   [MCP Client (JSON-RPC 2.0)]
+                                           ↓
+                                   [MCP Server] ← npx (subprocess)
+                                           ↓
+                                   [PostgreSQL] ← mcp_readonly user
+                                           ↓
+                                   [Results] → Formatted DataFrames
+```
+
+### Core Components
+
+#### chat/chat_handler.py (475 líneas)
+**Purpose**: Orquesta la conversación entre usuario, Claude API, y MCP
+
+**Main Functions**:
+- `initialize_claude_client(api_key)` - Inicializa cliente Anthropic
+- `get_database_schema_context(db_config)` - Extrae schema PostgreSQL para system prompt
+- `build_system_prompt(schema_context)` - Construye prompt con contexto completo de BD
+- `handle_chat_message(user_message, history, mcp_client, ...)` - Procesa mensaje del usuario
+- `format_sql_results_for_display(sql, results)` - Formatea resultados SQL como pandas DataFrame
+
+**Features**:
+- Conversación multi-turno con historial persistente
+- Detección automática de tool calls (`query_postgres`)
+- Ejecución de SQL vía MCP con validación
+- Formateo de resultados en español
+- Manejo de errores robusto con retry logic
+
+**Integration Pattern**: Claude API + MCP tools + Streamlit session state
+
+#### chat/mcp_client.py (309 líneas)
+**Purpose**: Cliente JSON-RPC 2.0 para comunicación con servidor MCP
+
+**Protocol**: Model Context Protocol (MCP) - Anthropic standard
+**Transport**: stdio (stdin/stdout with subprocess communication)
+
+**Main Methods**:
+- `initialize()` - Handshake inicial con servidor MCP
+- `list_tools()` - Lista herramientas disponibles (query_postgres, list_tables, get_schema, etc)
+- `call_tool(tool_name, arguments)` - Ejecuta herramienta (SQL SELECT only)
+- `_send_request(method, params)` - Envía request JSON-RPC 2.0
+- `_read_loop()` - Background thread para procesar respuestas asíncronas
+
+**Thread Safety**: Uses `threading.Lock` para sincronización de request/response matching
+
+**Error Handling**: Timeouts, connection failures, malformed responses
+
+#### chat/mcp_server_manager.py (246 líneas)
+**Purpose**: Gestiona ciclo de vida completo del servidor MCP
+
+**Responsibilities**:
+- Inicia servidor MCP vía `npx @modelcontextprotocol/server-postgres`
+- Health checks periódicos (ping every 30s)
+- Reinicio automático en caso de crash
+- Logging detallado para debugging
+- Limpieza de procesos hijos en shutdown
+
+**Configuration**:
+```python
+command = ["npx", "-y", "@modelcontextprotocol/server-postgres"]
+env = {
+    "PGHOST": "localhost",
+    "PGPORT": "5432",
+    "PGDATABASE": "dte_facturas_chile",
+    "PGUSER": "mcp_readonly",
+    "PGPASSWORD": "mcp_readonly_2025"
+}
+```
+
+**Process Management**: Subprocess with stdin/stdout piping, graceful termination
+
+### Agent System
+
+#### chat/agents/base_agent.py (181 líneas)
+**Purpose**: Clase base abstracta para todos los agentes especializados
+
+**Responsibilities**:
+- Define interfaz común (`execute(question, context)` method)
+- Maneja comunicación con Claude API
+- Implementa system prompts especializados por agente
+- Gestiona tokens y costos (input/output tracking)
+- Error handling estándar con logging
+
+**Design Pattern**: Template Method - Subclasses implement `get_system_prompt()` and `execute()`
+
+**Usage**:
+```python
+class MyAgent(BaseAgent):
+    def get_system_prompt(self) -> str:
+        return "You are a specialized agent for..."
+
+    def execute(self, question: str, context: Dict) -> Dict:
+        # Agent-specific logic
+        return {"result": "...", "metadata": {...}}
+```
+
+#### chat/agents/sql_specialist.py (290 líneas)
+**Purpose**: Genera queries SQL SELECT-only optimizadas para PostgreSQL
+
+**Capabilities**:
+- Traduce preguntas en español a SQL correcto
+- Conoce schema completo de facturas DTE (3 tables + 4 views)
+- Usa índices y vistas materializadas para performance
+- Implementa LIMIT 1000 por seguridad (evita queries masivas)
+- Formato de fechas YYYY-MM-DD (ISO 8601)
+- Agregaciones complejas (SUM, AVG, COUNT, GROUP BY, HAVING)
+
+**System Prompt Highlights**:
+```
+- Solo queries SELECT (no INSERT/UPDATE/DELETE/DROP)
+- Usa nombres de columnas en minúsculas (folio, rut_cliente, monto_total, etc)
+- Vistas disponibles:
+  - resumen_ventas_por_cliente (client sales summary)
+  - productos_mas_vendidos (top products)
+  - ventas_mensuales (monthly aggregation)
+  - ventas_por_comuna (geographic sales)
+- Maneja RUT format: '12345678-9' (string con guión)
+- Montos en CLP (Chilean Pesos, sin decimales)
+```
+
+**Output**: SQL query string + estimated row count
+
+#### chat/agents/descriptive_analytics.py (321 líneas)
+**Purpose**: Genera estadísticas descriptivas completas de datos extraídos
+
+**Capabilities**:
+- Media, mediana, desviación estándar
+- Percentiles (25, 50, 75, 95, 99)
+- Distribución de frecuencias (histograms)
+- Identificación de outliers (IQR method)
+- Métricas financieras específicas (facturación total, ticket promedio, LTV)
+
+**Output Format**: Tablas markdown con estadísticas + interpretación en español
+
+**Techniques**: Pandas descriptive stats + custom financial metrics
+
+#### chat/agents/eda_specialist.py (356 líneas)
+**Purpose**: Exploratory Data Analysis especializado en facturas DTE
+
+**Capabilities**:
+- Correlaciones entre variables numéricas (Pearson, Spearman)
+- Distribuciones (normal, sesgada, bimodal)
+- Detección de anomalías (Z-score, Isolation Forest conceptual)
+- Análisis de tendencias temporales (time series patterns)
+- Segmentación de clientes/productos (clustering conceptual)
+
+**Techniques**:
+- Análisis de varianza (ANOVA)
+- Chi-cuadrado para variables categóricas
+- Clustering k-means conceptual
+- Seasonal decomposition for time series
+
+**Output**: Hallazgos de patrones + visualizaciones descriptivas (como texto)
+
+#### chat/agents/insights_generator.py (347 líneas)
+**Purpose**: Transforma análisis técnico en insights accionables de negocio
+
+**Capabilities**:
+- Identifica oportunidades de negocio concretas
+- Genera recomendaciones específicas y priorizadas
+- Calcula impacto estimado en CLP
+- Detecta riesgos y alertas tempranas
+- Propone plan de acción con pasos específicos
+
+**Output Sections**:
+1. **Hallazgos Clave** (3-5 bullets con contexto)
+2. **Recomendaciones Accionables** (priorizadas por impacto: high/medium/low)
+3. **Impacto Estimado** (cálculos financieros en CLP)
+4. **Próximos Pasos** (plan de acción secuencial)
+5. **Riesgos y Consideraciones** (alertas)
+
+**Business Focus**: ROI, crecimiento de ventas, optimización de inventario, retención de clientes
+
+#### chat/agents/coordinator.py (451 líneas)
+**Purpose**: Orquestador principal del sistema multi-agente
+
+**Responsibilities**:
+- Inicializa todos los agentes especializados (SQL, Analytics, EDA, Insights)
+- Ejecuta workflows predefinidos con secuencia lógica
+- Pasa contexto entre agentes (sequential chaining con memory)
+- Gestiona memoria compartida entre agentes
+- Maneja errores y recuperación automática
+- Agrega resultados finales en formato estructurado
+
+**Workflows Supported**:
+1. **exploratory** - Análisis exploratorio completo (4 agentes)
+2. **descriptive** - Solo análisis descriptivo (2 agentes)
+3. **quick** - SQL + insights básicos (2 agentes, <1 min)
+
+**Execution Flow (exploratory workflow)**:
+```
+1. SQL Specialist → Extrae datos relevantes
+   ↓ (pasa SQL + resultados como DataFrames)
+2. Descriptive Analytics → Calcula estadísticas descriptivas
+   ↓ (pasa stats + distribuciones)
+3. EDA Specialist → Descubre patrones ocultos y correlaciones
+   ↓ (pasa findings + anomalías)
+4. Insights Generator → Genera recomendaciones accionables
+   ↓
+[Resultados agregados + metadata (tokens, cost, execution time)]
+```
+
+**Memory Management**: Shared context dict para pasar información entre agentes
+
+### Orchestration Layer
+
+#### chat/orchestration/memory_manager.py (332 líneas)
+**Purpose**: Gestiona contexto conversacional y memoria compartida entre agentes
+
+**Features**:
+- Historial de conversación (user/assistant turns con timestamps)
+- Memoria a corto plazo (últimos 10 mensajes - sliding window)
+- Memoria a largo plazo (summary de sesión completa)
+- Contexto compartido entre agentes (key-value store)
+- Window de contexto ajustable (configurable por workflow)
+
+**Methods**:
+- `add_conversation_turn(role, content)` - Agregar mensaje al historial
+- `get_recent_context(n=10)` - Obtener últimos N mensajes
+- `get_shared_context(key)` - Obtener contexto compartido entre agentes
+- `set_shared_context(key, value)` - Guardar contexto para agentes
+- `clear_short_term()` - Limpiar memoria reciente (mantiene long-term)
+- `get_session_summary()` - Resumen de sesión completa
+
+**Storage**: In-memory (Streamlit session_state) + optional persistence to JSON
+
+#### chat/orchestration/workflow_engine.py (307 líneas)
+**Purpose**: Define y ejecuta workflows predefinidos de análisis automático
+
+**Available Workflows**:
+
+1. **monthly_report**
+   - **Descripción**: Informe mensual ejecutivo (mes actual vs mes anterior)
+   - **Tiempo estimado**: 2-3 minutos
+   - **Parámetros**: ninguno (auto-detecta mes actual)
+   - **Output**: Report completo con métricas, comparativas, recomendaciones
+
+2. **client_deep_dive**
+   - **Descripción**: Análisis profundo de cliente específico por RUT
+   - **Tiempo estimado**: 1-2 minutos
+   - **Parámetros**: `rut_cliente` (formato: 12345678-9)
+   - **Output**: Historial de compras, patrones, LTV, recomendaciones
+
+3. **product_performance**
+   - **Descripción**: Evaluación completa de productos (top/bottom, rentabilidad, tendencias)
+   - **Tiempo estimado**: 2-3 minutos
+   - **Parámetros**: ninguno
+   - **Output**: Top/bottom products, recommendations de inventario y pricing
+
+4. **sales_analysis**
+   - **Descripción**: Análisis de ventas por período específico
+   - **Tiempo estimado**: 1-2 minutos
+   - **Parámetros**: `fecha_inicio`, `fecha_fin` (formato: YYYY-MM-DD)
+   - **Output**: Comparativa de períodos, tendencias, alertas
+
+5. **top_customers**
+   - **Descripción**: Análisis de mejores clientes y patrones de compra
+   - **Tiempo estimado**: 1-2 minutos
+   - **Parámetros**: ninguno (auto top 20)
+   - **Output**: Client ranking, segmentación, oportunidades de upsell
+
+**Execution Example**:
+```python
+workflow_engine = WorkflowEngine(coordinator)
+result = workflow_engine.execute_workflow(
+    workflow_name="client_deep_dive",
+    params={"rut_cliente": "12345678-9"}
+)
+# result contiene: summary, metrics, insights, recommendations, sql_queries, metadata
+```
+
+#### chat/orchestration/response_aggregator.py (278 líneas)
+**Purpose**: Agrega resultados de múltiples agentes en formato estándar estructurado
+
+**Output Structure**:
+```python
+{
+    "summary": "Resumen ejecutivo en 2-3 párrafos (español)",
+    "metrics": {
+        "total_sales": 1500000,
+        "client_count": 45,
+        "average_ticket": 33333,
+        "top_product": "Producto X",
+        # ... más métricas relevantes
+    },
+    "insights": [
+        {
+            "title": "Crecimiento en Santiago",
+            "description": "Las ventas en Santiago crecieron 25% vs mes anterior",
+            "priority": "high",
+            "category": "growth"
+        },
+        # ... más insights
+    ],
+    "recommendations": [
+        {
+            "action": "Enfocar marketing en clientes de Santiago",
+            "impact": "high",  # high/medium/low
+            "effort": "medium",  # high/medium/low
+            "estimated_revenue_impact_clp": 500000
+        },
+        # ... más recomendaciones
+    ],
+    "sql_queries": ["SELECT ...", "SELECT ...", ...],
+    "metadata": {
+        "tokens_used": {"input": 5000, "output": 1500, "total": 6500},
+        "cost_usd": 0.035,
+        "execution_time_seconds": 12.4,
+        "agents_executed": ["sql_specialist", "descriptive_analytics", "insights_generator"],
+        "workflow_type": "exploratory"
+    }
+}
+```
+
+**Features**:
+- Deduplicación de métricas redundantes
+- Priorización automática de recomendaciones
+- Cálculo de costos y tokens agregados
+- Validación de estructura de salida
+
+### Report Generation
+
+#### chat/reports/report_generator.py (338 líneas)
+**Purpose**: Genera reportes profesionales en múltiples formatos
+
+**Supported Formats**:
+- **Markdown** (.md) - Formato nativo, siempre disponible
+- **PDF** (via pandoc) - Requiere pandoc instalado (opcional)
+- **HTML** (via markdown2) - Para visualización web
+
+**Report Sections**:
+1. **Header** - Título, fecha de generación, metadata del análisis
+2. **Resumen Ejecutivo** - Summary de alto nivel (2-3 párrafos)
+3. **Métricas Principales** - Tabla de KPIs con formato
+4. **Hallazgos Clave** - Lista numerada de insights con emojis contextuales
+5. **Recomendaciones** - Acciones priorizadas (high/medium/low) con impacto estimado
+6. **Detalles Técnicos** - SQL queries ejecutados, metodología, limitaciones
+7. **Footer** - "Generated by Multi-Agent System v2.0", timestamp
+
+**Usage**:
+```python
+report_gen = ReportGenerator()
+pdf_path = report_gen.generate_report(
+    analysis_result=result,  # Output de AgentCoordinator
+    format="pdf",            # "markdown", "pdf", o "html"
+    output_dir="reports/"    # Directorio de salida
+)
+# Returns: "reports/informe_client_deep_dive_20250121_143022.pdf"
+```
+
+**Naming Convention**: `informe_{workflow}_{YYYYMMDD}_{HHMMSS}.{ext}`
+
+**Dependencies**: pandoc (optional, only for PDF generation)
+
+#### chat/reports/markdown_formatter.py (324 líneas)
+**Purpose**: Formatea resultados a markdown limpio y profesional
+
+**Features**:
+- Tabla de contenidos automática con links internos
+- Formato de tablas pandas → markdown con alineación
+- Código SQL con syntax highlighting (```sql blocks)
+- Emojis contextuales (✅ ⚠️ 📊 💰 🔍 📈 📉)
+- Estilos consistentes (headers, bullets, numeración)
+- Escape de caracteres especiales
+
+**Methods**:
+- `format_summary(text)` - Formatea resumen ejecutivo
+- `format_metrics_table(metrics)` - Convierte dict de métricas a tabla markdown
+- `format_insights(insights)` - Lista de insights con emojis y prioridad
+- `format_sql_code(sql)` - Code block SQL con indentación
+- `add_toc(sections)` - Genera tabla de contenidos automática
+- `format_recommendations(recs)` - Tabla de recomendaciones priorizadas
+
+**Output Style**: GitHub-flavored Markdown compatible
+
+---
+
+## Chat System Usage
+
+### Using Chat Interface (Tab 2: Chat Inteligente)
+
+#### Prerequisites
+1. PostgreSQL habilitado y conectado (verificar en sidebar)
+2. Claude API key configurada en sidebar (obtener de https://console.anthropic.com/)
+3. Node.js instalado (v18+) para MCP server (descargar de https://nodejs.org/)
+
+#### Workflow Completo
+1. **Inicialización automática** (primera vez que abres Tab 2):
+   - Sistema inicia servidor MCP via `npx` (puede tardar 10-30s la primera vez)
+   - MCP client se conecta al servidor
+   - Schema de base de datos se carga en memoria
+   - System prompt se construye con contexto completo
+
+2. **Chat interactivo**:
+   - Escribe pregunta en lenguaje natural (español) en el input box
+   - Claude analiza la pregunta y determina si necesita ejecutar SQL
+   - Si necesita datos: Claude genera SQL query y la ejecuta vía MCP
+   - Resultados se muestran como pandas DataFrame (formateado, ordenado)
+   - Claude genera respuesta en español con análisis e interpretación
+
+3. **Métricas de uso** (expandible en cada respuesta):
+   - Tokens de entrada (input tokens)
+   - Tokens de salida (output tokens)
+   - Costo estimado en USD (calculado según pricing de Sonnet 4.5)
+   - SQL queries ejecutadas (expandible para ver el SQL completo)
+
+#### Example Questions (Preguntas de ejemplo)
+
+**Consultas básicas**:
+```
+- "¿Cuántas facturas hay en total?"
+- "¿Cuántos clientes únicos tenemos?"
+- "¿Cuál es el monto total facturado?"
+- "Muéstrame las últimas 10 facturas"
+```
+
+**Análisis de clientes**:
+```
+- "Muéstrame los 10 clientes con mayor facturación"
+- "¿Qué clientes están en Santiago?"
+- "Top 10 clientes por número de compras"
+- "Clientes que compraron más de $500,000 en enero"
+```
+
+**Análisis de productos**:
+```
+- "¿Cuál es el producto más vendido?"
+- "Top 5 productos por ingresos totales"
+- "Productos que se vendieron solo una vez"
+- "¿Qué productos tienen precio unitario mayor a $50,000?"
+```
+
+**Análisis temporal**:
+```
+- "Dame las ventas mayores a $500,000 en enero 2025"
+- "Comparar ventas de enero 2024 vs enero 2025"
+- "¿Cuál fue el mejor mes de ventas del 2024?"
+- "Ventas por semana del último mes"
+```
+
+**Análisis geográfico**:
+```
+- "Ventas totales por comuna"
+- "¿En qué comunas facturamos más?"
+- "Clientes de Providencia que compraron en diciembre"
+```
+
+**Consultas complejas**:
+```
+- "Clientes que no han comprado en los últimos 3 meses"
+- "Productos con mayor margen (diferencia entre precio y costo promedio)"
+- "Facturas con impuesto adicional mayor a $10,000"
+```
+
+#### Tips de Uso
+- **Sé específico**: "Ventas de enero 2025" mejor que "ventas del último mes"
+- **Usa filtros**: Agrega rangos de fecha o límites para consultas rápidas
+- **Pregunta en español**: El sistema entiende español nativo
+- **Explora progresivamente**: Empieza con consultas simples, luego profundiza
+
+#### Troubleshooting Chat
+- **"MCP server timeout"**: Reiniciar servidor MCP (botón en la interfaz)
+- **"Invalid API key"**: Verificar API key en sidebar, debe empezar con `sk-ant-`
+- **Queries lentas**: Agregar filtros de fecha o límite (ej: "últimos 3 meses", "top 10")
+- **Error de SQL**: Claude puede regenerar query si explicas qué buscabas
+
+### Using Multi-Agent Analysis (Tab 3: Análisis Multi-Agente)
+
+#### Available Workflows
+
+**1. Exploratory Analysis (Análisis Exploratorio)**
+- **Descripción**: Ejecuta los 4 agentes secuencialmente para análisis completo
+- **Flujo**: SQL → Stats → Patterns → Insights
+- **Tiempo**: 2-3 minutos
+- **Ideal para**: Explorar datos sin pregunta específica, descubrir patterns ocultos
+- **Parámetros**: Ninguno (analiza toda la base de datos)
+
+**2. Client Deep Dive (Análisis Profundo de Cliente)**
+- **Descripción**: Análisis detallado de un cliente específico por RUT
+- **Requiere**: RUT del cliente (formato: 12345678-9)
+- **Tiempo**: 1-2 minutos
+- **Output**: Historial de compras, frecuencia, ticket promedio, LTV, recomendaciones
+- **Ideal para**: Preparar reuniones con clientes, estrategias de retención
+
+**3. Sales Analysis (Análisis de Ventas por Período)**
+- **Descripción**: Análisis comparativo de ventas en período específico
+- **Requiere**: Fecha inicio y fin (YYYY-MM-DD)
+- **Tiempo**: 1-2 minutos
+- **Output**: Comparativa vs períodos anteriores, tendencias, alertas
+- **Ideal para**: Reportes mensuales, análisis de campañas
+
+**4. Product Insights (Insights de Productos)**
+- **Descripción**: Evaluación completa de productos (top/bottom, rentabilidad)
+- **Tiempo**: 2-3 minutos
+- **Output**: Ranking de productos, recomendaciones de inventario y pricing
+- **Ideal para**: Optimizar catálogo, decisiones de inventario
+
+#### Execution Steps (Cómo ejecutar)
+1. Seleccionar workflow en el dropdown
+2. Ingresar parámetros requeridos si aplica (RUT, fechas)
+3. Click en "Ejecutar Análisis" (botón verde)
+4. Esperar ejecución (progreso se muestra en real-time)
+5. Resultados se muestran en 5 sub-tabs:
+   - **Resumen Ejecutivo** - Overview de alto nivel (2-3 párrafos)
+   - **Métricas Principales** - Tabla de KPIs numéricos
+   - **Hallazgos Clave** - Insights específicos con contexto
+   - **Recomendaciones** - Acciones priorizadas (high/medium/low impact)
+   - **Detalles Técnicos** - SQL ejecutado, tokens usados, costo, tiempo
+
+#### Interpreting Results
+
+**Resumen Ejecutivo**:
+- Leer primero para contexto general
+- Identifica los 3 hallazgos más importantes
+
+**Métricas Principales**:
+- KPIs numéricos en tabla
+- Comparar con períodos anteriores si disponible
+- Identificar métricas fuera de rango esperado
+
+**Hallazgos Clave**:
+- Patterns descubiertos por EDA agent
+- Anomalías y outliers
+- Correlaciones interesantes
+
+**Recomendaciones**:
+- Priorizadas por impacto (high/medium/low)
+- Cada recomendación tiene impacto estimado en CLP
+- Implementar recomendaciones high impact primero
+
+**Detalles Técnicos**:
+- Ver SQL para entender qué datos se consultaron
+- Tokens y costo para optimizar futuros análisis
+- Tiempo de ejecución para planificar
+
+### Generating Reports (Tab 4: Informes Generados)
+
+#### Workflow
+1. Ejecutar análisis en Tab 3 (cualquier workflow)
+2. Ir a Tab 4: "Informes Generados"
+3. Seleccionar análisis del historial (dropdown muestra últimos 10)
+4. Elegir formato:
+   - **Markdown**: Siempre disponible, editable
+   - **PDF**: Requiere pandoc instalado (https://pandoc.org/)
+   - **HTML**: Para compartir por web
+5. Click en "Generar Reporte"
+6. Descargar archivo generado (botón de descarga aparece)
+
+#### Report Structure
+- **Portada**: Título, fecha, tipo de análisis
+- **Resumen Ejecutivo**: Overview en 2-3 párrafos
+- **Métricas**: Tabla de KPIs con formato
+- **Hallazgos**: Lista numerada con emojis
+- **Recomendaciones**: Tabla priorizadacon impacto estimado
+- **Metodología**: SQL queries, agentes usados, limitaciones
+- **Footer**: "Generated by Multi-Agent System v2.0" + timestamp
+
+#### Report Storage
+- **Directorio**: `reports/` (se crea automáticamente)
+- **Naming**: `informe_{workflow}_{YYYYMMDD}_{HHMMSS}.{ext}`
+- **Ejemplo**: `informe_client_deep_dive_20250121_143022.pdf`
+
+#### Sharing Reports
+- Markdown: Editable en cualquier editor, versionable en Git
+- PDF: Listo para presentaciones, emails, impresión
+- HTML: Compartir por link, embeddable en sitios web
 
 ---
 
@@ -570,49 +1277,111 @@ See **[docs/mcp_usage.md#troubleshooting](docs/mcp_usage.md#troubleshooting)** f
 ### File Structure
 
 ```
-Proyecto_Factura_Copia/
-├── database/
+Proyecto_Facturas/
+├── chat/                             (NUEVO - Sistema multi-agente, 13 archivos, 211 KB)
+│   ├── __init__.py
+│   ├── chat_handler.py               (475 líneas) - Orquestación principal user ↔ Claude ↔ MCP
+│   ├── mcp_client.py                 (309 líneas) - Cliente MCP JSON-RPC 2.0
+│   ├── mcp_server_manager.py         (246 líneas) - Gestión del ciclo de vida MCP server
+│   │
+│   ├── agents/                       (6 agentes especializados)
+│   │   ├── __init__.py
+│   │   ├── base_agent.py             (181 líneas) - Clase base abstracta
+│   │   ├── coordinator.py            (451 líneas) - Orquestador principal multi-agente
+│   │   ├── sql_specialist.py         (290 líneas) - Generación de queries SQL
+│   │   ├── descriptive_analytics.py  (321 líneas) - Estadísticas descriptivas
+│   │   ├── eda_specialist.py         (356 líneas) - Exploratory Data Analysis
+│   │   └── insights_generator.py     (347 líneas) - Insights accionables de negocio
+│   │
+│   ├── orchestration/                (Motor de workflows y memoria)
+│   │   ├── __init__.py
+│   │   ├── memory_manager.py         (332 líneas) - Memoria conversacional
+│   │   ├── workflow_engine.py        (307 líneas) - Workflows predefinidos
+│   │   └── response_aggregator.py    (278 líneas) - Agregación de resultados
+│   │
+│   └── reports/                      (Generación de reportes)
+│       ├── __init__.py
+│       ├── report_generator.py       (338 líneas) - Generación Markdown/PDF/HTML
+│       └── markdown_formatter.py     (324 líneas) - Formato markdown profesional
+│
+├── database/                         (68 KB)
 │   ├── __init__.py                   # Package marker
 │   ├── init_db.sql                   # Schema DDL (~350 lines)
-│   ├── db_manager.py                 # PostgreSQLManager class (~300 lines)
-│   ├── test_connection.py            # Connection test script
-│   └── test_deduplication.py         # Deduplication logic tests
-├── docs/
-│   ├── consultas_sql_ejemplos.md     # 30+ useful SQL queries
-│   ├── setup_postgresql.md           # Setup guide
-│   ├── troubleshooting.md            # Common issues & solutions
-│   ├── mcp_usage.md                  # MCP comprehensive guide (400+ lines) [NEW]
-│   ├── mcp_integration_guide.py      # MCP Streamlit UI (300+ lines) [NEW]
-│   └── mcp_config_claude_desktop.json # MCP config template [NEW]
-├── app.py                            # Modified (6 integration points)
-├── setup_database.py                 # Interactive DB setup script
-├── requirements.txt                  # Updated with psycopg2-binary, python-dotenv
+│   ├── db_manager.py                 # PostgreSQLManager class (433 líneas)
+│   ├── test_connection.py            # Connection test script (279 líneas)
+│   └── test_deduplication.py         # Deduplication logic tests (493 líneas)
+│
+├── docs/                             (1.4 MB - documentación expandida)
+│   ├── mcp_integration_guide.py      # MCP Streamlit UI interactiva (438 líneas) [NEW]
+│   ├── mcp_usage.md                  # MCP comprehensive guide (22 KB) [NEW]
+│   ├── setup_postgresql.md           # Setup guide (12 KB)
+│   ├── troubleshooting.md            # Common issues & solutions (15 KB)
+│   ├── mcp_testing_guide.md          # MCP testing guide (18 KB) [NEW]
+│   ├── consultas_sql_ejemplos.md     # 30+ useful SQL queries (13 KB)
+│   ├── mcp_config_claude_desktop.json # MCP config template [NEW]
+│   └── archive/                      # Documentación histórica
+│       └── mcp_reference/            # 30+ archivos de referencia
+│
+├── scripts/                          (118 KB - utilidades expandidas)
+│   ├── test_multi_agent_system.py    (314 líneas) - Validación sistema multi-agente [NEW]
+│   ├── test_analisis_2024_vs_2025.py (176 líneas) - Análisis comparativo [NEW]
+│   ├── verificar_datos.py            (166 líneas) - Verificación de integridad [NEW]
+│   ├── comparar_folios.py            # Comparación Excel ↔ PostgreSQL [NEW]
+│   ├── sincronizar_google_sheets_lotes.py # Sincronización por lotes
+│   │
+│   ├── limpieza/                     (NUEVO subdirectorio - 5 scripts)
+│   │   ├── limpiar_duplicados_excel.py # Limpia duplicados en Excel
+│   │   ├── limpiar_postgresql.py     # Limpieza manual PostgreSQL
+│   │   ├── limpiar_postgresql_auto.py # Auto-limpieza PostgreSQL
+│   │   └── sincronizar_google_sheets_lotes_auto.py # Auto-sync
+│   │
+│   └── tests/                        (8 archivos de prueba)
+│       ├── test_parsing.py           # Tests de XML parsing
+│       ├── test_simple.py            # Tests básicos
+│       ├── test_chat_system.py       # Tests del chat system [NEW]
+│       ├── test_mcp_detallado.py     # Tests detallados MCP [NEW]
+│       ├── test_mcp_start.py         # Test inicio MCP [NEW]
+│       ├── preparar_mcp.py           # Script preparación MCP [NEW]
+│       ├── preparar_mcp.bat          # Batch para Windows [NEW]
+│       └── consultar_datos.py        # Consultas de prueba [NEW]
+│
+├── .claude/                          (NUEVO - Claude Code integration)
+│   └── plans/                        # Planes de implementación
+│
+├── app.py                            (1046 líneas) - Main application (5 tabs, integración completa)
+├── setup_database.py                 (423 líneas) - Interactive DB setup script
+├── verificar_sistema.py              (NUEVO) - System validation script completo
+├── requirements.txt                  (7 líneas) - Dependencies actualizadas
 ├── .env                              # Credentials (gitignored)
-├── .env.example                      # Template
-└── .gitignore                        # Updated to exclude .env
+├── .env.example                      (33 líneas) - Template con variables de Claude API
+├── .gitignore                        # Updated to exclude .env, __pycache__, etc
+├── CLAUDE.md                         (~1400 líneas) - This file
+└── base_datos_ventas.xlsx            # Local Excel database (dynamic)
 ```
 
 ### Testing
 
-#### Test 1: Connection
+#### PostgreSQL Tests
+
+**Test 1: Connection**
 ```bash
 python database/test_connection.py
 ```
-Verifies: Connection, tables, views, stats
+Validates: Connection, tables, views, record counts, schema integrity
 
-#### Test 2: Deduplication
+**Test 2: Deduplication**
 ```bash
 python database/test_deduplication.py
 ```
 Runs 6 automated tests:
 - Insert new cliente
-- Update existing cliente (UPSERT)
+- Update existing cliente (UPSERT behavior)
 - Insert new venta
-- Skip duplicate venta
+- Skip duplicate venta (folio exists)
 - Products only from new folios
-- Batch with mixed data
+- Batch processing with mixed data
 
-#### Test 3: SQL Queries
+**Test 3: SQL Queries (Manual)**
 ```bash
 psql -h localhost -U postgres -d dte_facturas_chile
 ```
@@ -622,6 +1391,60 @@ SELECT * FROM resumen_ventas_por_cliente LIMIT 10;
 \dt  -- List tables
 \dv  -- List views
 ```
+
+#### Chat System Tests (NUEVO)
+
+**Test 4: Multi-Agent System**
+```bash
+python scripts/test_multi_agent_system.py
+```
+Validates:
+- All agents can be imported successfully
+- AgentCoordinator initialization
+- Agent execution with mock data
+- Workflow engine functionality
+- Memory manager operations
+- Response aggregator structure
+
+**Test 5: MCP Integration**
+```bash
+python scripts/tests/test_mcp_detallado.py
+```
+Validates:
+- MCP server starts correctly via npx
+- JSON-RPC 2.0 communication working
+- Tool calls (query_postgres, list_tables, get_schema)
+- SQL execution via MCP with real database
+- Response parsing and DataFrame formatting
+- Error handling for malformed queries
+
+**Test 6: Chat Handler**
+```bash
+python scripts/tests/test_chat_system.py
+```
+Validates:
+- Claude API connection with valid API key
+- System prompt generation with schema context
+- Chat message handling and processing
+- SQL result formatting and display
+- Error handling for various edge cases
+- Token counting and cost calculation
+
+**Test 7: System Validation (Comprehensive)**
+```bash
+python verificar_sistema.py
+```
+Comprehensive system check:
+- Python dependencies installed (requirements.txt)
+- PostgreSQL accessible and responsive
+- Node.js available (v18+) for MCP
+- API key valid and not expired
+- Database contains data (not empty)
+- MCP server can start successfully
+- All critical files present
+- Configuration files valid (.env, etc)
+
+**Output**: Detailed report with ✅/❌ for each check + recommendations
 
 ### UI Integration (app.py)
 
@@ -692,23 +1515,105 @@ See [docs/troubleshooting.md](docs/troubleshooting.md) for detailed solutions:
 
 ## Troubleshooting
 
-### "Error al parsear XML"
-- Cause: Malformed XML structure or unexpected namespace
-- Fix: Check XML structure with XML validator, verify `<SetDTE>` wrapper exists
+### XML Processing Issues
 
-### Google Sheets sync fails with 404
-- Cause: Using wrong URL (script editor URL instead of deployment URL)
-- Fix: Redeploy Apps Script → "Deploy" → "New Deployment" → Copy "Web App URL" ending in `/exec`
+#### "Error al parsear XML"
+- **Causa**: Malformed XML structure or unexpected namespace
+- **Fix**: Check XML structure with XML validator, verify `<SetDTE>` wrapper exists
 
-### Duplicate invoices not being detected
-- Cause: Folio data type mismatch (string vs int)
-- Fix: Verify Folio is converted to int at parsing (line 68) and consistently used
+#### Duplicate invoices not being detected
+- **Causa**: Folio data type mismatch (string vs int)
+- **Fix**: Verify Folio is converted to int at parsing (line 68) and consistently used
 
-### Excel file corruption
-- Cause: Process interrupted mid-write
-- Fix: Delete `base_datos_ventas.xlsx`, reprocess source XMLs (deduplication will recreate)
+#### Excel file corruption
+- **Causa**: Process interrupted mid-write
+- **Fix**: Delete `base_datos_ventas.xlsx`, reprocess source XMLs (deduplication will recreate)
+
+### Google Sheets Sync Issues
+
+#### Google Sheets sync fails with 404
+- **Causa**: Using wrong URL (script editor URL instead of deployment URL)
+- **Fix**: Redeploy Apps Script → "Deploy" → "New Deployment" → Copy "Web App URL" ending in `/exec`
+
+### Chat System Issues (NUEVO)
+
+#### Chat system not initializing
+- **Causa**: Node.js no instalado o MCP server no responde
+- **Fix**:
+  - Instalar Node.js desde https://nodejs.org/ (v18 o superior)
+  - Verificar instalación: `node --version`
+  - Reiniciar Streamlit app completamente
+  - Verificar que PostgreSQL esté accesible
+  - Check logs en Tab 2 para más detalles
+
+#### "Invalid API Key" error
+- **Causa**: Claude API key incorrecta, expirada, o mal formateada
+- **Fix**:
+  - Obtener API key válida de https://console.anthropic.com/
+  - Copiar key completa (empieza con `sk-ant-api03-`)
+  - Pegar en sidebar sin espacios adicionales
+  - Click "Validar API Key" para verificar
+  - Verificar que cuenta tenga créditos disponibles
+
+#### MCP timeout errors
+- **Causa**: PostgreSQL lento, query compleja, o servidor MCP no responde
+- **Fix**:
+  - Simplificar pregunta (usar filtros de fecha: "últimos 3 meses")
+  - Agregar límites explícitos (ej: "top 10 clientes")
+  - Verificar índices en PostgreSQL: `\di` en psql
+  - Reiniciar servidor MCP (botón en Tab 2)
+  - Aumentar timeout en `mcp_client.py` (default: 30s)
+  - Verificar PostgreSQL no esté bajo carga alta
+
+#### Agent execution fails
+- **Causa**: Error en agent logic, contexto insuficiente, o límite de tokens excedido
+- **Fix**:
+  - Revisar logs en Tab 3 → "Detalles Técnicos"
+  - Verificar que base de datos tenga datos suficientes
+  - Simplificar workflow (usar "quick" en vez de "exploratory")
+  - Check tokens usage en metadata (límite Sonnet 4.5: 200K tokens)
+  - Verificar que pregunta esté en español y sea clara
+  - Probar con pregunta más simple primero
+
+#### Report generation fails
+- **Causa**: Pandoc no instalado (para PDF), análisis vacío, o permisos de escritura
+- **Fix**:
+  - **Para Markdown**: No requiere dependencias adicionales
+  - **Para PDF**: Instalar pandoc desde https://pandoc.org/
+  - Verificar que análisis tenga resultados no vacíos
+  - Check permisos de escritura en directorio `reports/`
+  - Crear directorio `reports/` manualmente si no existe
+  - Verificar espacio en disco disponible
+
+#### "Connection refused" al iniciar MCP
+- **Causa**: Puerto 5432 (PostgreSQL) no accesible o PostgreSQL no está corriendo
+- **Fix**:
+  - Verificar PostgreSQL corriendo: `Get-Service postgresql*` (Windows) o `systemctl status postgresql` (Linux)
+  - Iniciar PostgreSQL si está detenido
+  - Verificar que puerto 5432 esté abierto (firewall)
+  - Test manual: `psql -h localhost -U mcp_readonly -d dte_facturas_chile`
+  - Verificar credenciales en `.env` coincidan con PostgreSQL
+
+#### High API costs / token usage
+- **Causa**: Queries muy amplias generan contexto grande, múltiples iteraciones
+- **Fix**:
+  - Usar workflows específicos en vez de "exploratory" para consultas simples
+  - Agregar filtros temporales (ej: "último mes" en vez de "todas las ventas")
+  - Limitar scope de análisis (ej: "top 10" en vez de "todos")
+  - Revisar metadata → tokens_used para identificar queries costosas
+  - Usar Tab 2 (Chat) para consultas puntuales en vez de workflows completos
 
 ---
 
-**Last Updated**: Structure matches app.py as of January 2025
+**Last Updated**: January 2025 - Multi-Agent Chat System v2.0
 **Maintained By**: Claude Code (auto-generated documentation)
+**Version**: 2.0 - Includes Chat System, Multi-Agent Analysis, Report Generation
+**Major Changes**:
+- Added complete Chat System with Claude API integration
+- 6 specialized agents (SQL, Analytics, EDA, Insights, Coordinator, Base)
+- Orchestration layer (Memory, Workflows, Aggregator)
+- Report generation (Markdown/PDF/HTML)
+- MCP Client/Server integration for natural language queries
+- 5 Streamlit tabs (Procesar, Visualizar, Chat, Análisis Multi-Agente, Informes)
+- 42 Python files (~3,500+ lines total)
+- Documentation expanded from 715 to ~1400 lines

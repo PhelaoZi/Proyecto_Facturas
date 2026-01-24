@@ -16,7 +16,7 @@ echo Verificando datos en Excel y PostgreSQL...
 echo.
 
 REM Ejecutar script de verificación
-python verificar_datos.py
+python scripts\verificar_datos.py
 
 echo.
 echo ============================================
